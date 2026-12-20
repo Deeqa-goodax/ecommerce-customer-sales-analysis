@@ -1,0 +1,666 @@
+customer_id,first_name,last_name,email,phone,city,country,signup_date,customer_segment
+C0001,Layla,Mohamed,layla.mohamed1@example.com,+18890779946,Nairobi,Kenya,2023-04-03,New
+C0002,Ibrahim,Ali,ibrahim.ali2@example.com,+12334760738,Kisumu,Kenya,2022-03-03,Returning
+C0003,Ismail,Warsame,ismail.warsame3@example.com,+58732719211,Hargeisa,Somalia,2023-03-28,Loyal
+C0004,Ibrahim,Omar,ibrahim.omar4@example.com,+20331191390,Hargeisa,Somalia,2023-07-24,Loyal
+C0005, NURA ,Hassan,nura.hassan5@example.com,+45748245888,Nairobi,Kenya,2024-01-06,Loyal
+C0006,Ismail,Hassan,ismail.hassan6@example.com,+11692749116,Kismayo,Somalia,2024-02-15,Loyal
+C0007,Maryan,Said,maryan.said7@example.com,+6810026086,Montreal,Canada,2022-05-23,Returning
+C0008,Omar,Jama,omar.jama8@example.com,+49398471886,London,United Kingdom,2022-07-26,At Risk
+C0009,Ahmed,Omar,ahmed.omar9@example.com,+86386665249,Toronto,Canada,2023-03-06,New
+C0010,Abdi,Farah,abdi.farah10@example.com,+35787194506,Addis Ababa,Ethiopia,2024-02-17,Returning
+C0011,Omar,Jama,,+41530747414,Toronto,Canada,2022-03-07,Loyal
+C0012,Sahra,Mohamed,sahra.mohamed12@example.com,+64524806516,Nairobi,Kenya,2025-09-04,At Risk
+C0013, KHADIJA ,Mohamed,khadija.mohamed13@example.com,+69382116655,Dire Dawa,Ethiopia,2025-02-23,At Risk
+C0014,Omar,Ahmed,omar.ahmed14@example.com,+64197613238,Abu Dhabi,UAE,2024-11-09,New
+C0015,Abdi,Ibrahim,abdi.ibrahim15@example.com,+55740389325,Nairobi,Kenya,2025-10-25,New
+C0016,Zahra,Yusuf,zahra.yusuf16@example.com,+71112327652,Abu Dhabi,UAE,2023-05-30,New
+C0017,Sahra,Hassan,sahra.hassan17@example.com,+56269820594,Birmingham,United Kingdom,2023-08-25,At Risk
+C0018,Hodan,Ibrahim,hodan.ibrahim18@example.com,+65214257751,Garowe,Somalia,2023-01-01,Loyal
+C0019,Ahmed,Ibrahim,ahmed.ibrahim19@example.com,+70936043811,,United States,2022-11-27,New
+C0020,Amina,Hassan,amina.hassan20@example.com,+40357109965,Ottawa,Canada,2024-01-14,New
+C0021,Fatima,Hassan,fatima.hassan21@example.com,+9916690353,Atlanta,United States,2024-09-22,Returning
+C0022,Ismail,Ahmed,ismail.ahmed22@example.com,+68751325257,Dire Dawa,Ethiopia,2023-06-27,At Risk
+C0023,Maryan,Said,maryan.said23@example.com,+52821218382,Atlanta,United States,2023-10-01,Loyal
+C0024,Zahra,Hassan,zahra.hassan24@example.com,+29168747287,Izmir,Turkey,2023-05-23,Loyal
+C0025,Omar,Ali,omar.ali25@example.com,+91777641645,Hargeisa,Somalia,2022-05-26,New
+C0026,Hassan,Jama,hassan.jama26@example.com,+10652070932,New York,United States,2023-11-08,Returning
+C0027,Ali,Mohamed,ali.mohamed27@example.com,,Birmingham,United Kingdom,2025-01-09,At Risk
+C0028,Ibrahim,Mohamed,ibrahim.mohamed28@example.com,+13807577342,Chicago,United States,2022-07-13,At Risk
+C0029,Ibrahim,Farah,ibrahim.farah29@example.com,+87801642483,Ottawa,Canada,2022-04-21,New
+C0030,Sahra,Ibrahim,sahra.ibrahim30@example.com,+32305718272,Kismayo,Somalia,2022-08-12,Returning
+C0031,Ibrahim,Ahmed,ibrahim.ahmed31@example.com,+60368227631,Istanbul,Turkey,2023-07-25,New
+C0032,Mohamed,Ali,,+70997677788,Izmir,Turkey,2025-08-28,New
+C0033,Abdi,Warsame,abdi.warsame33@example.com,+62329509408,Nairobi,Kenya,2024-09-21,At Risk
+C0034,Nura,Ali,nura.ali34@example.com,+34941889393,Hargeisa,Somalia,2024-03-10,At Risk
+C0035,Ismail,Nur,ismail.nur35@example.com,+20303901283,Manchester,United Kingdom,2024-09-23,Loyal
+C0036,Ismail,Ali,ismail.ali36@example.com,+8153839920,New York,United States,2023-10-05,At Risk
+C0037,Hodan,Hassan,hodan.hassan37@example.com,+9738914080,Addis Ababa,Ethiopia,2023-01-16,New
+C0038,Mohamed,Osman,mohamed.osman38@example.com,+75738360085,Chicago,United States,2023-05-20,New
+C0039,Hodan,Omar,hodan.omar39@example.com,+27819112790,Mombasa,Kenya,2023-06-19,Loyal
+C0040,Nura,Ahmed,nura.ahmed40@example.com,+83422119408,Chicago,United States,2025-10-07,At Risk
+C0041,Amina,Farah,amina.farah41@example.com,+73207354053,Toronto,Canada,2025-06-26,New
+C0042,Layla,Ahmed,layla.ahmed42@example.com,+9362298393,Atlanta,United States,2023-12-16,Loyal
+C0043,Zahra,Jama,zahra.jama43@example.com,+91424825305,London,United Kingdom,2025-01-17,New
+C0044,Mohamed,Ahmed,mohamed.ahmed44@example.com,+15214929002,Birmingham,United Kingdom,2023-06-26,Returning
+C0045,Maryan,Said,maryan.said45@example.com,+27838194420,Manchester,United Kingdom,2023-12-04,Loyal
+C0046,Hassan,Hassan,hassan.hassan46@example.com,+55990505735,Ankara,Turkey,2025-07-23,Loyal
+C0047,Sahra,Ibrahim,sahra.ibrahim47@example.com,+82381272327,Mogadishu,Somalia,2022-09-25,Returning
+C0048,Ibrahim,Yusuf,ibrahim.yusuf48@example.com,+15180792472,,Turkey,2022-01-20,Returning
+C0049,Ismail,Ahmed,ismail.ahmed49@example.com,+17144913399,Garowe,Somalia,2024-05-30,Loyal
+C0050,Ahmed,Mohamed,ahmed.mohamed50@example.com,+32816114302,Toronto,Canada,2025-10-28,New
+C0051,Ibrahim,Osman,ibrahim.osman51@example.com,+31274484941,Montreal,Canada,2022-11-13,Returning
+C0052,Abdi,Said,abdi.said52@example.com,,Dubai,UAE,2023-11-12,Returning
+C0053,Mohamed,Warsame,mohamed.warsame53@example.com,+61338836384,London,United Kingdom,2022-03-21,Returning
+C0054,Yusuf,Jama,yusuf.jama54@example.com,+29125409494,Ankara,Turkey,2023-04-12,Returning
+C0055,Layla,Jama,,+99399708182,Abu Dhabi,UAE,2022-05-23,Loyal
+C0056,Ismail,Omar,,+15380477683,Sharjah,UAE,2022-02-26,Returning
+C0057,Mohamed,Osman,mohamed.osman57@example.com,+45882269302,London,United Kingdom,2024-06-08,Loyal
+C0058,Hodan,Hassan,hodan.hassan58@example.com,+74304095531,Sharjah,UAE,2024-02-28,Loyal
+C0059,Amina,Yusuf,amina.yusuf59@example.com,+88872482077,Kismayo,Somalia,2025-01-07,Returning
+C0060,Fatima,Nur,fatima.nur60@example.com,+80437064353,Ottawa,Canada,2023-11-08,New
+C0061,Yusuf,Nur,yusuf.nur61@example.com,+42532074125,Birmingham,United Kingdom,2024-04-16,Loyal
+C0062,Ibrahim,Nur,ibrahim.nur62@example.com,+87903303363,Addis Ababa,Ethiopia,2024-02-16,Returning
+C0063,Ismail,Jama,ismail.jama63@example.com,+39408071259,Manchester,United Kingdom,2022-01-01,Returning
+C0064,Sahra,Farah,,+57825449223,Sharjah,UAE,2024-06-23,Returning
+C0065,Abdi,Nur,abdi.nur65@example.com,+37653462378,Izmir,Turkey,2022-06-23,Loyal
+C0066,Yusuf,Mohamed,yusuf.mohamed66@example.com,,Nairobi,Kenya,2023-02-12,New
+C0067,Fatima,Farah,fatima.farah67@example.com,+81718121922,Chicago,United States,2024-04-28,Returning
+C0068,Nura,Mohamed,nura.mohamed68@example.com,+84838328947,Abu Dhabi,UAE,2022-10-30,New
+C0069,Omar,Ahmed,omar.ahmed69@example.com,+67598806645,Mombasa,Kenya,2025-11-26,New
+C0070,Zahra,Ahmed,,+86670298515,,United States,2024-08-09,Loyal
+C0071,Hodan,Warsame,hodan.warsame71@example.com,+58270894498,Izmir,Turkey,2025-01-27,At Risk
+C0072,Omar,Jama,omar.jama72@example.com,+36922286180,Ankara,Turkey,2025-07-29,At Risk
+C0073,Zahra,Hassan,,+31391751878,Chicago,United States,2023-08-09,Loyal
+C0074,Fatima,Ahmed,fatima.ahmed74@example.com,+30511281012,Montreal,Canada,2022-11-05,Returning
+C0075,Ibrahim,Warsame,ibrahim.warsame75@example.com,+70600282414,New York,United States,2023-11-09,At Risk
+C0076,Ibrahim,Warsame,ibrahim.warsame76@example.com,+90120972273,Hargeisa,Somalia,2025-04-11,At Risk
+C0077,Ahmed,Abdi,ahmed.abdi77@example.com,+54677909930,Istanbul,Turkey,2024-03-09,Returning
+C0078,Layla,Warsame,layla.warsame78@example.com,+4517532243,Istanbul,Turkey,2024-09-21,Loyal
+C0079,Abdi,Jama,abdi.jama79@example.com,+17768143326,Sharjah,UAE,2024-08-15,New
+C0080,Amina,Hassan,amina.hassan80@example.com,,Sharjah,UAE,2025-08-09,At Risk
+C0081,Layla,Warsame,layla.warsame81@example.com,+28588229686,Addis Ababa,Ethiopia,2023-11-02,Loyal
+C0082,Layla,Ibrahim,,+33996478772,Ottawa,Canada,2024-05-13,New
+C0083,Ismail,Ali,ismail.ali83@example.com,+29798086909,Istanbul,Turkey,2023-12-18,New
+C0084,Omar,Mohamed,omar.mohamed84@example.com,+80263619298,Mogadishu,Somalia,2022-02-11,Returning
+C0085,Mohamed,Osman,mohamed.osman85@example.com,+60851044796,Dire Dawa,Ethiopia,2023-03-23,Loyal
+C0086,Mohamed,Ibrahim,mohamed.ibrahim86@example.com,+40216070149,Toronto,Canada,2022-12-02,New
+C0087,Nura,Warsame,nura.warsame87@example.com,+10735760237,Birmingham,United Kingdom,2023-02-11,Returning
+C0088,Yusuf,Jama,yusuf.jama88@example.com,+77964929067,Kisumu,Kenya,2025-11-02,New
+C0089,Ismail,Warsame,ismail.warsame89@example.com,+48174041730,Garowe,Somalia,2025-09-16,Loyal
+C0090,Ali,Hassan,ali.hassan90@example.com,+47782454310,Kismayo,Somalia,2024-06-06,At Risk
+C0091,Abdi,Said,abdi.said91@example.com,+84389998761,Dire Dawa,Ethiopia,2024-12-04,At Risk
+C0092,Layla,Omar,layla.omar92@example.com,+12399496923,Ankara,Turkey,2023-05-18,At Risk
+C0093,Nura,Omar,nura.omar93@example.com,+64448981305,Chicago,,2022-02-28,Returning
+C0094,Ahmed,Ibrahim,ahmed.ibrahim94@example.com,+44400281010,Istanbul,Turkey,2023-06-14,Loyal
+C0095,Fatima,Mohamed,fatima.mohamed95@example.com,+63696115913,Hargeisa,Somalia,2024-04-12,Returning
+C0096, ALI ,Farah,ali.farah96@example.com,+12415933049,Izmir,Turkey,2022-02-05,Returning
+C0097,Omar,Abdi,omar.abdi97@example.com,+75496232693,Sharjah,UAE,2025-09-21,At Risk
+C0098,Ismail,Omar,ismail.omar98@example.com,+90587205269,Ottawa,Canada,2023-12-22,Loyal
+C0099,Omar,Hassan,omar.hassan99@example.com,+41228370927,Manchester,United Kingdom,2023-01-30,Returning
+C0100,Ali,Abdi,ali.abdi100@example.com,+98663324548,New York,United States,2025-04-22,Loyal
+C0101,Yusuf,Mohamed,yusuf.mohamed101@example.com,+23424557359,Nairobi,Kenya,2024-01-10,New
+C0102,Hassan,Ali,hassan.ali102@example.com,+38848846217,Dire Dawa,Ethiopia,2025-02-07,Returning
+C0103,Amina,Osman,amina.osman103@example.com,+61614015466,Istanbul,Turkey,2023-08-06,At Risk
+C0104,Hassan,Abdi,hassan.abdi104@example.com,+15982739959,Toronto,Canada,2024-09-05,New
+C0105,Fatima,Osman,fatima.osman105@example.com,+88157562304,Abu Dhabi,UAE,2025-07-13,Returning
+C0106,Fatima,Mohamed,fatima.mohamed106@example.com,+72920814900,Dire Dawa,Ethiopia,2022-08-31,At Risk
+C0107,Nura,Farah,nura.farah107@example.com,+39731924051,Atlanta,United States,2024-06-25,At Risk
+C0108,Hassan,Osman,hassan.osman108@example.com,+98323110563,Birmingham,United Kingdom,2022-07-23,Returning
+C0109,Fatima,Ahmed,fatima.ahmed109@example.com,+23692697161,Birmingham,United Kingdom,2023-05-07,New
+C0110,Ibrahim,Farah,ibrahim.farah110@example.com,+77604564682,Addis Ababa,Ethiopia,2025-11-12,Loyal
+C0111,Yusuf,Said,yusuf.said111@example.com,+90587512424,Hargeisa,Somalia,2023-08-03,New
+C0112,Maryan,Warsame,maryan.warsame112@example.com,+70341387305,Chicago,United States,2022-08-24,Returning
+C0113,Fatima,Ali,fatima.ali113@example.com,+40738923667,London,United Kingdom,2022-12-06,Loyal
+C0114,Zahra,Said,zahra.said114@example.com,+90532190231,Istanbul,Turkey,2023-09-15,Loyal
+C0115,Fatima,Osman,fatima.osman115@example.com,+56888699799,Ankara,Turkey,2022-03-23,Loyal
+C0116,Fatima,Mohamed,fatima.mohamed116@example.com,+74730418447,London,United Kingdom,2025-10-12,New
+C0117,Hassan,Ibrahim,hassan.ibrahim117@example.com,+61657233178,Birmingham,United Kingdom,2022-12-25,At Risk
+C0118,Ibrahim,Nur,ibrahim.nur118@example.com,+12604669821,,United Kingdom,2024-10-04,Loyal
+C0119,Sahra,Nur,sahra.nur119@example.com,+21454123990,Abu Dhabi,UAE,2022-08-03,At Risk
+C0120,Nura,Jama,nura.jama120@example.com,+5588365604,Ankara,Turkey,2025-01-31,New
+C0121,Sahra,Hassan,sahra.hassan121@example.com,+66985758835,Ottawa,Canada,2024-04-07,New
+C0122,Hassan,Mohamed,hassan.mohamed122@example.com,+47768548027,Ankara,Turkey,2024-11-27,At Risk
+C0123,Maryan,Abdi,maryan.abdi123@example.com,+17409268943,Istanbul,Turkey,2025-01-29,At Risk
+C0124,Amina,Nur,amina.nur124@example.com,+31862123506,Istanbul,Turkey,2025-05-31,Returning
+C0125,Amina,Yusuf,amina.yusuf125@example.com,+12341270488,Birmingham,United Kingdom,2024-04-15,New
+C0126,Khadija,Farah,khadija.farah126@example.com,+66857429971,Istanbul,Turkey,2023-08-21,Loyal
+C0127,Ali,Mohamed,ali.mohamed127@example.com,+71255308128,Abu Dhabi,UAE,2024-07-24,At Risk
+C0128,Hodan,Said,hodan.said128@example.com,+9396618390,Atlanta,United States,2022-10-07,At Risk
+C0129,Layla,Jama,layla.jama129@example.com,+37879591310,Montreal,Canada,2022-01-06,Loyal
+C0130,Zahra,Yusuf,zahra.yusuf130@example.com,+45456954682,Istanbul,Turkey,2024-09-18,At Risk
+C0131,Maryan,Said,maryan.said131@example.com,+74511211819,Ankara,Turkey,2023-05-05,Returning
+C0132,Sahra,Said,,+91971243675,Dubai,UAE,2024-08-26,At Risk
+C0133,Khadija,Farah,khadija.farah133@example.com,+17639331014,Sharjah,UAE,2022-03-17,Loyal
+C0134,Mohamed,Yusuf,mohamed.yusuf134@example.com,+2875718152,Mombasa,Kenya,2024-07-24,Returning
+C0135,Khadija,Hassan,khadija.hassan135@example.com,+34463527356,Sharjah,UAE,2024-08-19,At Risk
+C0136,Ismail,Warsame,ismail.warsame136@example.com,+81871716956,Mombasa,Kenya,2023-10-11,At Risk
+C0137,Omar,Nur,omar.nur137@example.com,+37344261532,Mogadishu,Somalia,2025-11-02,New
+C0138,Mohamed,Farah,mohamed.farah138@example.com,+89421549249,,UAE,2022-12-07,New
+C0139,Hassan,Abdi,hassan.abdi139@example.com,+48562446417,Garowe,Somalia,2024-01-05,Returning
+C0140,Ibrahim,Osman,ibrahim.osman140@example.com,+24282518553,Atlanta,United States,2025-10-28,Returning
+C0141,Nura,Osman,nura.osman141@example.com,+31634366139,Kisumu,Kenya,2025-10-31,Returning
+C0142,Layla,Farah,layla.farah142@example.com,+86110090412,Chicago,United States,2023-06-07,At Risk
+C0143,Ismail,Ahmed,ismail.ahmed143@example.com,+57471048258,Birmingham,United Kingdom,2022-06-01,Loyal
+C0144,Layla,Farah,layla.farah144@example.com,+26513061224,Sharjah,UAE,2023-09-11,At Risk
+C0145,Nura,Osman,nura.osman145@example.com,+74417690559,Nairobi,Kenya,2024-01-06,Loyal
+C0146,Layla,Ali,layla.ali146@example.com,+88935705734,Kismayo,Somalia,2025-03-05,New
+C0147,Omar,Osman,omar.osman147@example.com,+29783563240,Ankara,Turkey,2023-12-23,Returning
+C0148,Khadija,Nur,khadija.nur148@example.com,+81794002948,Birmingham,United Kingdom,2022-07-18,New
+C0149,Hassan,Osman,hassan.osman149@example.com,+94241102355,Manchester,United Kingdom,2024-01-18,New
+C0150,Ibrahim,Ahmed,ibrahim.ahmed150@example.com,+17944511703,Manchester,United Kingdom,2023-02-16,Loyal
+C0151,Layla,Jama,layla.jama151@example.com,+38901611993,London,United Kingdom,2024-09-13,Loyal
+C0152, FATIMA ,Ahmed,fatima.ahmed152@example.com,+87877621770,Mombasa,Kenya,2023-04-08,At Risk
+C0153,Nura,Ali,nura.ali153@example.com,+69232702394,Toronto,Canada,2023-06-26,At Risk
+C0154,Layla,Osman,layla.osman154@example.com,+82498866784,Montreal,Canada,2024-02-20,New
+C0155,Amina,Osman,amina.osman155@example.com,+42755070775,Chicago,United States,2025-02-23,Returning
+C0156,Zahra,Said,zahra.said156@example.com,+84538404342,Kisumu,Kenya,2023-09-11,New
+C0157,Hassan,Abdi,hassan.abdi157@example.com,+15204359116,Addis Ababa,Ethiopia,2024-10-05,Returning
+C0158,Zahra,Omar,zahra.omar158@example.com,+96847843987,Dire Dawa,Ethiopia,2025-10-05,At Risk
+C0159,Mohamed,Jama,mohamed.jama159@example.com,+79538211092,Dire Dawa,Ethiopia,2024-09-29,Loyal
+C0160,Maryan,Farah,maryan.farah160@example.com,+31489431174,Garowe,Somalia,2024-06-29,New
+C0161,Ahmed,Ali,ahmed.ali161@example.com,+36303805386,Montreal,Canada,2024-03-26,New
+C0162,Maryan,Nur,maryan.nur162@example.com,+77122932394,Istanbul,Turkey,2025-08-02,New
+C0163,Khadija,Ibrahim,khadija.ibrahim163@example.com,+27173669588,Toronto,Canada,2025-03-02,Returning
+C0164,Sahra,Ibrahim,sahra.ibrahim164@example.com,+77103044648,New York,United States,2022-10-30,Loyal
+C0165,Ismail,Abdi,ismail.abdi165@example.com,+15809805235,Addis Ababa,Ethiopia,2022-12-24,New
+C0166,Ahmed,Ibrahim,ahmed.ibrahim166@example.com,+76447646966,Addis Ababa,Ethiopia,2023-05-03,New
+C0167,Hassan,Ahmed,hassan.ahmed167@example.com,+68222030010,Dire Dawa,Ethiopia,2024-05-12,New
+C0168,Ahmed,Yusuf,ahmed.yusuf168@example.com,+14585337126,Ankara,,2025-04-30,Returning
+C0169,Zahra,Nur,zahra.nur169@example.com,+8614302907,Garowe,Somalia,2022-03-05,At Risk
+C0170,Mohamed,Farah,mohamed.farah170@example.com,+10186748119,Sharjah,UAE,2024-06-27,Loyal
+C0171,Khadija,Abdi,khadija.abdi171@example.com,+82728530544,Addis Ababa,Ethiopia,2025-07-02,Loyal
+C0172,Hodan,Abdi,hodan.abdi172@example.com,+65750072069,Sharjah,UAE,2024-07-18,At Risk
+C0173,Mohamed,Jama,mohamed.jama173@example.com,+84925667446,Kisumu,Kenya,2025-09-02,Returning
+C0174,Omar,Warsame,omar.warsame174@example.com,+59528133274,Abu Dhabi,UAE,2023-11-26,At Risk
+C0175,Ibrahim,Omar,,+33501902658,Mombasa,Kenya,2025-09-24,Returning
+C0176,Fatima,Jama,fatima.jama176@example.com,+12563723880,Istanbul,Turkey,2022-06-24,New
+C0177,Ismail,Ali,ismail.ali177@example.com,+72703102938,Toronto,Canada,2025-04-16,Loyal
+C0178,Ahmed,Jama,,+97554124989,Mombasa,Kenya,2025-09-24,New
+C0179,Yusuf,Omar,yusuf.omar179@example.com,+74644830077,Birmingham,United Kingdom,2022-08-01,Returning
+C0180,Omar,Jama,omar.jama180@example.com,+45697285504,Dire Dawa,Ethiopia,2022-08-10,Loyal
+C0181,Omar,Ibrahim,omar.ibrahim181@example.com,+72924024405,Mombasa,Kenya,2024-05-28,New
+C0182,Abdi,Abdi,,+98431769776,London,United Kingdom,2025-12-10,Loyal
+C0183,Abdi,Jama,abdi.jama183@example.com,+73805818425,Toronto,Canada,2022-10-21,At Risk
+C0184,Amina,Hassan,amina.hassan184@example.com,+28503935666,Nairobi,Kenya,2024-12-22,At Risk
+C0185,Abdi,Omar,abdi.omar185@example.com,+93448303473,Ankara,Turkey,2023-10-01,New
+C0186,Abdi,Ibrahim,abdi.ibrahim186@example.com,+7823668399,Hargeisa,Somalia,2025-06-19,New
+C0187,Ibrahim,Farah,ibrahim.farah187@example.com,+57544726404,Manchester,United Kingdom,2025-05-28,Loyal
+C0188,Mohamed,Omar,mohamed.omar188@example.com,+15404133583,Atlanta,United States,2024-05-30,At Risk
+C0189,Omar,Warsame,omar.warsame189@example.com,+8108253947,London,United Kingdom,2025-05-12,Returning
+C0190,Khadija,Ibrahim,khadija.ibrahim190@example.com,+38452318696,London,United Kingdom,2023-06-08,New
+C0191,Ibrahim,Ahmed,ibrahim.ahmed191@example.com,+49671855941,Kismayo,Somalia,2022-09-22,Returning
+C0192,Nura,Jama,nura.jama192@example.com,+56120123575,Toronto,Canada,2022-03-28,At Risk
+C0193,Ibrahim,Osman,ibrahim.osman193@example.com,,Mombasa,Kenya,2024-04-08,At Risk
+C0194,Nura,Ali,nura.ali194@example.com,+22960413104,,,2023-10-28,At Risk
+C0195,Ibrahim,Jama,ibrahim.jama195@example.com,+32567804106,Toronto,Canada,2022-08-05,At Risk
+C0196,Yusuf,Said,yusuf.said196@example.com,+29457629711,Mombasa,Kenya,2023-11-27,Returning
+C0197,Mohamed,Yusuf,mohamed.yusuf197@example.com,+25933468715,Kisumu,Kenya,2024-11-10,Loyal
+C0198,Khadija,Mohamed,khadija.mohamed198@example.com,+19374843786,Montreal,Canada,2022-07-30,Returning
+C0199,Fatima,Ahmed,fatima.ahmed199@example.com,+64598165815,Addis Ababa,Ethiopia,2025-07-10,At Risk
+C0200,Sahra,Ahmed,sahra.ahmed200@example.com,+9603500181,Montreal,Canada,2024-06-19,At Risk
+C0201,Hassan,Omar,hassan.omar201@example.com,+10433297890,Manchester,,2024-11-05,At Risk
+C0202,Hassan,Omar,hassan.omar202@example.com,+10792205349,Istanbul,Turkey,2023-08-11,New
+C0203,Ismail,Ibrahim,ismail.ibrahim203@example.com,+58969533218,Abu Dhabi,UAE,2022-03-26,Returning
+C0204,Ali,Yusuf,ali.yusuf204@example.com,+8583745511,Montreal,Canada,2022-11-05,New
+C0205,Fatima,Yusuf,fatima.yusuf205@example.com,+23142028540,Montreal,Canada,2025-08-16,Returning
+C0206,Hodan,Yusuf,hodan.yusuf206@example.com,+21490732457,Ankara,Turkey,2025-06-02,Loyal
+C0207,Ibrahim,Ibrahim,ibrahim.ibrahim207@example.com,+87741975062,Manchester,United Kingdom,2023-11-24,New
+C0208,Sahra,Hassan,sahra.hassan208@example.com,+87515070154,Toronto,Canada,2025-02-16,Loyal
+C0209,Khadija,Omar,khadija.omar209@example.com,+75812548074,Birmingham,United Kingdom,2022-06-16,Returning
+C0210,Nura,Ahmed,nura.ahmed210@example.com,+91190966348,Ottawa,Canada,2025-05-03,Loyal
+C0211,Sahra,Jama,sahra.jama211@example.com,+86854658900,Sharjah,UAE,2022-09-19,New
+C0212,Ahmed,Ali,ahmed.ali212@example.com,+40293555835,Sharjah,UAE,2024-01-13,Returning
+C0213,Maryan,Mohamed,maryan.mohamed213@example.com,+20182855381,Ottawa,Canada,2022-10-09,Loyal
+C0214,Ismail,Jama,ismail.jama214@example.com,+5810741110,Kisumu,Kenya,2024-12-14,Loyal
+C0215,Khadija,Ahmed,khadija.ahmed215@example.com,+89927959968,Dire Dawa,Ethiopia,2023-01-06,Returning
+C0216,Ibrahim,Omar,ibrahim.omar216@example.com,+93355046107,Istanbul,Turkey,2025-10-17,At Risk
+C0217,Zahra,Mohamed,zahra.mohamed217@example.com,+31432288618,Birmingham,United Kingdom,2024-12-29,At Risk
+C0218,Zahra,Farah,zahra.farah218@example.com,+49639991949,Chicago,United States,2023-08-01,At Risk
+C0219,Khadija,Jama,khadija.jama219@example.com,+7788460744,Addis Ababa,Ethiopia,2023-05-28,At Risk
+C0220,Mohamed,Said,mohamed.said220@example.com,+16406084084,Montreal,Canada,2024-11-22,New
+C0221,Zahra,Yusuf,,+56198476695,Dire Dawa,Ethiopia,2022-10-29,Returning
+C0222,Amina,Warsame,amina.warsame222@example.com,+51639026034,Ankara,Turkey,2022-04-20,Loyal
+C0223,Fatima,Omar,fatima.omar223@example.com,+4442185272,Chicago,United States,2023-04-05,New
+C0224,Khadija,Ali,khadija.ali224@example.com,+61847401602,Toronto,Canada,2023-08-11,Returning
+C0225,Amina,Hassan,amina.hassan225@example.com,+33331557515,Ankara,Turkey,2022-02-08,Returning
+C0226,Yusuf,Mohamed,yusuf.mohamed226@example.com,+16151270577,Dubai,UAE,2023-09-09,Returning
+C0227,Zahra,Hassan,zahra.hassan227@example.com,+64740743666,Sharjah,UAE,2022-08-16,New
+C0228,Khadija,Abdi,khadija.abdi228@example.com,+1760146764,Atlanta,United States,2024-05-29,Loyal
+C0229,Ibrahim,Ahmed,ibrahim.ahmed229@example.com,+86191927283,Atlanta,United States,2025-09-22,Loyal
+C0230,Ismail,Yusuf,ismail.yusuf230@example.com,+71121833792,Kisumu,Kenya,2024-11-05,At Risk
+C0231,Nura,Omar,nura.omar231@example.com,+96117439966,Istanbul,Turkey,2023-06-04,Loyal
+C0232,Omar,Said,,+81211308231,,Kenya,2025-09-07,Loyal
+C0233,Ahmed,Yusuf,ahmed.yusuf233@example.com,+83288000513,Addis Ababa,Ethiopia,2023-11-25,At Risk
+C0234, ABDI ,Ibrahim,abdi.ibrahim234@example.com,,Izmir,Turkey,2022-10-04,At Risk
+C0235, MARYAN ,Ali,maryan.ali235@example.com,+6438868427,Garowe,Somalia,2023-02-13,Loyal
+C0236,Ali,Abdi,ali.abdi236@example.com,+97794604127,Sharjah,UAE,2022-03-16,Returning
+C0237,Hassan,Jama,hassan.jama237@example.com,+43393364102,Manchester,United Kingdom,2025-09-04,New
+C0238,Nura,Said,nura.said238@example.com,+50464037804,Ottawa,Canada,2024-06-19,Returning
+C0239, ALI ,Omar,ali.omar239@example.com,+35960226208,Izmir,Turkey,2024-11-29,New
+C0240,Ibrahim,Osman,ibrahim.osman240@example.com,+70415429295,,UAE,2023-01-05,Loyal
+C0241, SAHRA ,Nur,sahra.nur241@example.com,+40578798403,Nairobi,Kenya,2023-08-29,At Risk
+C0242,Ahmed,Farah,ahmed.farah242@example.com,+94478557676,Dire Dawa,Ethiopia,2022-03-28,At Risk
+C0243,Hassan,Hassan,hassan.hassan243@example.com,+82536164913,Birmingham,United Kingdom,2025-10-06,Loyal
+C0244,Khadija,Jama,khadija.jama244@example.com,+87938927341,Addis Ababa,Ethiopia,2025-05-29,At Risk
+C0245,Fatima,Mohamed,fatima.mohamed245@example.com,,Hargeisa,Somalia,2025-08-14,At Risk
+C0246,Zahra,Omar,zahra.omar246@example.com,+57919355714,Hargeisa,Somalia,2024-02-01,New
+C0247,Nura,Omar,nura.omar247@example.com,+36368018471,Dire Dawa,Ethiopia,2025-08-23,New
+C0248,Ali,Yusuf,,+72226444910,Hargeisa,Somalia,2024-03-03,Loyal
+C0249,Zahra,Mohamed,zahra.mohamed249@example.com,+37845156039,Birmingham,United Kingdom,2025-06-07,At Risk
+C0250,Khadija,Jama,,+58285388355,New York,United States,2022-06-01,At Risk
+C0251,Sahra,Nur,sahra.nur251@example.com,+91169727803,Kisumu,Kenya,2023-12-13,Loyal
+C0252,Abdi,Ibrahim,abdi.ibrahim252@example.com,,London,United Kingdom,2024-01-11,New
+C0253,Omar,Ibrahim,omar.ibrahim253@example.com,+4487509692,New York,United States,2024-10-08,Loyal
+C0254,Khadija,Osman,khadija.osman254@example.com,+9432098383,Izmir,Turkey,2022-06-26,At Risk
+C0255,Ibrahim,Ibrahim,ibrahim.ibrahim255@example.com,+74179189225,Izmir,Turkey,2024-04-18,Returning
+C0256,Fatima,Farah,fatima.farah256@example.com,+88655511084,Montreal,Canada,2024-08-12,Loyal
+C0257,Khadija,Warsame,khadija.warsame257@example.com,+8992699085,Addis Ababa,Ethiopia,2024-10-26,New
+C0258, ABDI ,Ahmed,abdi.ahmed258@example.com,+91342096876,Dire Dawa,Ethiopia,2023-10-23,Loyal
+C0259,Layla,Mohamed,layla.mohamed259@example.com,+71394689553,London,United Kingdom,2025-07-24,Returning
+C0260,Ismail,Hassan,ismail.hassan260@example.com,+83281071418,Birmingham,United Kingdom,2024-10-26,Returning
+C0261,Hassan,Jama,hassan.jama261@example.com,+11148814238,Dire Dawa,Ethiopia,2022-02-28,Loyal
+C0262,Ibrahim,Osman,ibrahim.osman262@example.com,+4634764290,Atlanta,United States,2025-08-01,Loyal
+C0263,Omar,Ibrahim,omar.ibrahim263@example.com,+52419367188,,United Kingdom,2025-11-03,At Risk
+C0264,Hassan,Ahmed,hassan.ahmed264@example.com,+54619960692,Kisumu,Kenya,2024-06-19,At Risk
+C0265,Khadija,Omar,khadija.omar265@example.com,+94470838810,Chicago,United States,2023-10-16,At Risk
+C0266,Hodan,Yusuf,hodan.yusuf266@example.com,,Dire Dawa,Ethiopia,2022-08-06,At Risk
+C0267,Zahra,Mohamed,zahra.mohamed267@example.com,+13154337019,Mombasa,Kenya,2022-10-16,Loyal
+C0268,Ibrahim,Mohamed,ibrahim.mohamed268@example.com,+42720286733,Sharjah,UAE,2022-11-24,Loyal
+C0269,Ali,Yusuf,ali.yusuf269@example.com,+64431292818,New York,United States,2024-08-14,At Risk
+C0270,Nura,Yusuf,nura.yusuf270@example.com,+31331009561,Mogadishu,Somalia,2024-07-25,Loyal
+C0271,Yusuf,Farah,yusuf.farah271@example.com,+84822113500,Mogadishu,Somalia,2025-05-08,At Risk
+C0272,Amina,Jama,amina.jama272@example.com,+56243811545,Birmingham,United Kingdom,2022-08-09,Loyal
+C0273,Ahmed,Ali,ahmed.ali273@example.com,+7712335251,Ottawa,Canada,2024-03-31,Returning
+C0274,Yusuf,Hassan,yusuf.hassan274@example.com,+65583564328,Montreal,Canada,2024-03-02,Loyal
+C0275,Mohamed,Warsame,mohamed.warsame275@example.com,+44698967370,Nairobi,Kenya,2024-02-04,Loyal
+C0276,Hodan,Warsame,hodan.warsame276@example.com,,Addis Ababa,Ethiopia,2024-10-21,New
+C0277,Ali,Yusuf,ali.yusuf277@example.com,+20750967273,Dire Dawa,Ethiopia,2024-07-24,Returning
+C0278,Sahra,Ahmed,,+79893838119,Montreal,,2024-03-15,Loyal
+C0279,Hodan,Yusuf,hodan.yusuf279@example.com,+91704435323,Montreal,Canada,2024-09-30,Loyal
+C0280,Ahmed,Omar,ahmed.omar280@example.com,+15547256709,Istanbul,Turkey,2025-10-11,Loyal
+C0281,Layla,Nur,layla.nur281@example.com,+74344322679,Kismayo,Somalia,2025-03-30,New
+C0282,Hodan,Nur,,+49258672959,Istanbul,Turkey,2025-06-23,Returning
+C0283,Maryan,Ali,maryan.ali283@example.com,+41549661921,Mogadishu,Somalia,2024-06-22,Returning
+C0284,Maryan,Warsame,maryan.warsame284@example.com,+79606382505,Sharjah,UAE,2024-10-24,New
+C0285, ISMAIL ,Omar,ismail.omar285@example.com,+62664226794,Addis Ababa,Ethiopia,2025-09-18,At Risk
+C0286,Zahra,Yusuf,zahra.yusuf286@example.com,+70480412754,Toronto,Canada,2023-12-03,Loyal
+C0287,Omar,Abdi,omar.abdi287@example.com,+39341449138,Istanbul,Turkey,2025-02-16,Loyal
+C0288,Maryan,Said,maryan.said288@example.com,+63440419907,Birmingham,United Kingdom,2025-12-14,At Risk
+C0289,Layla,Abdi,layla.abdi289@example.com,+74826517607,Montreal,Canada,2022-09-07,At Risk
+C0290, KHADIJA ,Abdi,khadija.abdi290@example.com,+37866803374,Abu Dhabi,UAE,2022-03-28,New
+C0291,Layla,Said,layla.said291@example.com,+28316968866,Ottawa,Canada,2024-09-08,Loyal
+C0292,Mohamed,Osman,mohamed.osman292@example.com,+31360337343,London,United Kingdom,2025-04-16,New
+C0293,Omar,Ali,omar.ali293@example.com,+53454650074,Atlanta,United States,2022-07-25,At Risk
+C0294,Khadija,Ali,khadija.ali294@example.com,+21536913550,,Kenya,2025-02-01,At Risk
+C0295,Maryan,Ibrahim,maryan.ibrahim295@example.com,+42406462391,Izmir,Turkey,2023-08-12,New
+C0296,Omar,Yusuf,omar.yusuf296@example.com,+23548700579,Kisumu,Kenya,2022-03-18,Returning
+C0297,Ali,Ahmed,ali.ahmed297@example.com,+5109950544,Kismayo,Somalia,2023-08-16,Loyal
+C0298,Yusuf,Farah,yusuf.farah298@example.com,+70662982736,Mombasa,Kenya,2025-08-06,At Risk
+C0299,Layla,Mohamed,layla.mohamed299@example.com,+43274476883,Dire Dawa,Ethiopia,2022-08-19,At Risk
+C0300,Abdi,Ali,,+38709650444,Birmingham,United Kingdom,2023-11-22,Returning
+C0301,Ibrahim,Yusuf,ibrahim.yusuf301@example.com,+12530391423,Dire Dawa,Ethiopia,2023-11-03,New
+C0302,Ali,Omar,ali.omar302@example.com,+1380016058,Addis Ababa,Ethiopia,2023-05-24,At Risk
+C0303,Layla,Omar,layla.omar303@example.com,+75876189202,Chicago,United States,2023-09-11,New
+C0304,Ahmed,Said,ahmed.said304@example.com,+8817029885,Birmingham,United Kingdom,2023-04-29,New
+C0305,Abdi,Warsame,abdi.warsame305@example.com,+65855438611,Ankara,Turkey,2025-11-06,Loyal
+C0306, YUSUF ,Omar,yusuf.omar306@example.com,+29335287540,Kisumu,Kenya,2025-06-12,Returning
+C0307,Zahra,Said,zahra.said307@example.com,+48546510829,Istanbul,Turkey,2025-05-25,At Risk
+C0308,Fatima,Yusuf,fatima.yusuf308@example.com,+68855663125,New York,United States,2024-07-03,Loyal
+C0309,Mohamed,Ali,mohamed.ali309@example.com,+65317064188,Kisumu,Kenya,2025-01-26,Returning
+C0310,Hodan,Farah,hodan.farah310@example.com,+88320548167,Dire Dawa,Ethiopia,2022-08-27,At Risk
+C0311,Zahra,Ibrahim,zahra.ibrahim311@example.com,+59241674152,Kisumu,Kenya,2022-04-24,At Risk
+C0312,Hassan,Yusuf,hassan.yusuf312@example.com,+87966418765,Izmir,Turkey,2024-08-04,Loyal
+C0313,Layla,Jama,layla.jama313@example.com,+96333969748,Kismayo,Somalia,2022-01-07,New
+C0314,Ahmed,Said,ahmed.said314@example.com,+70164698991,Kismayo,Somalia,2022-05-11,New
+C0315,Yusuf,Warsame,yusuf.warsame315@example.com,+99245415636,Istanbul,Turkey,2023-01-04,At Risk
+C0316,Zahra,Jama,zahra.jama316@example.com,+49186167773,Ottawa,Canada,2024-02-13,Returning
+C0317,Abdi,Yusuf,abdi.yusuf317@example.com,+68236737888,Toronto,Canada,2024-03-15,Returning
+C0318,Yusuf,Farah,yusuf.farah318@example.com,+93684593732,Mogadishu,Somalia,2025-10-11,At Risk
+C0319,Omar,Farah,omar.farah319@example.com,+20395976645,Dubai,UAE,2023-12-10,Returning
+C0320,Ibrahim,Osman,ibrahim.osman320@example.com,+31321278458,Nairobi,Kenya,2022-02-02,New
+C0321,Hassan,Farah,hassan.farah321@example.com,+87855147872,Kisumu,Kenya,2025-05-09,New
+C0322,Hassan,Warsame,hassan.warsame322@example.com,+30679562681,Atlanta,United States,2024-06-17,Returning
+C0323,Hodan,Abdi,hodan.abdi323@example.com,+94718593766,Hargeisa,Somalia,2023-04-25,Loyal
+C0324,Yusuf,Ahmed,yusuf.ahmed324@example.com,+67337342839,Toronto,Canada,2025-09-14,At Risk
+C0325,Hassan,Yusuf,hassan.yusuf325@example.com,+95288047830,Manchester,United Kingdom,2025-04-26,At Risk
+C0326,Ahmed,Nur,ahmed.nur326@example.com,+49943751263,Istanbul,Turkey,2025-10-06,Loyal
+C0327,Khadija,Abdi,,+24910048118,Abu Dhabi,UAE,2024-02-10,At Risk
+C0328,Yusuf,Jama,yusuf.jama328@example.com,+19965195567,New York,United States,2025-12-20,At Risk
+C0329,Ibrahim,Yusuf,ibrahim.yusuf329@example.com,+18517061783,Kismayo,Somalia,2024-12-21,Returning
+C0330,Sahra,Nur,sahra.nur330@example.com,+58498441427,London,United Kingdom,2022-06-11,New
+C0331, LAYLA ,Warsame,layla.warsame331@example.com,+78747382621,New York,United States,2025-10-11,New
+C0332,Ismail,Mohamed,ismail.mohamed332@example.com,+27457517705,Nairobi,Kenya,2024-09-08,Loyal
+C0333,Maryan,Said,maryan.said333@example.com,+96909956465,Hargeisa,Somalia,2022-08-29,At Risk
+C0334,Maryan,Warsame,maryan.warsame334@example.com,+71445331485,Atlanta,United States,2023-05-06,Loyal
+C0335,Ismail,Nur,ismail.nur335@example.com,+40380849661,Abu Dhabi,UAE,2024-01-06,Loyal
+C0336,Mohamed,Ibrahim,mohamed.ibrahim336@example.com,+98443847870,Ankara,Turkey,2024-08-19,Returning
+C0337,Ibrahim,Ali,ibrahim.ali337@example.com,+29895913682,Ottawa,Canada,2025-02-26,Returning
+C0338,Ismail,Osman,ismail.osman338@example.com,+93548371040,Garowe,Somalia,2025-04-01,Loyal
+C0339,Sahra,Mohamed,sahra.mohamed339@example.com,+73994816400,Addis Ababa,Ethiopia,2024-02-17,Returning
+C0340,Sahra,Abdi,sahra.abdi340@example.com,+93789014168,Izmir,Turkey,2024-09-27,At Risk
+C0341,Ahmed,Ahmed,ahmed.ahmed341@example.com,+93686849648,Istanbul,Turkey,2022-10-14,At Risk
+C0342,Hodan,Ali,,+86152091933,Addis Ababa,Ethiopia,2022-06-02,New
+C0343,Omar,Hassan,omar.hassan343@example.com,+20109815572,Dubai,UAE,2025-12-19,Returning
+C0344,Hassan,Osman,hassan.osman344@example.com,+86761982621,Ankara,Turkey,2025-07-30,At Risk
+C0345,Amina,Yusuf,amina.yusuf345@example.com,+53112724887,Istanbul,Turkey,2025-02-03,New
+C0346,Yusuf,Ali,yusuf.ali346@example.com,+90823737375,Birmingham,United Kingdom,2024-10-25,At Risk
+C0347,Mohamed,Yusuf,mohamed.yusuf347@example.com,+31306085476,Addis Ababa,Ethiopia,2022-11-01,Loyal
+C0348,Nura,Hassan,nura.hassan348@example.com,+52592845076,Ottawa,Canada,2024-02-04,Returning
+C0349,Fatima,Nur,fatima.nur349@example.com,+98134020981,Chicago,United States,2025-08-23,New
+C0350,Nura,Yusuf,nura.yusuf350@example.com,+8783703040,Abu Dhabi,UAE,2024-09-01,New
+C0351,Ali,Jama,ali.jama351@example.com,+83942217648,Addis Ababa,Ethiopia,2024-06-07,Loyal
+C0352,Hassan,Mohamed,hassan.mohamed352@example.com,+89708579840,,Kenya,2023-03-09,At Risk
+C0353,Fatima,Nur,fatima.nur353@example.com,+70705064109,London,United Kingdom,2023-07-29,New
+C0354,Amina,Mohamed,amina.mohamed354@example.com,,Dire Dawa,Ethiopia,2025-04-17,At Risk
+C0355,Abdi,Osman,abdi.osman355@example.com,+73996199211,Mombasa,Kenya,2023-05-08,At Risk
+C0356,Khadija,Ibrahim,khadija.ibrahim356@example.com,+93184211091,Ottawa,Canada,2025-11-12,Loyal
+C0357,Ibrahim,Mohamed,ibrahim.mohamed357@example.com,+44749794986,Mogadishu,Somalia,2022-06-05,At Risk
+C0358,Layla,Ibrahim,layla.ibrahim358@example.com,+63344961731,Toronto,Canada,2024-07-11,Loyal
+C0359,Abdi,Nur,abdi.nur359@example.com,,Abu Dhabi,UAE,2025-04-14,New
+C0360,Fatima,Hassan,fatima.hassan360@example.com,+20508021882,London,United Kingdom,2023-07-03,Returning
+C0361,Ahmed,Hassan,ahmed.hassan361@example.com,,Abu Dhabi,UAE,2022-07-07,At Risk
+C0362,Mohamed,Ahmed,mohamed.ahmed362@example.com,+24562760731,Ottawa,Canada,2022-06-28,At Risk
+C0363,Amina,Hassan,amina.hassan363@example.com,+71199926988,Dubai,UAE,2023-12-26,Loyal
+C0364,Yusuf,Warsame,,+11878295151,Dubai,UAE,2024-03-05,Returning
+C0365,Abdi,Ahmed,abdi.ahmed365@example.com,+39388199600,Dire Dawa,Ethiopia,2023-07-05,At Risk
+C0366,Abdi,Warsame,abdi.warsame366@example.com,+54421856529,Addis Ababa,Ethiopia,2023-07-20,At Risk
+C0367,Layla,Mohamed,layla.mohamed367@example.com,+64737594763,Mombasa,Kenya,2025-07-04,Returning
+C0368,Khadija,Abdi,khadija.abdi368@example.com,+51456715514,Istanbul,Turkey,2022-01-14,At Risk
+C0369,Sahra,Warsame,sahra.warsame369@example.com,+77246162540,Ottawa,Canada,2025-08-26,Loyal
+C0370,Maryan,Farah,maryan.farah370@example.com,+23527606494,Montreal,Canada,2023-10-06,Loyal
+C0371,Ali,Osman,ali.osman371@example.com,+42503786306,Birmingham,United Kingdom,2023-05-12,Loyal
+C0372,Mohamed,Osman,mohamed.osman372@example.com,+76685864775,Abu Dhabi,UAE,2023-02-14,Returning
+C0373,Maryan,Farah,maryan.farah373@example.com,+89174258554,Kismayo,Somalia,2023-08-20,At Risk
+C0374,Yusuf,Mohamed,yusuf.mohamed374@example.com,+85265510032,Istanbul,Turkey,2023-06-02,At Risk
+C0375,Zahra,Osman,zahra.osman375@example.com,+75530361198,Dubai,UAE,2024-09-08,At Risk
+C0376,Ismail,Osman,ismail.osman376@example.com,+11217434526,Garowe,Somalia,2025-07-30,Returning
+C0377,Hassan,Osman,hassan.osman377@example.com,+87794435663,Toronto,Canada,2025-08-14,At Risk
+C0378,Mohamed,Ali,mohamed.ali378@example.com,+34338371847,Ottawa,Canada,2022-07-21,Returning
+C0379,Nura,Farah,nura.farah379@example.com,+76841351411,Ankara,Turkey,2025-10-23,Returning
+C0380,Ali,Hassan,ali.hassan380@example.com,+54192185888,Toronto,Canada,2023-08-29,New
+C0381,Yusuf,Omar,yusuf.omar381@example.com,+27659542785,Dire Dawa,Ethiopia,2024-07-21,At Risk
+C0382,Mohamed,Farah,mohamed.farah382@example.com,+58442426442,Ottawa,Canada,2025-11-27,New
+C0383,Mohamed,Ali,mohamed.ali383@example.com,+83217427280,London,United Kingdom,2023-12-04,Returning
+C0384,Abdi,Yusuf,abdi.yusuf384@example.com,+43701133236,Atlanta,United States,2022-11-24,At Risk
+C0385,Nura,Nur,nura.nur385@example.com,+24787708952,Istanbul,Turkey,2023-01-13,At Risk
+C0386,Maryan,Farah,maryan.farah386@example.com,+55517509245,Dubai,UAE,2025-04-27,New
+C0387,Layla,Ibrahim,layla.ibrahim387@example.com,+9719922596,New York,United States,2025-12-12,New
+C0388,Sahra,Mohamed,sahra.mohamed388@example.com,+15381699808,Dire Dawa,Ethiopia,2024-07-26,At Risk
+C0389,Nura,Osman,nura.osman389@example.com,+76222655758,Montreal,Canada,2024-03-14,Loyal
+C0390,Abdi,Jama,abdi.jama390@example.com,+91959652076,Ottawa,Canada,2025-10-11,Loyal
+C0391,Khadija,Omar,khadija.omar391@example.com,+31427899285,Kisumu,Kenya,2022-08-30,New
+C0392,Khadija,Yusuf,khadija.yusuf392@example.com,+54740407346,Dire Dawa,Ethiopia,2024-03-06,Returning
+C0393,Abdi,Farah,abdi.farah393@example.com,+69844567935,Abu Dhabi,UAE,2025-07-25,Returning
+C0394,Yusuf,Ahmed,yusuf.ahmed394@example.com,+41584258607,Dire Dawa,,2023-01-19,New
+C0395,Ali,Ahmed,ali.ahmed395@example.com,+50702994164,Toronto,Canada,2023-02-04,At Risk
+C0396,Ali,Warsame,ali.warsame396@example.com,+63279587066,Sharjah,UAE,2024-06-28,New
+C0397,Yusuf,Ali,yusuf.ali397@example.com,+29677252858,Hargeisa,Somalia,2023-07-17,Loyal
+C0398,Ali,Yusuf,ali.yusuf398@example.com,+15714947037,Dire Dawa,Ethiopia,2024-11-12,New
+C0399,Ahmed,Yusuf,ahmed.yusuf399@example.com,+98871999153,Birmingham,United Kingdom,2022-03-27,At Risk
+C0400,Mohamed,Said,mohamed.said400@example.com,+97365785059,Chicago,United States,2025-08-31,Loyal
+C0401,Layla,Omar,layla.omar401@example.com,+57226042285,Kismayo,Somalia,2022-06-28,Returning
+C0402,Ahmed,Jama,ahmed.jama402@example.com,+81559740884,Atlanta,United States,2025-06-03,Returning
+C0403,Maryan,Ibrahim,maryan.ibrahim403@example.com,+73476685251,Addis Ababa,Ethiopia,2022-05-02,Loyal
+C0404,Yusuf,Abdi,yusuf.abdi404@example.com,+35652348887,Dire Dawa,Ethiopia,2025-03-18,New
+C0405,Hassan,Abdi,hassan.abdi405@example.com,+17853150998,Dire Dawa,Ethiopia,2025-09-05,Returning
+C0406,Sahra,Jama,sahra.jama406@example.com,+98826101325,New York,United States,2023-05-22,At Risk
+C0407,Layla,Nur,layla.nur407@example.com,+49585322421,Istanbul,Turkey,2024-04-28,New
+C0408,Hodan,Said,hodan.said408@example.com,+89496287154,Mombasa,Kenya,2023-07-24,At Risk
+C0409,Amina,Jama,amina.jama409@example.com,+94592256138,Ankara,Turkey,2022-07-10,Loyal
+C0410,Nura,Mohamed,nura.mohamed410@example.com,+28631196129,Kisumu,Kenya,2024-05-29,Loyal
+C0411,Sahra,Yusuf,sahra.yusuf411@example.com,+17707890457,Ottawa,Canada,2025-03-29,At Risk
+C0412,Hassan,Ali,hassan.ali412@example.com,+81941695219,Montreal,Canada,2022-07-23,At Risk
+C0413,Abdi,Farah,abdi.farah413@example.com,+1559346003,Mogadishu,Somalia,2024-07-23,Returning
+C0414,Abdi,Jama,abdi.jama414@example.com,+12802858478,Dire Dawa,Ethiopia,2023-07-16,Loyal
+C0415,Ahmed,Nur,ahmed.nur415@example.com,+22155606161,London,United Kingdom,2025-08-21,At Risk
+C0416,Omar,Warsame,omar.warsame416@example.com,+12855590022,Birmingham,United Kingdom,2025-09-04,New
+C0417,Ali,Hassan,ali.hassan417@example.com,+76342870588,Hargeisa,Somalia,2022-09-29,At Risk
+C0418,Sahra,Jama,sahra.jama418@example.com,+55845210115,Mogadishu,Somalia,2022-09-04,Returning
+C0419,Omar,Warsame,omar.warsame419@example.com,+94965389567,Istanbul,Turkey,2022-07-02,New
+C0420,Ahmed,Abdi,ahmed.abdi420@example.com,+49930496866,Mombasa,Kenya,2022-10-08,Returning
+C0421,Hodan,Osman,hodan.osman421@example.com,,Addis Ababa,Ethiopia,2022-01-18,Returning
+C0422, MARYAN ,Nur,maryan.nur422@example.com,+53761506578,Ankara,Turkey,2022-11-07,At Risk
+C0423,Mohamed,Ahmed,mohamed.ahmed423@example.com,+76883841357,New York,United States,2022-09-10,At Risk
+C0424,Sahra,Ibrahim,sahra.ibrahim424@example.com,+32397391755,Ottawa,Canada,2022-10-14,New
+C0425,Yusuf,Ibrahim,yusuf.ibrahim425@example.com,+4806957378,Atlanta,United States,2025-11-15,Loyal
+C0426,Hodan,Mohamed,hodan.mohamed426@example.com,+38793819512,Atlanta,United States,2024-03-13,New
+C0427,Nura,Hassan,nura.hassan427@example.com,+64785135687,Chicago,United States,2023-05-09,New
+C0428,Sahra,Ahmed,sahra.ahmed428@example.com,+73551898779,Garowe,Somalia,2024-03-03,Loyal
+C0429,Fatima,Ali,,+9114810579,Dire Dawa,Ethiopia,2025-04-17,Loyal
+C0430,Hassan,Ibrahim,hassan.ibrahim430@example.com,+65407613928,,United States,2024-03-26,At Risk
+C0431,Nura,Hassan,nura.hassan431@example.com,+69677303044,Sharjah,UAE,2025-08-04,Returning
+C0432,Yusuf,Hassan,yusuf.hassan432@example.com,+27967647911,London,United Kingdom,2024-11-13,Returning
+C0433,Fatima,Abdi,fatima.abdi433@example.com,+56883786839,Ottawa,Canada,2025-12-01,Returning
+C0434,Fatima,Warsame,fatima.warsame434@example.com,+59757448675,Hargeisa,Somalia,2022-08-26,New
+C0435,Abdi,Hassan,abdi.hassan435@example.com,+91247330045,Birmingham,United Kingdom,2022-01-26,New
+C0436,Ahmed,Yusuf,ahmed.yusuf436@example.com,+93378364310,Dire Dawa,Ethiopia,2024-11-25,Returning
+C0437,Layla,Said,layla.said437@example.com,+99131521039,Toronto,Canada,2022-08-30,Loyal
+C0438,Hodan,Hassan,hodan.hassan438@example.com,+92719175016,Abu Dhabi,UAE,2023-06-23,New
+C0439,Hodan,Omar,hodan.omar439@example.com,,Ankara,Turkey,2022-04-24,Returning
+C0440,Layla,Ibrahim,layla.ibrahim440@example.com,+74823831302,Toronto,Canada,2022-07-30,New
+C0441,Hodan,Ali,hodan.ali441@example.com,+2362585121,Atlanta,United States,2022-04-01,New
+C0442,Nura,Ahmed,nura.ahmed442@example.com,+5693634042,Ankara,Turkey,2023-01-02,At Risk
+C0443,Omar,Warsame,omar.warsame443@example.com,+35986907524,Chicago,United States,2023-10-18,New
+C0444,Hodan,Nur,hodan.nur444@example.com,+23339643129,Toronto,Canada,2022-04-18,New
+C0445,Zahra,Jama,zahra.jama445@example.com,+40451436694,Dubai,UAE,2023-08-02,New
+C0446,Ahmed,Mohamed,ahmed.mohamed446@example.com,+73942358213,Istanbul,Turkey,2023-08-21,Loyal
+C0447,Ahmed,Osman,ahmed.osman447@example.com,+99933101205,Chicago,United States,2024-10-07,Returning
+C0448,Amina,Warsame,amina.warsame448@example.com,+30681479730,New York,United States,2022-02-18,Loyal
+C0449,Amina,Ibrahim,amina.ibrahim449@example.com,+49892510222,Garowe,Somalia,2025-09-08,Loyal
+C0450,Hodan,Mohamed,hodan.mohamed450@example.com,+63164311845,Nairobi,Kenya,2024-05-09,Returning
+C0451,Hassan,Mohamed,hassan.mohamed451@example.com,+53852528635,London,United Kingdom,2024-11-30,Loyal
+C0452,Fatima,Osman,fatima.osman452@example.com,+65243359401,Izmir,Turkey,2022-07-15,At Risk
+C0453,Hassan,Warsame,hassan.warsame453@example.com,+17354231714,Kisumu,Kenya,2025-09-18,Loyal
+C0454,Nura,Said,nura.said454@example.com,+41586145040,Manchester,United Kingdom,2023-10-31,Loyal
+C0455,Maryan,Ahmed,maryan.ahmed455@example.com,+14266870811,New York,United States,2025-04-12,New
+C0456,Zahra,Omar,zahra.omar456@example.com,+16675444604,Dire Dawa,Ethiopia,2024-04-12,Loyal
+C0457,Yusuf,Farah,yusuf.farah457@example.com,+16197088689,Chicago,,2023-06-27,Returning
+C0458,Hassan,Mohamed,hassan.mohamed458@example.com,+19197939109,Birmingham,United Kingdom,2023-11-03,Returning
+C0459,Hodan,Ali,hodan.ali459@example.com,+39379351967,Ottawa,Canada,2025-10-18,Returning
+C0460,Zahra,Yusuf,zahra.yusuf460@example.com,+32201710492,Kismayo,Somalia,2025-01-31,At Risk
+C0461,Mohamed,Ali,mohamed.ali461@example.com,+29240354421,Nairobi,Kenya,2022-05-07,Returning
+C0462,Fatima,Osman,fatima.osman462@example.com,+34972680546,Abu Dhabi,UAE,2025-04-15,New
+C0463,Maryan,Nur,maryan.nur463@example.com,+17198761306,Mogadishu,Somalia,2024-06-27,Loyal
+C0464,Zahra,Ali,zahra.ali464@example.com,+74565098113,Nairobi,Kenya,2022-12-11,At Risk
+C0465,Nura,Nur,,+23480043678,,Turkey,2024-05-23,Returning
+C0466,Layla,Farah,layla.farah466@example.com,+5759391912,Dire Dawa,Ethiopia,2022-11-01,Returning
+C0467,Ibrahim,Yusuf,ibrahim.yusuf467@example.com,+8194190297,Manchester,United Kingdom,2024-09-08,Loyal
+C0468,Ibrahim,Mohamed,ibrahim.mohamed468@example.com,,Dubai,UAE,2025-08-09,New
+C0469,Ahmed,Farah,ahmed.farah469@example.com,+63469403820,Sharjah,UAE,2025-01-20,Loyal
+C0470,Abdi,Ali,abdi.ali470@example.com,+77335171142,Abu Dhabi,UAE,2023-10-16,New
+C0471,Ali,Yusuf,ali.yusuf471@example.com,+99727053322,London,United Kingdom,2024-01-03,Returning
+C0472,Omar,Nur,omar.nur472@example.com,+35673044801,Addis Ababa,Ethiopia,2023-05-09,New
+C0473, NURA ,Omar,nura.omar473@example.com,,Atlanta,United States,2022-12-22,Loyal
+C0474,Amina,Said,amina.said474@example.com,+46709511014,Montreal,Canada,2025-12-05,Returning
+C0475,Ismail,Abdi,ismail.abdi475@example.com,+63140763261,Chicago,United States,2022-12-26,New
+C0476,Omar,Ali,omar.ali476@example.com,+62100733897,Hargeisa,Somalia,2024-12-14,Loyal
+C0477,Sahra,Said,sahra.said477@example.com,+42163947730,New York,United States,2022-12-30,New
+C0478,Mohamed,Jama,mohamed.jama478@example.com,+47177880216,Addis Ababa,,2024-12-13,Loyal
+C0479,Mohamed,Omar,mohamed.omar479@example.com,+42246513857,Sharjah,UAE,2023-09-11,Returning
+C0480,Ali,Nur,,+23859331874,Sharjah,UAE,2023-10-12,Loyal
+C0481,Abdi,Warsame,abdi.warsame481@example.com,+94839269574,Atlanta,United States,2023-09-21,Loyal
+C0482,Amina,Said,amina.said482@example.com,+51927672827,Addis Ababa,Ethiopia,2025-03-19,New
+C0483,Omar,Nur,omar.nur483@example.com,+14632774653,Dire Dawa,Ethiopia,2025-03-04,Returning
+C0484,Fatima,Mohamed,fatima.mohamed484@example.com,+41280267742,Montreal,Canada,2023-12-12,New
+C0485,Amina,Abdi,amina.abdi485@example.com,,Ottawa,Canada,2023-03-06,New
+C0486,Mohamed,Said,mohamed.said486@example.com,+7514396801,Ottawa,Canada,2022-01-03,At Risk
+C0487,Ibrahim,Farah,ibrahim.farah487@example.com,+45686288768,Dubai,UAE,2024-02-15,At Risk
+C0488,Omar,Ahmed,omar.ahmed488@example.com,+10958128631,Mombasa,Kenya,2024-07-13,New
+C0489,Sahra,Abdi,sahra.abdi489@example.com,+10467013765,London,United Kingdom,2022-08-03,Returning
+C0490,Fatima,Yusuf,fatima.yusuf490@example.com,+44737835435,Dubai,UAE,2022-07-10,At Risk
+C0491,Abdi,Osman,,+21157505040,Kismayo,Somalia,2024-06-08,New
+C0492,Maryan,Warsame,maryan.warsame492@example.com,+71875282507,Toronto,Canada,2025-11-28,Loyal
+C0493,Omar,Hassan,omar.hassan493@example.com,+51713933158,Manchester,United Kingdom,2022-04-12,At Risk
+C0494,Ahmed,Ali,ahmed.ali494@example.com,+12416270056,Addis Ababa,Ethiopia,2024-05-25,At Risk
+C0495,Amina,Mohamed,amina.mohamed495@example.com,+82413330168,New York,United States,2022-12-16,New
+C0496,Yusuf,Ibrahim,yusuf.ibrahim496@example.com,+61625163699,Istanbul,Turkey,2024-03-25,Loyal
+C0497,Ismail,Warsame,ismail.warsame497@example.com,+48509573649,Kisumu,Kenya,2023-01-14,Loyal
+C0498, HASSAN ,Abdi,hassan.abdi498@example.com,+60382824466,Dire Dawa,Ethiopia,2024-06-19,Returning
+C0499,Hassan,Ahmed,hassan.ahmed499@example.com,+86203833652,Birmingham,United Kingdom,2025-11-27,New
+C0500,Ibrahim,Ibrahim,ibrahim.ibrahim500@example.com,+30694425527,Montreal,Canada,2025-04-22,New
+C0501,Ibrahim,Yusuf,ibrahim.yusuf501@example.com,+61714947283,Sharjah,UAE,2025-11-08,Returning
+C0502,Fatima,Warsame,fatima.warsame502@example.com,+65713342728,Ankara,Turkey,2022-03-13,Returning
+C0503,Abdi,Ahmed,abdi.ahmed503@example.com,+25235491190,Mombasa,Kenya,2023-03-10,New
+C0504,Ibrahim,Mohamed,ibrahim.mohamed504@example.com,+19995616775,Dubai,UAE,2025-07-08,Loyal
+C0505,Fatima,Hassan,fatima.hassan505@example.com,+72526656677,Montreal,Canada,2024-03-05,Loyal
+C0506,Zahra,Jama,zahra.jama506@example.com,+90769003354,Birmingham,United Kingdom,2022-01-26,At Risk
+C0507,Khadija,Ahmed,khadija.ahmed507@example.com,+76725644753,Mombasa,Kenya,2025-03-06,New
+C0508,Mohamed,Ibrahim,mohamed.ibrahim508@example.com,+69469226717,Kisumu,Kenya,2023-08-09,At Risk
+C0509,Ali,Osman,ali.osman509@example.com,+61140228456,Manchester,United Kingdom,2025-06-01,Returning
+C0510,Khadija,Osman,khadija.osman510@example.com,+88844813102,Manchester,United Kingdom,2025-05-31,At Risk
+C0511,Sahra,Said,sahra.said511@example.com,+7900742774,Kismayo,Somalia,2023-05-02,At Risk
+C0512,Amina,Omar,amina.omar512@example.com,+40401019924,Manchester,United Kingdom,2023-09-13,At Risk
+C0513,Khadija,Abdi,khadija.abdi513@example.com,+42389287503,Nairobi,Kenya,2024-06-26,At Risk
+C0514,Zahra,Mohamed,zahra.mohamed514@example.com,+95620185318,Nairobi,Kenya,2024-04-13,Loyal
+C0515,Fatima,Abdi,fatima.abdi515@example.com,+52245652883,Hargeisa,Somalia,2024-11-03,New
+C0516,Maryan,Jama,maryan.jama516@example.com,+32135509761,Addis Ababa,Ethiopia,2022-04-29,At Risk
+C0517,Maryan,Abdi,,+60642375317,Garowe,Somalia,2024-01-25,At Risk
+C0518,Amina,Mohamed,,+63737849448,Kisumu,Kenya,2024-02-02,At Risk
+C0519,Ismail,Omar,ismail.omar519@example.com,+21999423880,Dire Dawa,Ethiopia,2023-12-07,Loyal
+C0520,Amina,Warsame,amina.warsame520@example.com,+21714457408,Mombasa,Kenya,2022-04-12,Returning
+C0521,Omar,Nur,omar.nur521@example.com,+35799636574,Atlanta,United States,2023-02-28,At Risk
+C0522,Ali,Ahmed,ali.ahmed522@example.com,+23745471251,Mogadishu,Somalia,2025-08-18,New
+C0523,Yusuf,Said,yusuf.said523@example.com,+36555059083,Chicago,United States,2025-08-09,At Risk
+C0524,Layla,Mohamed,layla.mohamed524@example.com,+39827133833,Ottawa,Canada,2024-08-13,At Risk
+C0525,Hodan,Nur,hodan.nur525@example.com,+72795078308,Nairobi,Kenya,2024-02-06,Loyal
+C0526,Mohamed,Farah,mohamed.farah526@example.com,+44396871629,Birmingham,United Kingdom,2022-05-11,Loyal
+C0527,Yusuf,Mohamed,yusuf.mohamed527@example.com,,Manchester,United Kingdom,2022-11-04,Returning
+C0528,Sahra,Nur,sahra.nur528@example.com,+93127332385,Kismayo,Somalia,2022-10-14,At Risk
+C0529,Ibrahim,Warsame,ibrahim.warsame529@example.com,+95137923492,Manchester,United Kingdom,2024-03-06,Returning
+C0530,Omar,Nur,omar.nur530@example.com,+82942776797,Montreal,Canada,2024-12-30,At Risk
+C0531,Yusuf,Jama,yusuf.jama531@example.com,+85699414278,Montreal,Canada,2022-12-15,Returning
+C0532,Ali,Ahmed,ali.ahmed532@example.com,+93967952618,London,United Kingdom,2023-06-14,Returning
+C0533,Fatima,Mohamed,fatima.mohamed533@example.com,+29899089320,Montreal,Canada,2023-12-29,Loyal
+C0534,Ahmed,Abdi,ahmed.abdi534@example.com,+38597959181,Abu Dhabi,UAE,2025-04-14,New
+C0535,Fatima,Farah,,+65228651382,Istanbul,Turkey,2023-02-03,At Risk
+C0536,Hassan,Jama,hassan.jama536@example.com,+18315066828,Manchester,United Kingdom,2022-11-05,Loyal
+C0537,Zahra,Ahmed,zahra.ahmed537@example.com,+92293656603,Sharjah,UAE,2023-10-10,New
+C0538,Abdi,Omar,abdi.omar538@example.com,,Ankara,Turkey,2025-07-23,At Risk
+C0539,Abdi,Osman,abdi.osman539@example.com,+63943113786,London,United Kingdom,2022-11-21,New
+C0540,Ibrahim,Warsame,ibrahim.warsame540@example.com,+62511582876,Dire Dawa,Ethiopia,2024-05-28,New
+C0541,Ahmed,Ali,ahmed.ali541@example.com,+97994672466,Hargeisa,Somalia,2023-10-22,Returning
+C0542,Omar,Mohamed,omar.mohamed542@example.com,+45435106513,Mogadishu,Somalia,2025-11-21,Returning
+C0543,Hodan,Osman,hodan.osman543@example.com,+22170101400,Mombasa,Kenya,2023-09-19,New
+C0544,Zahra,Said,zahra.said544@example.com,+77662767039,Manchester,United Kingdom,2024-12-01,Loyal
+C0545,Khadija,Omar,khadija.omar545@example.com,+46905430477,Sharjah,UAE,2024-09-30,Returning
+C0546,Amina,Mohamed,amina.mohamed546@example.com,+94240881133,Dire Dawa,Ethiopia,2023-04-05,Returning
+C0547,Mohamed,Omar,mohamed.omar547@example.com,+5502859804,Hargeisa,Somalia,2025-08-25,Loyal
+C0548,Mohamed,Nur,mohamed.nur548@example.com,+7840613153,Mogadishu,Somalia,2022-02-10,New
+C0549,Nura,Hassan,nura.hassan549@example.com,+33609379184,Abu Dhabi,UAE,2025-01-25,Returning
+C0550,Amina,Abdi,amina.abdi550@example.com,+85208426285,Atlanta,United States,2024-05-11,Loyal
+C0551, MOHAMED ,Yusuf,,+16403554082,Dire Dawa,Ethiopia,2025-06-19,New
+C0552,Maryan,Osman,maryan.osman552@example.com,+34992815061,Mombasa,Kenya,2023-02-14,Returning
+C0553,Ibrahim,Abdi,ibrahim.abdi553@example.com,+6688559516,Montreal,Canada,2022-11-25,At Risk
+C0554,Ali,Omar,ali.omar554@example.com,+1113689561,Atlanta,United States,2023-04-26,New
+C0555,Ali,Ahmed,ali.ahmed555@example.com,+66180582403,Kisumu,Kenya,2022-07-04,New
+C0556,Omar,Farah,omar.farah556@example.com,+34598514021,Birmingham,United Kingdom,2023-08-30,New
+C0557,Hassan,Jama,hassan.jama557@example.com,+47960707259,Nairobi,Kenya,2023-08-19,Loyal
+C0558,Mohamed,Hassan,mohamed.hassan558@example.com,+2248599901,Sharjah,UAE,2022-04-04,Returning
+C0559,Zahra,Osman,zahra.osman559@example.com,+94199805719,Ottawa,Canada,2023-07-04,Loyal
+C0560,Mohamed,Warsame,mohamed.warsame560@example.com,+59391878557,Toronto,Canada,2024-03-30,At Risk
+C0561,Abdi,Hassan,abdi.hassan561@example.com,,Ankara,Turkey,2022-09-29,New
+C0562,Ibrahim,Osman,ibrahim.osman562@example.com,+73828419083,,Ethiopia,2024-09-15,At Risk
+C0563,Ahmed,Osman,ahmed.osman563@example.com,+88880909484,Dire Dawa,Ethiopia,2022-03-01,Returning
+C0564,Mohamed,Warsame,mohamed.warsame564@example.com,+6168006560,Ankara,Turkey,2024-06-21,Loyal
+C0565, HODAN ,Ibrahim,hodan.ibrahim565@example.com,+93706677256,Toronto,Canada,2025-03-26,Returning
+C0566,Hodan,Said,hodan.said566@example.com,+80202265468,Montreal,Canada,2025-12-05,At Risk
+C0567,Ahmed,Nur,ahmed.nur567@example.com,+83513258121,Chicago,United States,2025-10-17,Returning
+C0568,Abdi,Yusuf,abdi.yusuf568@example.com,+64277601056,Mogadishu,Somalia,2024-08-19,New
+C0569,Omar,Omar,omar.omar569@example.com,+7644311226,Ankara,Turkey,2023-07-24,Returning
+C0570,Omar,Hassan,omar.hassan570@example.com,+57960347752,Abu Dhabi,UAE,2024-07-29,At Risk
+C0571,Zahra,Omar,zahra.omar571@example.com,+64900194244,Mombasa,Kenya,2022-09-01,New
+C0572,Ibrahim,Ali,ibrahim.ali572@example.com,+71100182231,Mombasa,Kenya,2025-02-15,New
+C0573,Ismail,Mohamed,ismail.mohamed573@example.com,+86589849525,Birmingham,United Kingdom,2025-09-02,Loyal
+C0574,Omar,Jama,omar.jama574@example.com,+43701457391,Toronto,Canada,2024-07-19,At Risk
+C0575,Zahra,Hassan,zahra.hassan575@example.com,+98807499502,Montreal,Canada,2022-07-19,Returning
+C0576,Ahmed,Jama,ahmed.jama576@example.com,+38688078280,Garowe,Somalia,2025-07-21,Loyal
+C0577,Abdi,Farah,abdi.farah577@example.com,+92897264993,Nairobi,Kenya,2022-10-15,At Risk
+C0578,Maryan,Mohamed,maryan.mohamed578@example.com,+51331487470,Mombasa,Kenya,2022-09-05,At Risk
+C0579,Sahra,Hassan,sahra.hassan579@example.com,+6779936769,Atlanta,United States,2024-04-28,New
+C0580,Hodan,Ahmed,hodan.ahmed580@example.com,+1669474377,Ankara,Turkey,2024-10-18,New
+C0581,Ali,Yusuf,ali.yusuf581@example.com,+89721218046,Sharjah,UAE,2022-12-29,Returning
+C0582,Nura,Nur,nura.nur582@example.com,+78445577110,Addis Ababa,Ethiopia,2025-05-14,At Risk
+C0583,Omar,Abdi,omar.abdi583@example.com,+44415866432,Sharjah,UAE,2024-03-25,At Risk
+C0584,Ibrahim,Osman,ibrahim.osman584@example.com,+96650072167,Addis Ababa,Ethiopia,2025-12-04,Loyal
+C0585,Ismail,Nur,ismail.nur585@example.com,+26325177291,Montreal,Canada,2023-03-22,Loyal
+C0586,Khadija,Said,khadija.said586@example.com,+23641051458,Montreal,Canada,2025-08-24,Loyal
+C0587,Ismail,Farah,ismail.farah587@example.com,+74816354624,Mombasa,Kenya,2025-04-08,At Risk
+C0588,Amina,Yusuf,amina.yusuf588@example.com,+4508956386,Manchester,United Kingdom,2022-08-07,Returning
+C0589, MARYAN ,Abdi,maryan.abdi589@example.com,+37833784779,Mogadishu,Somalia,2022-11-26,Loyal
+C0590,Yusuf,Mohamed,yusuf.mohamed590@example.com,+5485132332,Addis Ababa,Ethiopia,2025-01-13,At Risk
+C0591,Ismail,Jama,ismail.jama591@example.com,+96794839215,Kisumu,Kenya,2023-04-05,At Risk
+C0592,Yusuf,Said,yusuf.said592@example.com,+7509721231,Atlanta,United States,2025-09-22,At Risk
+C0593,Sahra,Yusuf,sahra.yusuf593@example.com,+2898509546,,UAE,2022-04-21,Loyal
+C0594,Zahra,Jama,zahra.jama594@example.com,+82856589701,Atlanta,United States,2023-04-07,Loyal
+C0595,Maryan,Abdi,,+23832999366,Atlanta,United States,2024-07-08,New
+C0596,Hodan,Hassan,hodan.hassan596@example.com,+6560106760,Addis Ababa,Ethiopia,2024-02-12,Loyal
+C0597,Abdi,Osman,abdi.osman597@example.com,+1454939091,London,United Kingdom,2023-06-07,At Risk
+C0598,Khadija,Omar,khadija.omar598@example.com,+7930712117,Addis Ababa,Ethiopia,2025-05-07,Loyal
+C0599,Ismail,Omar,ismail.omar599@example.com,+91441298507,Izmir,,2022-05-30,Returning
+C0600,Hodan,Ahmed,hodan.ahmed600@example.com,+70676637967,Addis Ababa,Ethiopia,2024-05-01,At Risk
+C0601,Omar,Mohamed,omar.mohamed601@example.com,+43455479984,Mombasa,Kenya,2025-09-20,Loyal
+C0602,Hodan,Farah,hodan.farah602@example.com,+97797180693,London,United Kingdom,2025-02-23,New
+C0603,Ahmed,Farah,ahmed.farah603@example.com,+83758956535,,Kenya,2023-05-08,Returning
+C0604,Nura,Ibrahim,nura.ibrahim604@example.com,+50375512010,Garowe,Somalia,2022-08-21,Loyal
+C0605,Hodan,Ibrahim,hodan.ibrahim605@example.com,+58622702576,Garowe,Somalia,2024-11-07,New
+C0606,Maryan,Omar,maryan.omar606@example.com,+11203032434,Birmingham,United Kingdom,2024-11-18,Returning
+C0607,Maryan,Nur,maryan.nur607@example.com,+28835948208,Mogadishu,Somalia,2025-07-13,At Risk
+C0608,Ismail,Jama,,+95932371896,Nairobi,Kenya,2025-12-10,At Risk
+C0609,Khadija,Ali,khadija.ali609@example.com,+92456176676,Kisumu,Kenya,2024-07-29,New
+C0610,Hassan,Ahmed,hassan.ahmed610@example.com,+72175636616,Nairobi,Kenya,2023-05-31,Returning
+C0611,Nura,Farah,nura.farah611@example.com,+52564957091,Manchester,United Kingdom,2025-07-14,Loyal
+C0612,Mohamed,Yusuf,mohamed.yusuf612@example.com,+83873400862,Kismayo,Somalia,2022-01-13,New
+C0613,Ahmed,Yusuf,ahmed.yusuf613@example.com,+38944918740,Mogadishu,Somalia,2022-08-06,Loyal
+C0614,Zahra,Warsame,zahra.warsame614@example.com,,Mombasa,Kenya,2024-03-20,At Risk
+C0615,Khadija,Said,khadija.said615@example.com,+70416730716,Addis Ababa,Ethiopia,2024-03-11,Returning
+C0616,Ahmed,Ali,,+72251799039,Birmingham,United Kingdom,2025-02-07,New
+C0617,Nura,Yusuf,nura.yusuf617@example.com,+11427159637,Mogadishu,Somalia,2025-01-26,Returning
+C0618,Ibrahim,Nur,ibrahim.nur618@example.com,+19272823429,Toronto,Canada,2024-11-15,Returning
+C0619,Layla,Mohamed,layla.mohamed619@example.com,+24820457041,Atlanta,United States,2022-08-23,New
+C0620,Ismail,Hassan,ismail.hassan620@example.com,+86172330209,Izmir,Turkey,2023-08-19,Loyal
+C0621,Ali,Omar,ali.omar621@example.com,+17820798124,,Kenya,2024-01-02,Returning
+C0622,Fatima,Mohamed,fatima.mohamed622@example.com,+63583877436,Mombasa,Kenya,2023-10-13,Loyal
+C0623,Khadija,Osman,khadija.osman623@example.com,+47967261018,Birmingham,United Kingdom,2025-03-06,Loyal
+C0624,Amina,Omar,amina.omar624@example.com,+29864717990,Dubai,UAE,2023-05-20,At Risk
+C0625,Khadija,Nur,khadija.nur625@example.com,+62596979657,Manchester,United Kingdom,2023-11-11,At Risk
+C0626,Ali,Yusuf,ali.yusuf626@example.com,+23793155758,Ottawa,Canada,2022-08-11,New
+C0627,Ismail,Mohamed,ismail.mohamed627@example.com,+94772826911,London,United Kingdom,2023-06-24,New
+C0628,Hodan,Nur,hodan.nur628@example.com,+75721589989,,Kenya,2022-03-05,At Risk
+C0629, ISMAIL ,Abdi,ismail.abdi629@example.com,+70606917752,New York,United States,2025-01-18,Returning
+C0630,Omar,Ibrahim,omar.ibrahim630@example.com,+94412457968,Ottawa,Canada,2025-04-22,Returning
+C0631,Hodan,Hassan,hodan.hassan631@example.com,+47639198004,Izmir,Turkey,2024-03-23,New
+C0632,Abdi,Ibrahim,abdi.ibrahim632@example.com,+18579125557,Atlanta,United States,2024-11-18,Returning
+C0633,Ali,Omar,ali.omar633@example.com,+29917624738,Addis Ababa,,2022-03-24,At Risk
+C0634,Layla,Omar,layla.omar634@example.com,+6817888322,New York,United States,2023-04-25,Returning
+C0635,Ali,Farah,ali.farah635@example.com,+6796348146,Ottawa,Canada,2022-04-06,Loyal
+C0636,Hodan,Nur,hodan.nur636@example.com,+95382733476,Kisumu,Kenya,2023-07-15,Returning
+C0637,Nura,Omar,nura.omar637@example.com,+84997078087,Sharjah,UAE,2025-04-18,New
+C0638,Omar,Yusuf,,+46977501292,Manchester,,2024-04-11,Loyal
+C0639,Amina,Yusuf,amina.yusuf639@example.com,+57277817899,Ankara,Turkey,2022-10-12,Returning
+C0640,Layla,Mohamed,layla.mohamed640@example.com,+24268961168,Kisumu,Kenya,2022-11-04,Loyal
+C0641,Omar,Warsame,omar.warsame641@example.com,+93221696501,Kisumu,Kenya,2023-11-08,At Risk
+C0642,Maryan,Osman,maryan.osman642@example.com,+83994818854,Ankara,Turkey,2022-11-27,At Risk
+C0643,Hassan,Ahmed,hassan.ahmed643@example.com,+76273011097,Hargeisa,Somalia,2025-03-20,Returning
+C0644,Hassan,Ahmed,,+24654738715,Hargeisa,Somalia,2023-06-13,At Risk
+C0645,Fatima,Mohamed,fatima.mohamed645@example.com,+78606176343,Garowe,Somalia,2024-07-08,At Risk
+C0646,Ibrahim,Osman,ibrahim.osman646@example.com,+75980954894,Addis Ababa,Ethiopia,2022-10-20,Returning
+C0647,Sahra,Farah,sahra.farah647@example.com,+76173919503,London,United Kingdom,2025-05-06,Returning
+C0648,Khadija,Hassan,khadija.hassan648@example.com,+26661257031,Abu Dhabi,,2022-02-03,At Risk
+C0649,Abdi,Farah,abdi.farah649@example.com,+77141915191,Addis Ababa,Ethiopia,2025-06-13,New
+C0650,Khadija,Osman,khadija.osman650@example.com,+1932010779,Mombasa,Kenya,2025-01-09,At Risk
+C0261,Hassan,Jama,hassan.jama261@example.com,+11148814238,Dire Dawa,Ethiopia,2022-02-28,Loyal
+C0643,Hassan,Ahmed,hassan.ahmed643@example.com,+76273011097,Hargeisa,Somalia,2025-03-20,Returning
+C0327,Khadija,Abdi,,+24910048118,Abu Dhabi,UAE,2024-02-10,At Risk
+C0028,Ibrahim,Mohamed,ibrahim.mohamed28@example.com,+13807577342,Chicago,United States,2022-07-13,At Risk
+C0474,Amina,Said,amina.said474@example.com,+46709511014,Montreal,Canada,2025-12-05,Returning
+C0280,Ahmed,Omar,ahmed.omar280@example.com,+15547256709,Istanbul,Turkey,2025-10-11,Loyal
+C0438,Hodan,Hassan,hodan.hassan438@example.com,+92719175016,Abu Dhabi,UAE,2023-06-23,New
+C0602,Hodan,Farah,hodan.farah602@example.com,+97797180693,London,United Kingdom,2025-02-23,New
+C0143,Ismail,Ahmed,ismail.ahmed143@example.com,+57471048258,Birmingham,United Kingdom,2022-06-01,Loyal
+C0174,Omar,Warsame,omar.warsame174@example.com,+59528133274,Abu Dhabi,UAE,2023-11-26,At Risk
+C0308,Fatima,Yusuf,fatima.yusuf308@example.com,+68855663125,New York,United States,2024-07-03,Loyal
+C0582,Nura,Nur,nura.nur582@example.com,+78445577110,Addis Ababa,Ethiopia,2025-05-14,At Risk
+C0031,Ibrahim,Ahmed,duplicate30@example.com,+60368227631,Istanbul,Turkey,2023-07-25,New
+C0156,Zahra,Said,duplicate155@example.com,+84538404342,Kisumu,Kenya,2023-09-11,New
+C0401,Layla,Omar,duplicate400@example.com,+57226042285,Kismayo,Somalia,2022-06-28,Returning

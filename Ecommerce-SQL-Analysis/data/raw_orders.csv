@@ -1,0 +1,2419 @@
+order_id,customer_id,order_date,order_status,sales_channel,discount_rate,payment_method
+O000001,C0535,2025-05-11 11:55:00,Completed,Social Media,0.0,Bank Transfer
+O000002,C0391,2024-12-18 18:51:00,Returned,Website,0.05,Cash
+O000003,C0261,2025-09-04 07:58:00,Pending,Website,0.0,Bank Transfer
+O000004,C0264,2024-01-23 00:45:00,Returned,Website,0.1,Card
+O000005,C0533,2023-01-15 12:41:00,unknown,Retail Store,0.05,Mobile Money
+O000006,C0110,2023-11-13 13:41:00,Cancelled,Retail Store,0.0,Bank Transfer
+O000007,C0579,2025-01-18 19:17:00,Returned,Social Media,0.2,Cash
+O000008,C0424,2025-09-15 05:23:00,Cancelled,Social Media,0.0,Mobile Money
+O000009,C0592,2024-12-06 22:25:00,Returned,Mobile App,0.2,Card
+O000010,C0236,2025-07-03 22:10:00,Completed,Mobile App,0.1,Bank Transfer
+O000011,C0347,2023-04-17 05:24:00,Returned,Website,0.2,Card
+O000012,C0149,2025-08-23 19:27:00,Completed,Website,0.0,Cash
+O000013,C0380,2023-06-13 19:02:00,Returned,Social Media,0.05,Mobile Money
+O000014,C0612,2023-04-28 05:40:00,Completed,Social Media,0.0,Cash
+O000015,C0531,2024-08-08 06:02:00,Pending,Mobile App,0.1,Cash
+O000016,C0037,2025-01-06 07:41:00,Completed,Mobile App,0.0,Mobile Money
+O000017,C0410,2024-12-24 21:25:00,Completed,Mobile App,0.1,Card
+O000018,C0071,2023-07-04 17:18:00,Returned,Retail Store,0.0,Mobile Money
+O000019,C0232,2024-02-03 14:59:00,Completed,Website,0.0,Cash
+O000020,C0417,2025-11-02 03:35:00,Completed,Retail Store,0.0,Card
+O000021,C0526,2024-06-11 17:52:00,Pending,Retail Store,0.15,Bank Transfer
+O000022,C0387,2025-09-17 07:48:00,Completed,Social Media,0.15,Bank Transfer
+O000023,C0601,2023-02-26 15:07:00,Completed,Website,0.05,Cash
+O000024,C0236,2024-10-08 13:22:00,Cancelled,Website,0.15,Mobile Money
+O000025,C0255,2024-08-11 02:25:00,Returned,Retail Store,0.0,Cash
+O000026,C0488,2024-10-04 11:13:00,Cancelled,Retail Store,0.0,Cash
+O000027,C0511,2024-02-13 07:47:00,Completed,Retail Store,0.0,Cash
+O000028,C0208,2024-05-26 19:22:00,Completed,Website,0.0,Card
+O000029,C0505,2023-01-14 17:02:00,Pending,Social Media,0.0,Mobile Money
+O000030,C0505,2024-07-16 15:11:00,Pending,Retail Store,0.05,Cash
+O000031,C0591,2023-09-20 01:33:00,Pending,Social Media,0.05,Card
+O000032,C0515,2024-12-12 12:55:00,Returned,Mobile App,0.05,Card
+O000033,C0531,2025-07-31 10:44:00,Completed,Website,0.15,Cash
+O000034,C0389,2023-07-26 10:23:00,Cancelled,Retail Store,0.0,Mobile Money
+O000035,,2024-07-05 15:39:00,Completed,Retail Store,0.0,Bank Transfer
+O000036,C0435,2024-03-07 13:44:00,Pending,Retail Store,0.0,Bank Transfer
+O000037,C0287,2025-07-12 05:36:00,Completed,Mobile App,0.2,Card
+O000038,C0277,2024-04-27 17:27:00,Pending,Social Media,0.0,Cash
+O000039,C0154,2025-08-26 00:11:00,Completed,Social Media,0.0,Mobile Money
+O000040,C0499,2024-09-06 08:35:00,Pending,Website,0.05,Card
+O000041,C0168,2023-05-03 06:52:00,Completed,Social Media,0.2,Card
+O000042,C0461,2024-11-16 08:23:00,Completed,Retail Store,0.0,Card
+O000043,C0422,2023-09-06 11:55:00,Returned,Mobile App,0.1,Cash
+O000044,C0292,2024-12-28 10:43:00,Cancelled,Social Media,0.2,Bank Transfer
+O000045,C0081,2025-02-19 19:18:00,Completed,Mobile App,0.2,Cash
+O000046,C0346,2025-05-13 20:39:00,Cancelled,Social Media,0.2,Card
+O000047,C0082,2023-11-28 10:14:00,Completed,Retail Store,0.15,Mobile Money
+O000048,C0274,2025-03-20 08:56:00,Completed,Retail Store,0.15,Bank Transfer
+O000049,C0424,2023-12-09 05:54:00,Completed,Mobile App,0.15,Cash
+O000050,C0258,2023-06-13 06:10:00,Completed,Website,0.0,Card
+O000051,C0485,2023-04-21 00:49:00,Completed,Website,0.0,Mobile Money
+O000052,C0633,2023-11-15 02:41:00,Completed,Retail Store,0.0,Cash
+O000053,C0291,2025-06-26 20:08:00,Completed,Mobile App,0.0,Card
+O000054,C0366,2024-10-28 15:29:00,Pending,Retail Store,0.1,Bank Transfer
+O000055,C0139,2023-12-29 18:38:00,Completed,Social Media,0.1,Mobile Money
+O000056,C0356,2025-09-13 17:14:00,Pending,Website,0.05,Mobile Money
+O000057,C0375,2025-04-24 08:09:00,Completed,Website,0.0,Cash
+O000058,C0353,2024-08-10 15:34:00,Completed,Social Media,0.2,Bank Transfer
+O000059,C0307,2023-01-19 13:51:00,Completed,Mobile App,0.2,Card
+O000060,C0562,not_a_date,Cancelled,Social Media,0.05,Cash
+O000061,C0168,2025-03-09 12:14:00,Completed,Website,0.05,Cash
+O000062,C0530,2024-07-10 09:41:00,Returned,Retail Store,0.05,Cash
+O000063,C0071,2024-01-09 04:18:00,Completed,Social Media,0.1,Bank Transfer
+O000064,C0279,2025-10-04 06:20:00,Completed,Mobile App,0.0,Card
+O000065,C0191,2023-07-29 09:17:00,Completed,Social Media,0.15,Card
+O000066,C0239,2023-07-04 04:00:00,Completed,Mobile App,0.0,Bank Transfer
+O000067,C0320,2025-10-17 11:29:00,Returned,Website,0.0,Card
+O000068,C0150,2023-04-25 08:49:00,Completed,Website,0.1,Bank Transfer
+O000069,C0186,2024-01-29 08:52:00,Completed,Website,0.0,Cash
+O000070,C0395,2025-06-26 07:47:00,Completed,Mobile App,0.05,Card
+O000071,C0534,2024-03-02 15:24:00,Returned,Retail Store,0.0,Cash
+O000072,C0645,2023-03-28 23:59:00,Cancelled,Website,0.0,Bank Transfer
+O000073,C0306,2024-02-11 11:56:00,Completed,Mobile App,0.0,Cash
+O000074,C0649,2025-06-08 10:00:00,Completed,Retail Store,0.1,Card
+O000075,C0406,2024-05-12 00:02:00,Cancelled,Social Media,0.15,Cash
+O000076,C0381,2023-07-03 07:10:00,Completed,Website,0.15,Mobile Money
+O000077,C0641,2023-05-03 01:22:00,Returned,Mobile App,0.15,Card
+O000078,C0129,2025-09-26 07:20:00,Cancelled,Retail Store,0.2,Bank Transfer
+O000079,C0198,2023-02-13 22:24:00,Completed,Mobile App,0.0,Card
+O000080,C0497,2025-06-15 17:18:00,Cancelled,Social Media,0.0,Cash
+O000081,C0557,2024-12-13 10:46:00,Completed,Retail Store,0.2,Cash
+O000082,C0071,2023-11-14 14:18:00,Pending,Retail Store,0.1,Mobile Money
+O000083,C0465,2023-01-02 20:32:00,Completed,Mobile App,0.0,Mobile Money
+O000084,C0636,2024-05-04 10:46:00,Completed,Social Media,0.0,Bank Transfer
+O000085,C0565,2023-11-12 19:18:00,Completed,Social Media,0.15,Mobile Money
+O000086,C0114,2023-07-17 16:42:00,Completed,Website,0.2,Cash
+O000087,C0183,2023-03-06 06:06:00,Completed,Mobile App,0.0,Card
+O000088,C0585,2025-03-06 21:31:00,Cancelled,Retail Store,0.0,Mobile Money
+O000089,C0227,2023-05-26 00:59:00,Completed,Social Media,0.2,Card
+O000090,C0480,2023-05-05 11:35:00,Returned,Social Media,0.2,Mobile Money
+O000091,C0060,2024-06-28 16:02:00,Returned,Website,0.2,Mobile Money
+O000092,C0080,2024-03-18 16:06:00,Completed,Mobile App,0.1,Bank Transfer
+O000093,C0195,2024-01-31 16:42:00,Completed,Mobile App,0.1,Bank Transfer
+O000094,C0109,2025-01-03 21:29:00,Returned,Social Media,0.0,Cash
+O000095,C0185,2025-04-02 16:21:00,Returned,Mobile App,0.1,Bank Transfer
+O000096,C0361,2024-10-07 17:20:00,Pending,Retail Store,0.05,Bank Transfer
+O000097,C0332,2024-05-07 18:34:00,Completed,Social Media,0.2,Mobile Money
+O000098,C0369,2025-07-15 14:25:00,Completed,Website,0.0,Card
+O000099,C0531,2023-10-04 09:00:00,Completed,Mobile App,0.0,Mobile Money
+O000100,C0023,2024-07-19 17:32:00,Cancelled,Mobile App,0.0,Card
+O000101,C0472,2024-12-29 04:08:00,Completed,Retail Store,0.1,Cash
+O000102,C0239,2024-06-08 09:05:00,Cancelled,Social Media,0.1,Cash
+O000103,C0080,2024-10-26 15:11:00,Completed,Website,0.1,Mobile Money
+O000104,C0039,2025-02-20 02:49:00,Completed,Retail Store,0.0,Bank Transfer
+O000105,C0427,2023-09-04 07:47:00,Returned,Website,0.15,Bank Transfer
+O000106,C0056,2024-09-16 16:02:00,Completed,Mobile App,0.0,Cash
+O000107,C0157,2023-04-14 21:46:00,Completed,Social Media,0.2,Card
+O000108,C0228,2025-06-03 09:50:00,Completed,Mobile App,0.0,Mobile Money
+O000109,C0085,2025-09-01 18:47:00,Completed,Social Media,0.0,Card
+O000110,C0409,2025-10-24 13:49:00,Returned,Mobile App,0.2,Cash
+O000111,C0493,2024-02-10 15:25:00,Returned,Mobile App,0.1,Cash
+O000112,C0249,2023-05-27 08:49:00,Completed,Retail Store,0.15,Card
+O000113,C0116,2025-04-27 13:23:00,Completed,Mobile App,0.0,Mobile Money
+O000114,C0609,2023-02-19 09:10:00,Completed,Social Media,0.1,Cash
+O000115,C0452,2023-04-02 07:12:00,Returned,Retail Store,0.0,Card
+O000116,C0116,2023-04-22 07:39:00,Completed,Retail Store,0.0,Mobile Money
+O000117,,2024-09-16 14:30:00,Completed,Retail Store,0.0,Cash
+O000118,C0209,2025-12-07 08:35:00,Completed,Mobile App,0.15,Card
+O000119,C0386,2025-12-14 01:16:00,Completed,Website,0.0,Cash
+O000120,C0633,2024-07-09 01:29:00,Returned,Website,0.0,Bank Transfer
+O000121,C0278,2025-01-07 03:01:00,Completed,Social Media,0.0,Bank Transfer
+O000122,C0521,2023-07-23 10:31:00,Pending,Website,0.0,Cash
+O000123,C0513,2025-07-26 17:59:00,Returned,Website,0.0,Cash
+O000124,C0543,2024-09-16 10:31:00,Completed,Mobile App,0.0,Mobile Money
+O000125,C0361,2024-12-28 20:19:00,Completed,Retail Store,0.2,Card
+O000126,C0641,2024-06-11 12:56:00,Pending,Website,0.1,Mobile Money
+O000127,C0231,2023-11-07 10:57:00,unknown,Mobile App,0.0,Bank Transfer
+O000128,C0534,2024-04-10 13:15:00,Cancelled,Mobile App,0.05,Mobile Money
+O000129,C0620,2024-11-05 14:34:00,Completed,Mobile App,0.15,Cash
+O000130,C0595,2024-02-19 04:19:00,Returned,Mobile App,0.05,Cash
+O000131,C0579,2023-11-20 10:04:00,Cancelled,Website,0.0,Mobile Money
+O000132,C0150,2023-03-02 10:56:00,Completed,Social Media,0.0,Bank Transfer
+O000133,C0281,2023-11-08 06:06:00,Completed,Mobile App,0.0,Mobile Money
+O000134,C0621,2024-04-17 19:14:00,Completed,Website,0.0,Card
+O000135,C0489,2023-10-02 16:54:00,Cancelled,Social Media,0.15,Mobile Money
+O000136,C0189,2025-03-04 15:30:00,Completed,Mobile App,0.0,Cash
+O000137,C0034,2025-04-16 00:59:00,Completed,Social Media,0.0,Cash
+O000138,C0210,2023-05-16 05:59:00,Completed,Social Media,0.15,Mobile Money
+O000139,C0469,2024-05-20 13:25:00,Pending,Website,0.1,Bank Transfer
+O000140,C0321,2025-03-18 19:47:00,Cancelled,Website,0.1,Card
+O000141,C0463,2025-07-24 01:56:00,Completed,Social Media,0.15,Card
+O000142,C0572,2025-03-04 16:48:00,Returned,Website,0.0,Mobile Money
+O000143,C0451,2025-03-26 09:49:00,Pending,Retail Store,0.05,Cash
+O000144,C0433,2024-08-25 19:58:00,Completed,Mobile App,0.05,Bank Transfer
+O000145,C0093,2025-10-22 03:11:00,Pending,Mobile App,0.05,Bank Transfer
+O000146,C0332,2025-07-12 00:11:00,Completed,Mobile App,0.05,Card
+O000147,C0257,2024-10-25 22:41:00,Returned,Mobile App,0.15,Card
+O000148,C0094,2023-08-22 22:28:00,Returned,Retail Store,0.0,Bank Transfer
+O000149,C0524,2023-11-24 12:35:00,Completed,Website,0.2,Cash
+O000150,C0344,2023-11-04 05:55:00,Completed,Mobile App,0.2,Card
+O000151,C0430,2024-09-22 09:46:00,Pending,Social Media,0.0,Cash
+O000152,C0121,2023-09-27 06:00:00,Cancelled,Retail Store,0.0,Bank Transfer
+O000153,C0510,2025-10-18 17:51:00,Completed,Social Media,0.0,Cash
+O000154,C0603,2025-09-01 14:26:00,Completed,Website,0.1,Card
+O000155,C0251,2024-07-23 19:40:00,Cancelled,Mobile App,0.0,Cash
+O000156,C0152,2023-04-23 20:22:00,Completed,Mobile App,0.2,Card
+O000157,C0592,2024-09-03 10:58:00,Completed,Website,0.0,Bank Transfer
+O000158,C0183,2023-11-27 21:18:00,Cancelled,Mobile App,0.05,Mobile Money
+O000159,C0037,2023-07-10 09:20:00,Completed,Social Media,0.2,Card
+O000160,C0438,2023-05-13 09:30:00,Completed,Website,0.15,Mobile Money
+O000161,C0338,2025-12-15 13:33:00,Completed,Mobile App,0.1,Card
+O000162,C0112,2023-06-29 15:46:00,Returned,Retail Store,0.05,Mobile Money
+O000163,C0266,2025-12-12 18:39:00,Completed,Mobile App,0.1,Bank Transfer
+O000164,C0533,2025-10-16 15:51:00,Completed,Mobile App,0.15,Mobile Money
+O000165,C0199,2023-01-04 03:01:00,Completed,Website,0.15,Cash
+O000166,C0631,2025-04-29 13:02:00,Completed,Retail Store,0.1,Cash
+O000167,C0012,2024-02-17 22:18:00,Completed,Website,0.0,Mobile Money
+O000168,C0519,2024-10-25 00:07:00,Returned,Retail Store,0.0,Bank Transfer
+O000169,C0583,2023-03-01 05:12:00,Completed,Retail Store,0.15,Bank Transfer
+O000170,C0486,2023-03-14 20:08:00,Completed,Mobile App,0.15,Bank Transfer
+O000171,C0550,2024-11-17 14:50:00,Pending,Social Media,0.15,Card
+O000172,C0534,2024-09-05 18:46:00,Returned,Retail Store,0.1,Card
+O000173,C0214,2024-11-10 11:04:00,Completed,Retail Store,0.2,Card
+O000174,C0348,2025-02-07 20:34:00,Pending,Mobile App,0.1,Bank Transfer
+O000175,C0192,2023-08-28 09:45:00,Pending,Retail Store,0.15,Card
+O000176,C0279,2025-04-27 02:31:00,Completed,Retail Store,0.05,Mobile Money
+O000177,C0222,2025-12-11 09:11:00,Completed,Retail Store,0.2,Card
+O000178,C0207,2023-07-09 14:32:00,Completed,Social Media,0.1,Cash
+O000179,C0195,2024-11-27 15:46:00,Pending,Retail Store,0.2,Mobile Money
+O000180,C0147,2023-07-21 16:43:00,Completed,Mobile App,0.15,Card
+O000181,C0471,2025-03-04 22:55:00,Cancelled,Website,0.0,Mobile Money
+O000182,C0046,2023-06-28 10:29:00,Completed,Website,0.1,Mobile Money
+O000183,C0024,2024-10-01 20:57:00,Completed,Retail Store,0.0,Cash
+O000184,C0294,2024-07-20 17:20:00,Pending,Social Media,0.15,Card
+O000185,C0280,2023-11-02 05:17:00,Completed,Website,0.1,Card
+O000186,C0212,2024-12-18 17:20:00,Completed,Mobile App,0.15,Mobile Money
+O000187,C0588,2024-05-16 05:04:00,Completed,Retail Store,0.1,Bank Transfer
+O000188,C0052,2023-09-24 00:30:00,Returned,Website,0.0,Bank Transfer
+O000189,C0056,2023-06-26 13:25:00,Completed,Social Media,0.1,Mobile Money
+O000190,C0320,2024-11-11 06:45:00,Pending,Website,0.2,Bank Transfer
+O000191,C0582,2023-09-27 02:52:00,Pending,Social Media,0.0,Bank Transfer
+O000192,C0318,2025-08-11 15:14:00,Completed,Mobile App,0.2,Mobile Money
+O000193,C0373,2025-03-13 05:44:00,Returned,Retail Store,0.2,Mobile Money
+O000194,C0465,2025-09-25 00:04:00,Completed,Website,0.0,Bank Transfer
+O000195,C0473,2023-12-16 09:49:00,Completed,Mobile App,0.1,Card
+O000196,C0416,2023-08-08 10:35:00,Returned,Website,0.2,Mobile Money
+O000197,C0546,2025-08-02 12:37:00,Completed,Mobile App,0.1,Cash
+O000198,C0562,2023-11-22 15:24:00,Completed,Retail Store,0.0,Bank Transfer
+O000199,C0446,2024-12-01 17:44:00,Completed,Mobile App,0.15,Card
+O000200,C0588,2025-09-23 03:37:00,Cancelled,Social Media,0.0,Card
+O000201,C0456,2023-12-27 09:25:00,Completed,Website,0.15,Bank Transfer
+O000202,C0336,2025-10-09 20:42:00,Completed,Website,0.0,Cash
+O000203,C0595,2023-01-01 04:42:00,Completed,Social Media,0.1,Mobile Money
+O000204,C0400,2025-07-04 06:13:00,Returned,Retail Store,0.0,Mobile Money
+O000205,C0446,2024-12-06 02:37:00,Completed,Social Media,0.2,Cash
+O000206,C0302,2023-05-08 11:57:00,Cancelled,Website,0.0,Mobile Money
+O000207,C0113,2024-07-31 00:15:00,Completed,Social Media,0.15,Mobile Money
+O000208,C0392,2025-04-11 12:27:00,Cancelled,Mobile App,0.15,Cash
+O000209,C0487,2023-10-12 06:35:00,Completed,Retail Store,0.2,Bank Transfer
+O000210,C0158,2024-08-13 21:08:00,Completed,Website,0.0,Card
+O000211,C0148,2025-09-23 21:27:00,Completed,Website,0.0,Bank Transfer
+O000212,C0467,2025-05-21 19:11:00,Completed,Social Media,0.1,Bank Transfer
+O000213,C0394,2024-12-28 07:11:00,Completed,Website,0.1,Bank Transfer
+O000214,C0243,2025-10-24 08:26:00,Cancelled,Retail Store,0.0,Card
+O000215,C0582,2025-09-16 22:23:00,Completed,Social Media,0.15,Card
+O000216,C0146,2025-12-14 08:29:00,Cancelled,Website,0.1,Card
+O000217,C0252,2025-08-25 20:47:00,Returned,Website,0.15,Mobile Money
+O000218,C0628,2023-04-19 10:34:00,Pending,Website,0.05,Bank Transfer
+O000219,C0525,2025-08-18 18:46:00,Completed,Social Media,0.0,Mobile Money
+O000220,C0297,2023-12-10 01:44:00,Cancelled,Retail Store,0.15,Mobile Money
+O000221,C0063,2025-08-27 18:10:00,Cancelled,Website,0.15,Mobile Money
+O000222,C0640,2023-02-25 09:31:00,Completed,Mobile App,0.1,Card
+O000223,C0285,2024-05-31 04:39:00,Completed,Retail Store,0.2,Mobile Money
+O000224,C0015,2023-08-17 19:11:00,Cancelled,Mobile App,0.15,Bank Transfer
+O000225,C0379,2023-12-26 08:50:00,Returned,Mobile App,0.05,Cash
+O000226,C0541,2023-03-09 10:05:00,Completed,Mobile App,0.2,Bank Transfer
+O000227,C0423,2025-02-23 07:42:00,Completed,Mobile App,0.0,Mobile Money
+O000228,C0056,2024-06-25 03:03:00,Completed,Social Media,0.05,Bank Transfer
+O000229,C0309,2025-09-02 23:48:00,Cancelled,Mobile App,0.05,Bank Transfer
+O000230,C0486,2024-06-21 04:33:00,Pending,Social Media,0.0,Mobile Money
+O000231,C0460,2025-02-21 21:20:00,Cancelled,Website,0.0,Mobile Money
+O000232,C0443,2024-07-12 10:17:00,Completed,Website,0.0,Bank Transfer
+O000233,C0473,2024-05-10 23:43:00,Cancelled,Mobile App,0.1,Mobile Money
+O000234,C0185,2024-10-03 17:00:00,Returned,Website,0.2,Card
+O000235,C0013,2025-04-22 03:33:00,Completed,Social Media,0.0,Cash
+O000236,C0291,2024-05-30 06:02:00,Completed,Website,0.0,Cash
+O000237,C0614,2023-09-07 22:07:00,Completed,Mobile App,0.05,Cash
+O000238,C0114,2024-01-13 08:18:00,Completed,Website,0.15,Bank Transfer
+O000239,C0284,2025-05-24 22:57:00,Returned,Retail Store,0.0,Cash
+O000240,C0076,2024-07-21 01:24:00,Completed,Retail Store,0.0,Mobile Money
+O000241,C0272,2023-12-31 14:04:00,Completed,Mobile App,0.1,Bank Transfer
+O000242,C0183,2025-10-04 03:09:00,Cancelled,Social Media,0.0,Card
+O000243,C0453,2024-06-14 03:02:00,Completed,Website,0.1,Mobile Money
+O000244,C0457,2023-02-08 15:09:00,Returned,Website,0.0,Bank Transfer
+O000245,C0273,2023-11-07 22:21:00,Completed,Website,0.1,Bank Transfer
+O000246,C0490,2025-06-12 12:54:00,Returned,Website,0.1,Cash
+O000247,C0004,2025-02-26 22:52:00,Pending,Social Media,0.0,Mobile Money
+O000248,C0342,2024-09-12 12:03:00,Returned,Website,0.0,Mobile Money
+O000249,C0083,2025-07-30 09:41:00,Completed,Mobile App,0.1,Card
+O000250,C0394,2024-01-27 09:44:00,Completed,Website,0.15,Mobile Money
+O000251,C0499,2023-06-23 20:28:00,Returned,Mobile App,0.0,Card
+O000252,C0198,2023-02-21 23:37:00,Completed,Social Media,0.05,Card
+O000253,C0554,2024-09-22 15:34:00,Pending,Social Media,0.0,Card
+O000254,C0348,2023-04-25 10:50:00,Returned,Website,0.05,Card
+O000255,C0217,2025-12-07 14:43:00,Pending,Mobile App,0.15,Cash
+O000256,C0074,2023-03-17 23:09:00,Completed,Website,0.05,Card
+O000257,C0249,2023-09-25 00:11:00,Returned,Website,0.0,Card
+O000258,C0468,2023-12-16 18:04:00,Pending,Website,0.0,Bank Transfer
+O000259,C0610,2024-03-27 02:51:00,Completed,Social Media,0.0,Bank Transfer
+O000260,C0333,2023-09-05 21:36:00,Cancelled,Mobile App,0.0,Cash
+O000261,C0047,2023-12-22 10:04:00,Completed,Retail Store,0.0,Bank Transfer
+O000262,C0173,2025-01-27 17:10:00,Completed,Mobile App,0.1,Card
+O000263,C0137,2023-07-24 20:39:00,Completed,Mobile App,0.0,Bank Transfer
+O000264,C0083,2023-01-14 00:11:00,Completed,Retail Store,0.05,Bank Transfer
+O000265,C0130,2024-02-27 04:40:00,Completed,Social Media,0.05,Cash
+O000266,C0179,2023-03-19 19:11:00,Returned,Social Media,0.1,Card
+O000267,C0643,2024-09-08 11:26:00,Completed,Mobile App,0.0,Card
+O000268,C0543,2023-07-15 19:23:00,Pending,Mobile App,0.05,Cash
+O000269,C0284,2023-04-19 06:07:00,Pending,Mobile App,0.15,Bank Transfer
+O000270,C0510,2023-12-28 05:42:00,Completed,Website,0.15,Mobile Money
+O000271,C0292,2024-03-05 13:16:00,Completed,Social Media,0.0,Card
+O000272,C0054,2023-12-27 05:50:00,Completed,Social Media,0.1,Card
+O000273,C0073,2024-04-26 23:28:00,Cancelled,Retail Store,0.05,Cash
+O000274,C0334,2024-04-16 03:20:00,Completed,Website,0.0,Bank Transfer
+O000275,C0205,2025-02-08 07:04:00,Completed,Social Media,0.0,Bank Transfer
+O000276,C0149,2024-03-18 19:29:00,Completed,Social Media,0.0,Cash
+O000277,C0469,2024-02-02 20:22:00,Completed,Mobile App,0.0,Cash
+O000278,C0033,2023-05-03 08:08:00,Completed,Social Media,0.05,Bank Transfer
+O000279,C0176,2024-12-04 07:56:00,Completed,Mobile App,0.2,Cash
+O000280,C0592,2024-04-15 02:26:00,Pending,Social Media,0.2,Cash
+O000281,C0606,2025-08-27 14:17:00,Completed,Social Media,0.15,Cash
+O000282,C0254,2024-11-01 13:37:00,Completed,Mobile App,0.1,Card
+O000283,C0428,2023-04-01 01:30:00,Returned,Website,0.05,Bank Transfer
+O000284,C0491,2023-07-20 14:31:00,Completed,Website,0.1,Card
+O000285,C0417,2024-03-22 04:22:00,Completed,Mobile App,0.15,Card
+O000286,C0017,2025-09-09 21:19:00,Completed,Social Media,0.2,Card
+O000287,C0466,2025-08-07 04:55:00,Returned,Social Media,0.0,Mobile Money
+O000288,C0642,2025-08-08 22:40:00,Completed,Website,0.05,Mobile Money
+O000289,C0544,2023-03-08 09:27:00,Pending,Retail Store,0.15,Cash
+O000290,C0083,2024-11-18 23:59:00,Completed,Retail Store,0.0,Card
+O000291,C0393,2025-01-18 14:39:00,Completed,Retail Store,0.0,Cash
+O000292,C0573,2023-05-18 17:45:00,Pending,Mobile App,0.0,Mobile Money
+O000293,C0245,2023-08-21 20:30:00,Returned,Mobile App,0.2,Cash
+O000294,C0329,2024-12-23 08:32:00,Returned,Social Media,0.0,Card
+O000295,C0065,2025-02-02 11:28:00,Completed,Website,0.05,Mobile Money
+O000296,C0463,2025-01-23 21:44:00,Pending,Website,0.0,Bank Transfer
+O000297,C0090,2023-06-14 12:57:00,Completed,Retail Store,0.0,Card
+O000298,C0169,2024-07-19 03:44:00,Completed,Social Media,0.0,Cash
+O000299,C0534,2023-02-16 09:26:00,Returned,Mobile App,0.05,Mobile Money
+O000300,C0431,2025-06-28 23:41:00,Completed,Retail Store,0.0,Card
+O000301,C0023,2024-04-20 16:41:00,Completed,Social Media,0.1,Mobile Money
+O000302,C0335,2025-09-22 18:42:00,Returned,Social Media,0.05,Mobile Money
+O000303,C0581,2023-09-28 09:10:00,Pending,Retail Store,0.0,Bank Transfer
+O000304,C0381,2024-08-13 01:09:00,Completed,Retail Store,0.05,Cash
+O000305,C0634,2023-11-26 22:34:00,Completed,Mobile App,0.0,Cash
+O000306,C0166,2024-05-02 03:02:00,Completed,Mobile App,0.05,Mobile Money
+O000307,C0379,2024-01-13 06:35:00,Returned,Website,0.15,Mobile Money
+O000308,C0353,2023-10-30 11:28:00,Cancelled,Mobile App,0.1,Mobile Money
+O000309,C0125,2023-02-21 12:59:00,Completed,Mobile App,0.05,Mobile Money
+O000310,C0160,2023-01-09 23:34:00,Cancelled,Retail Store,0.15,Mobile Money
+O000311,C0486,2024-08-16 18:42:00,Completed,Social Media,0.0,Card
+O000312,C0491,2023-03-24 04:43:00,Cancelled,Website,0.0,Card
+O000313,C0412,2024-03-27 14:22:00,Completed,Retail Store,0.0,Cash
+O000314,C0598,2025-12-14 07:50:00,Pending,Retail Store,0.0,Card
+O000315,C0086,2025-07-01 21:42:00,Completed,Social Media,0.0,Bank Transfer
+O000316,C0326,2025-11-13 01:58:00,Returned,Retail Store,0.05,Cash
+O000317,C0438,2025-01-27 12:23:00,Completed,Retail Store,0.0,Mobile Money
+O000318,C0316,2025-07-01 17:05:00,Completed,Social Media,0.15,Bank Transfer
+O000319,C0454,2024-08-14 05:51:00,Returned,Social Media,0.15,Bank Transfer
+O000320,C0143,2023-06-26 04:13:00,Completed,Social Media,0.2,Mobile Money
+O000321,C0068,2025-02-08 02:00:00,Completed,Retail Store,0.05,Cash
+O000322,C0570,2025-08-04 22:36:00,Pending,Mobile App,0.0,Cash
+O000323,C0391,2024-08-15 17:31:00,Completed,Retail Store,0.2,Mobile Money
+O000324,C0506,2025-08-07 07:01:00,Pending,Website,0.0,Mobile Money
+O000325,C0308,2025-08-25 03:41:00,Returned,Retail Store,0.05,Cash
+O000326,C0504,2024-05-16 00:07:00,Pending,Retail Store,0.05,Card
+O000327,C0614,2025-01-10 18:30:00,Cancelled,Social Media,0.2,Mobile Money
+O000328,C0644,2025-09-01 22:52:00,Completed,Retail Store,0.1,Card
+O000329,C0266,2023-11-30 18:03:00,Completed,Retail Store,0.05,Cash
+O000330,C0366,2023-12-01 01:17:00,Completed,Social Media,0.15,Mobile Money
+O000331,C0050,2024-08-16 09:33:00,Returned,Website,0.1,Cash
+O000332,C0644,2024-01-11 03:38:00,Pending,Mobile App,0.1,Mobile Money
+O000333,C0324,2024-09-08 08:43:00,Returned,Retail Store,0.0,Mobile Money
+O000334,C0148,2023-01-27 04:33:00,Completed,Retail Store,0.2,Bank Transfer
+O000335,C0422,2024-11-27 05:06:00,Completed,Mobile App,0.1,Cash
+O000336,C0193,2025-12-12 17:45:00,Cancelled,Website,0.05,Bank Transfer
+O000337,C0079,2023-08-27 04:59:00,Completed,Social Media,0.0,Mobile Money
+O000338,C0372,2023-10-12 14:56:00,Cancelled,Retail Store,0.0,Mobile Money
+O000339,C0030,2023-08-31 07:08:00,Pending,Mobile App,0.15,Cash
+O000340,C0315,2023-09-14 06:08:00,Completed,Social Media,0.15,Card
+O000341,C0080,2023-02-08 15:48:00,Completed,Website,0.0,Card
+O000342,C0034,2025-11-17 18:03:00,Completed,Website,0.0,Card
+O000343,C0068,2024-09-09 21:00:00,Pending,Website,0.2,Card
+O000344,C0617,2024-02-25 18:57:00,Completed,Mobile App,0.15,Mobile Money
+O000345,C0030,2023-07-05 04:54:00,Returned,Retail Store,0.1,Mobile Money
+O000346,C0361,2023-11-25 16:49:00,Returned,Mobile App,0.1,Card
+O000347,C0102,2023-01-29 16:13:00,Returned,Mobile App,0.0,Cash
+O000348,C0551,2023-01-09 23:06:00,Completed,Social Media,0.0,Cash
+O000349,C0451,2023-08-08 05:53:00,Completed,Social Media,0.05,Cash
+O000350,C0527,2024-04-11 13:07:00,Pending,Retail Store,0.0,Bank Transfer
+O000351,C0113,2025-11-30 04:31:00,Pending,Retail Store,0.15,Mobile Money
+O000352,C0571,2023-03-25 02:20:00,Completed,Website,0.05,Mobile Money
+O000353,C0468,2024-09-30 21:53:00,Completed,Mobile App,0.1,Bank Transfer
+O000354,C0298,2025-05-26 06:54:00,Completed,Social Media,0.15,Mobile Money
+O000355,C0184,2023-01-27 21:31:00,Returned,Website,0.05,Bank Transfer
+O000356,C0536,2023-06-24 03:09:00,Completed,Social Media,0.15,Card
+O000357,C0173,2023-05-13 11:12:00,Completed,Mobile App,0.1,Bank Transfer
+O000358,C0126,2024-04-21 13:46:00,Completed,Retail Store,0.2,Mobile Money
+O000359,C0410,2024-12-30 15:42:00,Cancelled,Social Media,0.05,Mobile Money
+O000360,C0151,2025-07-20 03:07:00,Completed,Social Media,0.05,Cash
+O000361,C0644,2023-10-03 00:06:00,Returned,Website,0.2,Card
+O000362,C0511,2023-02-24 05:24:00,Cancelled,Retail Store,0.0,Mobile Money
+O000363,C0637,2023-07-17 02:42:00,Pending,Social Media,0.2,Bank Transfer
+O000364,C0207,2024-08-24 21:31:00,Completed,Retail Store,0.1,Mobile Money
+O000365,C0554,2023-02-06 01:27:00,Completed,Social Media,0.05,Mobile Money
+O000366,C0386,2025-06-25 14:02:00,Completed,Mobile App,0.1,Mobile Money
+O000367,C0169,2025-10-03 13:08:00,Completed,Social Media,0.05,Card
+O000368,C0583,2025-10-01 21:35:00,Returned,Social Media,0.05,Cash
+O000369,C0519,2023-04-25 12:16:00,Completed,Social Media,0.1,Mobile Money
+O000370,C0292,2024-10-18 01:01:00,Cancelled,Website,0.0,Mobile Money
+O000371,C0358,2023-02-25 20:21:00,Completed,Website,0.05,Mobile Money
+O000372,C0366,2025-04-23 11:03:00,Returned,Mobile App,0.0,Cash
+O000373,C0320,2023-06-23 22:04:00,Pending,Retail Store,0.0,Mobile Money
+O000374,C0174,2023-02-10 17:20:00,Completed,Social Media,0.15,Bank Transfer
+O000375,C0582,2025-11-20 13:17:00,Completed,Social Media,0.1,Card
+O000376,C0325,2025-02-12 18:24:00,Completed,Website,0.2,Bank Transfer
+O000377,C0103,2024-02-26 10:31:00,Cancelled,Retail Store,0.0,Mobile Money
+O000378,C0373,2025-06-11 06:31:00,Returned,Website,0.2,Cash
+O000379,C0295,2024-06-27 01:19:00,Cancelled,Social Media,0.2,Cash
+O000380,C0640,2023-07-08 22:54:00,Cancelled,Website,0.1,Mobile Money
+O000381,C0280,2023-05-18 18:51:00,Cancelled,Social Media,0.05,Cash
+O000382,C0356,2023-06-07 20:52:00,Completed,Retail Store,0.05,Mobile Money
+O000383,C0205,2025-04-28 12:16:00,Cancelled,Social Media,0.15,Cash
+O000384,C0020,2025-11-23 05:36:00,Completed,Mobile App,0.15,Bank Transfer
+O000385,C0275,not_a_date,Returned,Website,0.1,Cash
+O000386,C0374,2025-08-05 04:15:00,Completed,Retail Store,0.2,Bank Transfer
+O000387,C0421,2024-10-14 02:40:00,Completed,Social Media,0.0,Mobile Money
+O000388,C0165,2024-06-09 21:38:00,Completed,Social Media,0.0,Card
+O000389,C0154,2024-01-29 00:15:00,Pending,Retail Store,0.05,Bank Transfer
+O000390,C0574,2025-06-12 13:41:00,Completed,Mobile App,0.0,Mobile Money
+O000391,C0140,2023-03-01 08:50:00,Pending,Retail Store,0.15,Cash
+O000392,C0044,2025-09-22 00:03:00,Pending,Website,0.0,Mobile Money
+O000393,C0066,2025-04-13 11:42:00,Returned,Website,0.05,Cash
+O000394,C0242,2023-08-18 18:47:00,Cancelled,Website,0.1,Mobile Money
+O000395,C0509,2023-07-04 07:38:00,Completed,Retail Store,0.0,Bank Transfer
+O000396,C0242,2025-05-16 06:09:00,Completed,Mobile App,0.0,Mobile Money
+O000397,C0451,2025-04-16 08:55:00,Cancelled,Website,0.05,Mobile Money
+O000398,C0116,2024-10-10 17:27:00,unknown,Mobile App,0.0,Cash
+O000399,C0372,2025-08-31 22:23:00,Pending,Retail Store,0.0,Card
+O000400,C0056,2024-05-05 08:35:00,Completed,Retail Store,0.15,Mobile Money
+O000401,C0125,2024-04-29 14:24:00,Completed,Social Media,0.0,Mobile Money
+O000402,C0093,2024-04-27 09:13:00,Pending,Mobile App,0.05,Mobile Money
+O000403,C0417,2023-03-11 08:55:00,Completed,Social Media,0.05,Bank Transfer
+O000404,C0341,2025-05-15 03:52:00,Completed,Retail Store,0.1,Card
+O000405,C0361,2025-05-11 19:46:00,Pending,Retail Store,0.05,Card
+O000406,C0054,2024-01-12 20:28:00,Pending,Mobile App,0.0,Bank Transfer
+O000407,C0205,2024-09-17 10:36:00,Completed,Website,0.0,Cash
+O000408,C0529,2023-09-24 19:43:00,Completed,Retail Store,0.05,Bank Transfer
+O000409,C0137,2024-06-17 05:43:00,Cancelled,Retail Store,0.2,Mobile Money
+O000410,C0204,2023-06-22 13:23:00,Completed,Social Media,0.05,Cash
+O000411,C0022,2023-02-17 17:41:00,Cancelled,Mobile App,0.0,Bank Transfer
+O000412,C0204,2024-06-20 22:54:00,Completed,Website,0.05,Bank Transfer
+O000413,C0615,2024-06-16 04:05:00,Completed,Mobile App,0.1,Card
+O000414,C0015,2025-12-12 13:49:00,Completed,Social Media,0.0,Cash
+O000415,C0209,2024-01-26 08:18:00,Returned,Social Media,0.05,Cash
+O000416,C0442,2024-02-28 19:13:00,Pending,Retail Store,0.15,Cash
+O000417,C0429,2024-01-05 13:50:00,Completed,Website,0.0,Mobile Money
+O000418,C0242,2025-07-12 07:23:00,Cancelled,Social Media,0.0,Card
+O000419,C0481,2023-09-30 10:44:00,Completed,Mobile App,0.15,Bank Transfer
+O000420,C0434,2024-06-08 02:06:00,Cancelled,Website,0.0,Mobile Money
+O000421,C0241,2025-08-22 11:38:00,Returned,Website,0.0,Mobile Money
+O000422,C0517,2025-02-19 09:25:00,Returned,Retail Store,0.0,Card
+O000423,C0595,2024-01-03 08:10:00,Cancelled,Social Media,0.0,Bank Transfer
+O000424,C0136,2023-07-03 10:45:00,Cancelled,Social Media,0.0,Mobile Money
+O000425,C0120,2024-10-03 01:08:00,Completed,Retail Store,0.15,Mobile Money
+O000426,C0441,2024-08-02 08:39:00,Pending,Retail Store,0.1,Mobile Money
+O000427,C0447,2023-12-04 10:47:00,Completed,Mobile App,0.1,Bank Transfer
+O000428,C0055,2024-01-22 04:03:00,Completed,Mobile App,0.0,Bank Transfer
+O000429,C0267,2023-12-01 22:29:00,Completed,Website,0.05,Card
+O000430,C0453,2024-12-31 22:35:00,Completed,Social Media,0.05,Card
+O000431,C0152,2023-09-11 11:05:00,Completed,Retail Store,0.0,Cash
+O000432,C0521,2024-07-12 18:57:00,Returned,Mobile App,0.1,Card
+O000433,C0539,2024-01-05 13:58:00,Completed,Mobile App,0.2,Bank Transfer
+O000434,C0097,2024-11-04 00:18:00,Returned,Website,0.05,Mobile Money
+O000435,C0605,2023-08-06 10:09:00,Completed,Website,0.05,Bank Transfer
+O000436,C0465,2024-07-05 19:42:00,Completed,Retail Store,0.0,Bank Transfer
+O000437,C0333,2023-09-22 06:55:00,Completed,Retail Store,0.0,Card
+O000438,C0073,2025-02-20 02:25:00,Completed,Mobile App,0.0,Bank Transfer
+O000439,C0092,2023-02-12 06:10:00,Completed,Social Media,0.0,Cash
+O000440,C0124,2024-09-03 15:51:00,Completed,Retail Store,0.15,Cash
+O000441,C0368,2023-07-16 11:32:00,Completed,Social Media,0.05,Bank Transfer
+O000442,C0488,2024-07-03 18:38:00,Completed,Website,0.2,Bank Transfer
+O000443,C0378,2024-01-17 13:40:00,Completed,Website,0.0,Mobile Money
+O000444,C0475,2024-04-04 20:43:00,Returned,Mobile App,0.05,Card
+O000445,C0298,2025-08-16 13:05:00,Pending,Social Media,0.0,Cash
+O000446,C0131,2024-09-07 07:33:00,Completed,Retail Store,0.1,Card
+O000447,C0565,2023-06-06 01:32:00,Completed,Social Media,0.05,Card
+O000448,C0476,2024-06-02 11:16:00,Cancelled,Website,0.2,Card
+O000449,C0117,2025-08-05 05:50:00,Completed,Social Media,0.0,Card
+O000450,C0427,2024-09-01 10:37:00,Returned,Social Media,0.2,Bank Transfer
+O000451,C0639,2024-06-26 10:58:00,Pending,Mobile App,0.0,Cash
+O000452,C0081,2024-06-15 21:06:00,Completed,Website,0.0,Bank Transfer
+O000453,C0120,2023-01-28 05:41:00,Completed,Social Media,0.15,Bank Transfer
+O000454,C0617,2025-09-23 09:39:00,Pending,Retail Store,0.15,Bank Transfer
+O000455,C0310,2023-06-29 04:08:00,Completed,Mobile App,0.0,Card
+O000456,C0193,2023-02-24 06:30:00,Returned,Mobile App,0.15,Cash
+O000457,C0447,2024-01-26 02:19:00,Pending,Social Media,0.0,Bank Transfer
+O000458,C0433,2023-02-14 03:10:00,Completed,Social Media,0.05,Bank Transfer
+O000459,C0021,2025-07-09 18:15:00,Completed,Retail Store,0.1,Bank Transfer
+O000460,C0053,2024-11-14 00:06:00,Returned,Social Media,0.05,Bank Transfer
+O000461,C0593,2024-08-18 01:31:00,Completed,Social Media,0.1,Bank Transfer
+O000462,C0238,2023-05-05 16:01:00,Completed,Retail Store,0.1,Card
+O000463,C0275,2025-05-04 15:07:00,Completed,Retail Store,0.05,Bank Transfer
+O000464,C0022,2023-11-27 09:46:00,Completed,Social Media,0.0,Bank Transfer
+O000465,C0238,2025-11-05 07:37:00,Returned,Retail Store,0.1,Bank Transfer
+O000466,C0135,2024-08-23 23:45:00,Completed,Social Media,0.2,Mobile Money
+O000467,C0484,2023-11-28 19:13:00,Completed,Website,0.15,Bank Transfer
+O000468,C0133,2023-12-21 06:10:00,Cancelled,Social Media,0.0,Bank Transfer
+O000469,C0506,2024-09-13 07:13:00,Cancelled,Website,0.0,Mobile Money
+O000470,C0268,2025-01-01 21:10:00,Completed,Website,0.2,Card
+O000471,C0346,2025-05-31 03:39:00,Completed,Website,0.1,Cash
+O000472,C0499,2024-06-12 10:50:00,Completed,Website,0.2,Mobile Money
+O000473,C0155,2025-11-21 19:42:00,Completed,Website,0.05,Bank Transfer
+O000474,C0114,2023-08-05 19:39:00,Pending,Website,0.2,Card
+O000475,C0520,2023-08-04 05:40:00,Completed,Mobile App,0.0,Cash
+O000476,C0300,2025-06-23 16:31:00,Returned,Website,0.0,Mobile Money
+O000477,C0343,2023-10-10 03:54:00,Completed,Social Media,0.05,Card
+O000478,C0252,2025-08-28 10:18:00,Cancelled,Mobile App,0.0,Mobile Money
+O000479,C0382,2025-04-29 11:40:00,Returned,Mobile App,0.0,Bank Transfer
+O000480,C0234,2023-10-10 13:26:00,Completed,Social Media,0.2,Mobile Money
+O000481,C0031,2025-06-25 04:49:00,Completed,Website,0.0,Mobile Money
+O000482,C0323,2025-04-02 05:27:00,Completed,Social Media,0.2,Card
+O000483,C0155,2023-04-29 20:45:00,Pending,Retail Store,0.05,Bank Transfer
+O000484,C0567,2024-09-15 23:47:00,Completed,Retail Store,0.0,Mobile Money
+O000485,C0541,2023-10-28 22:25:00,Completed,Mobile App,0.1,Bank Transfer
+O000486,C0354,2025-04-08 06:56:00,Completed,Website,0.0,Mobile Money
+O000487,C0400,2023-09-16 16:34:00,Completed,Mobile App,0.0,Mobile Money
+O000488,C0534,2024-11-28 20:10:00,Completed,Website,0.2,Mobile Money
+O000489,C0248,2024-09-14 23:27:00,Cancelled,Website,0.15,Card
+O000490,C0382,2024-06-15 20:32:00,Completed,Website,0.0,Card
+O000491,C0460,2024-09-02 18:47:00,Completed,Social Media,0.0,Cash
+O000492,C0596,2024-04-23 11:19:00,Completed,Mobile App,0.15,Bank Transfer
+O000493,C0533,2024-05-22 03:20:00,Cancelled,Mobile App,0.2,Mobile Money
+O000494,C0466,2023-07-20 04:45:00,Completed,Social Media,0.0,Card
+O000495,C0064,2025-05-20 04:30:00,Completed,Social Media,0.0,Mobile Money
+O000496,C0539,2025-04-04 18:35:00,Cancelled,Social Media,0.2,Mobile Money
+O000497,C0599,2025-10-18 20:27:00,Completed,Social Media,0.15,Bank Transfer
+O000498,C0167,2023-10-23 16:08:00,Completed,Social Media,0.0,Card
+O000499,C0218,2025-07-21 15:02:00,Returned,Mobile App,0.1,Mobile Money
+O000500,C0122,2025-04-16 03:07:00,Completed,Retail Store,0.0,Cash
+O000501,C0121,2025-01-30 09:23:00,Completed,Retail Store,0.05,Card
+O000502,C0147,2023-10-19 18:26:00,Completed,Retail Store,0.0,Cash
+O000503,C0188,2025-09-28 00:07:00,Cancelled,Retail Store,0.0,Card
+O000504,C0428,2025-09-12 18:19:00,Cancelled,Social Media,0.0,Bank Transfer
+O000505,C0487,2023-09-29 04:32:00,Returned,Social Media,0.2,Bank Transfer
+O000506,C0460,2023-11-02 23:20:00,Completed,Social Media,0.05,Cash
+O000507,C0405,2024-11-25 17:02:00,Returned,Social Media,0.15,Mobile Money
+O000508,C0091,2023-12-06 22:01:00,Cancelled,Retail Store,0.1,Card
+O000509,C0573,2023-06-24 06:39:00,Cancelled,Website,0.1,Cash
+O000510,C0488,2025-10-26 00:07:00,Returned,Mobile App,0.0,Mobile Money
+O000511,C0211,2024-05-17 22:53:00,Cancelled,Social Media,0.0,Mobile Money
+O000512,C0412,2023-04-03 15:55:00,Completed,Retail Store,0.05,Cash
+O000513,C0425,2023-02-19 16:20:00,Completed,Retail Store,0.0,Card
+O000514,C0102,2023-12-11 09:09:00,Completed,Retail Store,0.2,Card
+O000515,C0158,2024-09-20 13:43:00,Completed,Website,0.1,Mobile Money
+O000516,C0186,2023-02-25 22:03:00,Completed,Social Media,0.0,Mobile Money
+O000517,C0146,2025-04-25 10:16:00,Completed,Website,0.0,Cash
+O000518,C0246,2024-04-29 15:32:00,Pending,Social Media,0.0,Mobile Money
+O000519,C0063,2024-10-13 14:35:00,Completed,Website,0.05,Card
+O000520,C0418,2024-04-23 00:17:00,Cancelled,Website,0.0,Cash
+O000521,C0312,2025-04-13 14:05:00,Pending,Mobile App,0.2,Cash
+O000522,C0383,2023-12-11 07:34:00,Completed,Social Media,0.0,Card
+O000523,C0476,2024-08-15 20:10:00,Completed,Website,0.05,Mobile Money
+O000524,C0613,2024-05-28 21:24:00,Completed,Mobile App,0.1,Mobile Money
+O000525,C0047,2023-11-27 23:34:00,Cancelled,Website,0.0,Card
+O000526,C0405,2023-09-09 04:46:00,Cancelled,Retail Store,0.05,Cash
+O000527,C0626,2025-10-30 10:56:00,Returned,Retail Store,0.15,Mobile Money
+O000528,C0464,2024-07-13 07:42:00,Completed,Retail Store,0.0,Bank Transfer
+O000529,C0614,2024-11-03 00:58:00,Returned,Mobile App,0.15,Card
+O000530,C0624,2025-09-02 00:57:00,Completed,Mobile App,0.05,Bank Transfer
+O000531,C0403,2023-06-16 20:41:00,Completed,Website,0.2,Bank Transfer
+O000532,C0127,2024-12-23 12:52:00,Cancelled,Retail Store,0.05,Cash
+O000533,C0009,2023-09-13 14:23:00,Completed,Social Media,0.0,Cash
+O000534,C0021,2024-07-29 21:58:00,Returned,Retail Store,0.0,Card
+O000535,C0629,2024-09-12 22:14:00,Completed,Social Media,0.0,Card
+O000536,C0288,2025-10-06 22:45:00,Cancelled,Mobile App,0.0,Cash
+O000537,C0406,2023-08-16 08:36:00,Cancelled,Social Media,0.0,Cash
+O000538,C0580,2023-12-26 02:37:00,Completed,Website,0.0,Mobile Money
+O000539,C0584,2024-04-11 16:46:00,Pending,Retail Store,0.0,Card
+O000540,C0546,2024-06-01 21:35:00,Completed,Website,0.05,Card
+O000541,C0331,2025-06-04 13:17:00,Completed,Social Media,0.05,Mobile Money
+O000542,C0530,2023-03-31 23:14:00,Completed,Retail Store,0.05,Bank Transfer
+O000543,C0324,2023-01-11 12:12:00,Completed,Website,0.1,Card
+O000544,C0232,2025-05-17 02:58:00,Completed,Mobile App,0.0,Mobile Money
+O000545,C0319,2023-05-09 20:40:00,Completed,Website,0.05,Bank Transfer
+O000546,C0025,2024-11-15 08:15:00,Completed,Social Media,0.0,Mobile Money
+O000547,C0056,2024-11-14 16:50:00,Completed,Website,0.2,Bank Transfer
+O000548,C0098,2025-07-03 18:07:00,Completed,Website,0.0,Bank Transfer
+O000549,C0321,2023-05-14 04:03:00,Pending,Social Media,0.0,Mobile Money
+O000550,C0626,2025-06-03 02:06:00,Returned,Website,0.1,Card
+O000551,C0302,2025-02-20 12:06:00,Cancelled,Social Media,0.0,Card
+O000552,C0465,2025-02-25 14:50:00,Completed,Website,0.0,Card
+O000553,C0465,2025-11-25 10:37:00,Completed,Website,0.0,Card
+O000554,C0610,2023-05-19 18:50:00,Pending,Mobile App,0.1,Cash
+O000555,C0522,2024-06-08 11:26:00,Completed,Social Media,0.0,Cash
+O000556,C0141,2023-04-01 01:08:00,Completed,Social Media,0.1,Mobile Money
+O000557,C0319,2023-10-26 04:30:00,Completed,Retail Store,0.0,Mobile Money
+O000558,C0009,2025-11-26 18:42:00,Returned,Mobile App,0.0,Cash
+O000559,C0520,2023-04-22 13:22:00,Completed,Mobile App,0.15,Cash
+O000560,C0071,2024-11-30 06:42:00,Completed,Social Media,0.1,Mobile Money
+O000561,C0593,2024-11-18 19:19:00,Completed,Retail Store,0.0,Card
+O000562,C0466,2023-03-28 15:14:00,Completed,Mobile App,0.15,Cash
+O000563,C0478,2024-03-12 07:30:00,unknown,Retail Store,0.2,Bank Transfer
+O000564,C0211,2025-03-30 05:52:00,Completed,Retail Store,0.0,Card
+O000565,C0367,2023-03-03 17:07:00,Completed,Retail Store,0.05,Cash
+O000566,C0647,2025-01-07 01:01:00,Completed,Mobile App,0.0,Cash
+O000567,C0225,2024-06-20 23:11:00,Completed,Mobile App,0.0,Cash
+O000568,C0023,2023-12-27 08:58:00,Completed,Website,0.2,Cash
+O000569,C0389,2023-08-16 10:59:00,Completed,Retail Store,0.05,Cash
+O000570,C0379,2025-02-01 21:10:00,Cancelled,Social Media,0.15,Card
+O000571,C0122,2023-10-23 04:50:00,Completed,Mobile App,0.1,Bank Transfer
+O000572,C0384,2024-10-13 19:27:00,Returned,Mobile App,0.0,Cash
+O000573,C0549,2024-08-25 04:20:00,Completed,Website,0.15,Mobile Money
+O000574,C0130,2025-11-06 18:56:00,Completed,Mobile App,0.15,Card
+O000575,C0482,2023-05-13 05:32:00,Completed,Retail Store,0.05,Bank Transfer
+O000576,C0184,2024-10-21 22:23:00,Cancelled,Social Media,0.15,Bank Transfer
+O000577,C0486,2024-07-03 18:25:00,Returned,Website,0.0,Cash
+O000578,C0208,2025-07-14 07:25:00,Completed,Retail Store,0.05,Bank Transfer
+O000579,C0586,2023-11-18 11:16:00,Cancelled,Website,0.0,Card
+O000580,C0303,2025-06-29 16:22:00,Completed,Website,0.05,Mobile Money
+O000581,C0437,2025-07-12 14:27:00,Completed,Retail Store,0.2,Bank Transfer
+O000582,C0325,2024-07-13 12:01:00,Completed,Social Media,0.0,Mobile Money
+O000583,C0078,2025-01-05 02:18:00,Pending,Website,0.2,Mobile Money
+O000584,C0234,2023-07-21 03:04:00,Completed,Website,0.1,Cash
+O000585,C0342,2024-02-07 21:21:00,Completed,Retail Store,0.15,Mobile Money
+O000586,C0196,2023-10-10 22:47:00,Cancelled,Retail Store,0.0,Mobile Money
+O000587,C0289,2024-12-10 12:25:00,Pending,Website,0.05,Cash
+O000588,C0408,2024-04-11 07:46:00,Returned,Mobile App,0.05,Cash
+O000589,C0529,2025-08-17 23:52:00,Completed,Retail Store,0.2,Card
+O000590,C0321,2024-01-20 13:49:00,Returned,Social Media,0.0,Bank Transfer
+O000591,C0461,2023-03-03 11:08:00,Cancelled,Mobile App,0.0,Card
+O000592,C0512,2024-12-27 10:14:00,Completed,Social Media,0.15,Bank Transfer
+O000593,C0551,2024-09-05 10:37:00,Completed,Website,0.0,Cash
+O000594,C0339,2025-03-11 12:13:00,Completed,Website,0.1,Bank Transfer
+O000595,C0193,2025-08-30 03:21:00,Cancelled,Social Media,0.15,Mobile Money
+O000596,C0096,2023-12-18 03:43:00,Cancelled,Mobile App,0.0,Bank Transfer
+O000597,C0028,2024-01-18 06:04:00,Completed,Retail Store,0.0,Cash
+O000598,C0299,2025-12-09 02:29:00,Completed,Retail Store,0.1,Card
+O000599,C0176,2024-10-31 13:25:00,Completed,Website,0.0,Bank Transfer
+O000600,C0490,2023-05-21 12:57:00,Pending,Mobile App,0.0,Cash
+O000601,C0318,2025-06-04 22:42:00,Completed,Mobile App,0.1,Mobile Money
+O000602,C0602,2024-02-20 16:45:00,Returned,Social Media,0.0,Cash
+O000603,C0008,2023-10-20 14:04:00,Pending,Social Media,0.1,Cash
+O000604,C0539,2024-11-04 18:56:00,Completed,Social Media,0.05,Card
+O000605,C0094,2024-08-12 20:56:00,Completed,Retail Store,0.15,Mobile Money
+O000606,C0401,2023-12-25 13:15:00,Completed,Social Media,0.05,Bank Transfer
+O000607,C0188,2023-07-15 12:44:00,Completed,Mobile App,0.2,Cash
+O000608,C0281,2024-08-20 21:58:00,Completed,Mobile App,0.05,Bank Transfer
+O000609,C0567,2023-09-06 11:04:00,Pending,Website,0.1,Mobile Money
+O000610,C0420,2025-07-12 05:16:00,Completed,Website,0.05,Card
+O000611,C0075,2025-08-03 12:21:00,Returned,Social Media,0.2,Cash
+O000612,C0407,2023-03-19 00:16:00,Completed,Mobile App,0.0,Bank Transfer
+O000613,C0497,2025-08-02 02:05:00,Cancelled,Mobile App,0.15,Bank Transfer
+O000614,C0144,2025-08-22 08:53:00,Completed,Mobile App,0.2,Card
+O000615,C0622,2023-07-25 05:18:00,Completed,Social Media,0.0,Card
+O000616,C0012,2024-07-13 04:28:00,Completed,Mobile App,0.0,Card
+O000617,C0546,2024-03-18 14:44:00,Completed,Website,0.05,Mobile Money
+O000618,C0455,2023-04-18 19:00:00,Completed,Social Media,0.2,Cash
+O000619,C0256,2025-02-06 07:12:00,Completed,Website,0.05,Card
+O000620,C0015,2024-11-21 06:43:00,Returned,Website,0.0,Card
+O000621,C0172,2023-12-09 01:26:00,Cancelled,Website,0.2,Mobile Money
+O000622,C0331,2024-01-24 19:13:00,Cancelled,Social Media,0.05,Card
+O000623,C0238,2024-03-13 03:22:00,Completed,Mobile App,0.0,Bank Transfer
+O000624,C0324,2023-01-25 12:13:00,Completed,Mobile App,0.0,Mobile Money
+O000625,C0639,2025-01-25 01:04:00,Completed,Social Media,0.0,Bank Transfer
+O000626,C0105,2023-12-18 08:06:00,Cancelled,Retail Store,0.15,Bank Transfer
+O000627,C0137,2024-11-11 05:40:00,Pending,Retail Store,0.2,Bank Transfer
+O000628,C0070,2024-11-17 00:38:00,Cancelled,Social Media,0.05,Cash
+O000629,C0516,2023-01-28 07:01:00,Cancelled,Website,0.0,Cash
+O000630,C0439,2024-05-13 19:05:00,Completed,Mobile App,0.0,Bank Transfer
+O000631,C0304,2024-02-18 04:24:00,Completed,Website,0.0,Bank Transfer
+O000632,C0337,2023-10-02 08:20:00,Returned,Website,0.1,Bank Transfer
+O000633,C0296,2023-02-18 07:54:00,Returned,Retail Store,0.0,Cash
+O000634,C0211,2023-04-21 21:15:00,Pending,Mobile App,0.1,Bank Transfer
+O000635,C0534,2024-10-20 05:28:00,Returned,Website,0.0,Bank Transfer
+O000636,C0072,2024-01-30 01:40:00,Completed,Mobile App,0.0,Card
+O000637,C0178,2024-02-23 07:32:00,Completed,Social Media,0.15,Bank Transfer
+O000638,C0319,2023-12-03 23:12:00,Completed,Social Media,0.0,Cash
+O000639,C0311,2024-08-07 18:28:00,Returned,Mobile App,0.0,Bank Transfer
+O000640,C0082,2025-01-06 12:24:00,Completed,Social Media,0.05,Bank Transfer
+O000641,C0518,2025-06-06 04:52:00,Pending,Social Media,0.0,Bank Transfer
+O000642,C0438,2023-06-20 09:38:00,Cancelled,Mobile App,0.1,Cash
+O000643,C0264,2025-02-18 14:19:00,Completed,Retail Store,0.05,Bank Transfer
+O000644,C0074,2024-11-13 04:45:00,Completed,Mobile App,0.0,Cash
+O000645,C0005,2023-01-27 16:46:00,Returned,Retail Store,0.05,Bank Transfer
+O000646,C0426,2025-03-19 23:23:00,Completed,Social Media,0.0,Card
+O000647,C0419,2023-03-21 03:24:00,Cancelled,Mobile App,0.0,Bank Transfer
+O000648,C0262,2024-12-14 16:45:00,Completed,Retail Store,0.15,Card
+O000649,C0395,2025-05-18 23:15:00,Completed,Social Media,0.0,Mobile Money
+O000650,C0647,2023-02-27 22:42:00,Returned,Mobile App,0.0,Bank Transfer
+O000651,C0151,2024-06-04 07:38:00,Cancelled,Mobile App,0.0,Card
+O000652,C0095,2025-02-26 12:45:00,Cancelled,Website,0.1,Cash
+O000653,C0434,2023-12-06 13:16:00,Returned,Retail Store,0.1,Bank Transfer
+O000654,C0601,2024-09-22 23:26:00,Pending,Website,0.0,Mobile Money
+O000655,C0147,2024-07-04 23:13:00,Returned,Social Media,0.15,Mobile Money
+O000656,C0007,2023-12-11 15:00:00,Completed,Website,0.2,Bank Transfer
+O000657,C0538,2025-05-03 20:18:00,Returned,Social Media,0.0,Cash
+O000658,C0384,2024-01-17 22:08:00,Completed,Social Media,0.0,Card
+O000659,C0462,2024-03-11 05:12:00,Completed,Mobile App,0.2,Cash
+O000660,C0266,2025-04-17 14:40:00,Cancelled,Website,0.2,Cash
+O000661,C0082,2024-08-23 02:24:00,Completed,Retail Store,0.0,Mobile Money
+O000662,C0031,2024-04-25 15:31:00,Returned,Website,0.0,Card
+O000663,C0273,2023-01-15 21:37:00,Pending,Website,0.0,Cash
+O000664,C0535,2023-01-15 12:38:00,Cancelled,Retail Store,0.05,Bank Transfer
+O000665,C0346,2025-05-29 10:23:00,Returned,Retail Store,0.0,Cash
+O000666,C0370,2025-03-27 12:39:00,Completed,Retail Store,0.2,Mobile Money
+O000667,C0103,2023-01-07 14:55:00,Returned,Social Media,0.15,Cash
+O000668,C0027,2023-09-09 16:17:00,Returned,Mobile App,0.0,Bank Transfer
+O000669,C0634,2025-08-31 16:26:00,Returned,Mobile App,0.0,Mobile Money
+O000670,C0018,2025-01-07 01:51:00,Returned,Retail Store,0.15,Bank Transfer
+O000671,C0240,2025-09-19 12:47:00,Cancelled,Website,0.0,Bank Transfer
+O000672,C0488,2023-07-25 23:24:00,Completed,Mobile App,0.15,Cash
+O000673,C0533,2025-10-30 01:08:00,Completed,Website,0.0,Bank Transfer
+O000674,C0173,2025-07-02 03:30:00,Returned,Mobile App,0.0,Cash
+O000675,C0175,2023-07-03 03:27:00,Returned,Website,0.0,Mobile Money
+O000676,C0393,2024-07-28 07:46:00,Completed,Social Media,0.15,Card
+O000677,C0140,2025-10-04 02:50:00,Returned,Retail Store,0.2,Cash
+O000678,C0590,2023-05-13 20:21:00,Completed,Social Media,0.15,Bank Transfer
+O000679,C0239,2024-04-02 08:07:00,Completed,Website,0.0,Card
+O000680,C0349,2024-01-21 23:07:00,Cancelled,Retail Store,0.0,Mobile Money
+O000681,C0390,2023-01-04 09:03:00,Cancelled,Mobile App,0.2,Bank Transfer
+O000682,C0434,2024-10-16 11:51:00,Returned,Mobile App,0.1,Cash
+O000683,C0110,2025-03-20 00:34:00,Pending,Social Media,0.0,Cash
+O000684,C0304,2024-03-24 15:43:00,Completed,Mobile App,0.1,Mobile Money
+O000685,C0150,2023-03-12 19:20:00,Completed,Website,0.0,Bank Transfer
+O000686,C0647,2024-03-17 15:18:00,Returned,Social Media,0.0,Mobile Money
+O000687,C0157,2024-03-07 23:59:00,Pending,Mobile App,0.15,Card
+O000688,C0184,2025-09-25 23:25:00,Completed,Mobile App,0.0,Bank Transfer
+O000689,C0346,2025-05-15 21:30:00,Completed,Social Media,0.05,Card
+O000690,C0541,2024-08-02 09:44:00,Completed,Social Media,0.0,Cash
+O000691,C0332,2023-04-21 22:19:00,Completed,Mobile App,0.1,Cash
+O000692,,2025-09-15 09:57:00,Completed,Mobile App,0.0,Cash
+O000693,C0010,2025-01-11 23:54:00,Cancelled,Website,0.15,Cash
+O000694,C0386,2025-05-24 21:53:00,Completed,Website,0.0,Mobile Money
+O000695,C0486,2024-01-03 01:07:00,Cancelled,Retail Store,0.1,Bank Transfer
+O000696,C0153,2025-04-07 07:02:00,Completed,Mobile App,0.05,Bank Transfer
+O000697,C0310,2023-12-20 20:47:00,Completed,Website,0.2,Bank Transfer
+O000698,C0392,2024-07-17 20:41:00,Completed,Retail Store,0.0,Card
+O000699,C0120,2023-06-19 03:31:00,unknown,Mobile App,0.0,Bank Transfer
+O000700,C0281,2023-07-13 18:11:00,Completed,Social Media,0.15,Bank Transfer
+O000701,C0306,2023-09-14 03:20:00,Completed,Mobile App,0.05,Card
+O000702,C0404,2025-09-27 02:33:00,Pending,Website,0.2,Cash
+O000703,C0121,2024-01-06 19:44:00,Completed,Website,0.1,Bank Transfer
+O000704,C0322,2023-09-09 01:08:00,Cancelled,Mobile App,0.15,Cash
+O000705,C0090,2024-06-09 01:05:00,Completed,Retail Store,0.0,Cash
+O000706,C0434,2023-01-01 07:19:00,Completed,Retail Store,0.15,Bank Transfer
+O000707,C0144,2025-10-01 22:20:00,Cancelled,Retail Store,0.1,Cash
+O000708,C0102,2023-04-02 07:02:00,Completed,Mobile App,0.0,Cash
+O000709,C0138,2024-03-18 18:22:00,Completed,Mobile App,0.15,Bank Transfer
+O000710,C0077,2024-06-06 08:24:00,Returned,Mobile App,0.05,Bank Transfer
+O000711,C0086,2024-06-04 21:27:00,Returned,Mobile App,0.1,Cash
+O000712,C0073,2024-07-05 20:44:00,Returned,Mobile App,0.15,Mobile Money
+O000713,C0578,2025-11-13 19:10:00,Completed,Mobile App,0.0,Bank Transfer
+O000714,C0389,2023-02-23 19:15:00,Completed,Retail Store,0.0,Card
+O000715,C0562,2025-04-13 02:21:00,Returned,Website,0.0,Mobile Money
+O000716,C0280,2023-10-27 07:17:00,Completed,Website,0.05,Cash
+O000717,C0388,2023-08-04 03:11:00,Cancelled,Retail Store,0.1,Bank Transfer
+O000718,C0098,2024-12-15 22:36:00,Pending,Retail Store,0.1,Mobile Money
+O000719,C0623,2023-07-22 01:10:00,Completed,Social Media,0.0,Mobile Money
+O000720,C0545,2025-04-04 15:37:00,Completed,Retail Store,0.0,Cash
+O000721,C0130,2023-10-20 12:36:00,Returned,Retail Store,0.0,Mobile Money
+O000722,C0256,2025-05-06 22:29:00,Completed,Social Media,0.0,Bank Transfer
+O000723,C0515,2024-08-10 08:27:00,Cancelled,Mobile App,0.0,Card
+O000724,C0313,2025-04-12 10:54:00,Completed,Website,0.0,Cash
+O000725,C0096,2023-12-05 18:03:00,Completed,Retail Store,0.1,Bank Transfer
+O000726,C0011,2025-05-18 21:32:00,Returned,Mobile App,0.05,Bank Transfer
+O000727,C0528,2023-09-13 12:00:00,Cancelled,Mobile App,0.2,Card
+O000728,C0436,2024-12-07 07:47:00,Returned,Website,0.1,Bank Transfer
+O000729,C0173,2025-12-08 07:11:00,Completed,Retail Store,0.2,Cash
+O000730,C0527,2024-12-24 01:27:00,Completed,Social Media,0.0,Mobile Money
+O000731,C0116,2024-11-23 21:15:00,Pending,Website,0.0,Mobile Money
+O000732,C0495,2024-08-24 08:13:00,Completed,Social Media,0.0,Mobile Money
+O000733,C0528,2023-03-14 14:57:00,Cancelled,Social Media,0.0,Mobile Money
+O000734,C0007,2025-07-31 10:19:00,Completed,Website,0.0,Mobile Money
+O000735,C0191,2025-04-03 11:00:00,Completed,Social Media,0.05,Cash
+O000736,C0087,2025-11-19 04:26:00,Completed,Social Media,0.0,Cash
+O000737,C0257,2024-04-08 15:25:00,Completed,Retail Store,0.0,Bank Transfer
+O000738,C0187,2024-07-05 03:28:00,Returned,Social Media,0.0,Cash
+O000739,C0363,2025-06-07 00:22:00,Pending,Mobile App,0.0,Cash
+O000740,C0292,2023-03-24 04:25:00,Completed,Retail Store,0.0,Cash
+O000741,C0204,2025-09-08 21:17:00,Completed,Social Media,0.05,Bank Transfer
+O000742,C0131,2024-10-27 12:32:00,Returned,Social Media,0.0,Card
+O000743,C0111,2023-02-13 04:09:00,Completed,Website,0.2,Cash
+O000744,C0054,2024-12-01 13:38:00,Returned,Website,0.05,Bank Transfer
+O000745,C0297,2024-07-31 15:05:00,Pending,Social Media,0.0,Cash
+O000746,C0524,2024-01-18 07:17:00,Pending,Website,0.2,Mobile Money
+O000747,C0254,2025-05-28 06:30:00,Returned,Website,0.15,Cash
+O000748,C0194,2023-11-01 07:07:00,Completed,Social Media,0.0,Mobile Money
+O000749,C0197,2023-10-27 13:01:00,Cancelled,Mobile App,0.0,Card
+O000750,C0390,2025-04-14 16:19:00,Returned,Mobile App,0.0,Mobile Money
+O000751,C0437,2025-09-08 01:32:00,Completed,Website,0.0,Card
+O000752,C0276,2025-01-14 08:22:00,Returned,Social Media,0.0,Mobile Money
+O000753,C0049,2024-01-08 01:00:00,Completed,Retail Store,0.0,Mobile Money
+O000754,C0484,2024-07-27 19:06:00,Completed,Mobile App,0.0,Bank Transfer
+O000755,C0373,2024-11-15 09:07:00,Completed,Website,0.15,Cash
+O000756,C0340,2025-01-08 23:51:00,Completed,Retail Store,0.0,Mobile Money
+O000757,C0216,2025-02-25 02:56:00,Completed,Mobile App,0.15,Card
+O000758,C0043,2024-01-26 06:45:00,Completed,Website,0.0,Mobile Money
+O000759,C0309,2025-08-29 06:34:00,Returned,Mobile App,0.0,Cash
+O000760,C0197,2025-05-06 17:45:00,Completed,Retail Store,0.0,Bank Transfer
+O000761,C0645,2023-08-29 13:04:00,Completed,Social Media,0.1,Card
+O000762,C0171,2024-07-15 22:08:00,Completed,Website,0.1,Card
+O000763,C0195,2025-03-25 15:43:00,Cancelled,Website,0.0,Bank Transfer
+O000764,C0522,2025-02-25 17:49:00,Completed,Social Media,0.1,Mobile Money
+O000765,C0212,2024-01-12 00:10:00,Cancelled,Mobile App,0.1,Card
+O000766,,2025-07-21 16:45:00,Returned,Retail Store,0.0,Cash
+O000767,C0304,2024-07-03 17:07:00,Completed,Mobile App,0.0,Cash
+O000768,C0299,2023-03-22 20:09:00,Completed,Mobile App,0.0,Card
+O000769,C0255,2024-03-06 17:07:00,Completed,Retail Store,0.15,Mobile Money
+O000770,C0333,2023-06-20 22:56:00,Cancelled,Retail Store,0.15,Cash
+O000771,C0419,2024-08-26 10:03:00,Returned,Website,0.2,Mobile Money
+O000772,C0225,2024-07-26 05:16:00,Completed,Website,0.15,Bank Transfer
+O000773,C0264,2024-02-27 14:14:00,Completed,Retail Store,0.0,Bank Transfer
+O000774,C0160,2025-07-02 07:46:00,Returned,Social Media,0.0,Cash
+O000775,C0491,2023-07-11 15:11:00,Completed,Mobile App,0.2,Cash
+O000776,C0194,2025-10-01 23:11:00,Returned,Retail Store,0.0,Mobile Money
+O000777,C0167,2023-12-30 12:43:00,Cancelled,Mobile App,0.0,Cash
+O000778,C0074,2025-05-23 07:29:00,Returned,Social Media,0.0,Cash
+O000779,C0013,2023-07-24 12:24:00,Completed,Website,0.2,Card
+O000780,C0045,2023-09-28 07:49:00,Completed,Retail Store,0.0,Card
+O000781,C0010,2023-08-06 17:47:00,Pending,Retail Store,0.2,Card
+O000782,C0208,2023-10-13 15:48:00,Cancelled,Social Media,0.2,Cash
+O000783,C0315,2024-11-10 15:09:00,Completed,Website,0.1,Mobile Money
+O000784,C0643,2023-09-10 00:52:00,Completed,Website,0.1,Mobile Money
+O000785,C0106,2025-11-13 13:09:00,Completed,Mobile App,0.0,Cash
+O000786,C0438,2025-02-28 04:22:00,Returned,Retail Store,0.0,Bank Transfer
+O000787,C0116,2025-10-04 05:07:00,Completed,Website,0.0,Mobile Money
+O000788,C0079,2024-11-14 03:23:00,Completed,Website,0.1,Cash
+O000789,C0183,2025-05-27 16:21:00,Cancelled,Mobile App,0.15,Bank Transfer
+O000790,C0154,2024-09-09 19:52:00,Completed,Retail Store,0.0,Mobile Money
+O000791,C0512,2025-01-25 08:51:00,Returned,Website,0.2,Card
+O000792,C0153,2023-10-28 10:09:00,Completed,Social Media,0.15,Bank Transfer
+O000793,C0069,2023-08-20 18:27:00,Returned,Retail Store,0.0,Card
+O000794,C0331,2023-09-19 05:49:00,Completed,Retail Store,0.0,Bank Transfer
+O000795,C0435,2025-09-12 22:26:00,Cancelled,Retail Store,0.0,Cash
+O000796,C0393,2025-05-07 17:31:00,Cancelled,Social Media,0.1,Cash
+O000797,C0394,2023-06-21 18:45:00,Completed,Mobile App,0.15,Card
+O000798,C0241,2025-01-10 00:13:00,Pending,Website,0.0,Bank Transfer
+O000799,C0137,2023-08-14 01:58:00,Completed,Retail Store,0.2,Cash
+O000800,C0302,2025-07-31 04:53:00,Pending,Social Media,0.0,Cash
+O000801,C0230,2023-04-25 23:08:00,Completed,Mobile App,0.05,Card
+O000802,C0435,2025-01-31 01:44:00,Completed,Website,0.05,Cash
+O000803,C0031,2023-10-28 11:09:00,Completed,Mobile App,0.0,Card
+O000804,C0583,2025-05-02 04:48:00,Completed,Social Media,0.15,Cash
+O000805,C0541,2024-09-05 15:26:00,Returned,Retail Store,0.05,Card
+O000806,C0294,2023-08-16 04:03:00,Returned,Website,0.1,Cash
+O000807,C0516,2023-11-25 00:25:00,Pending,Social Media,0.15,Bank Transfer
+O000808,C0568,2024-06-12 18:32:00,Completed,Mobile App,0.05,Cash
+O000809,C0279,2023-07-08 16:24:00,Completed,Mobile App,0.05,Card
+O000810,C0225,2025-03-14 05:52:00,Returned,Website,0.2,Bank Transfer
+O000811,C0489,2024-10-03 20:41:00,Completed,Social Media,0.0,Card
+O000812,C0381,2025-05-18 06:17:00,Completed,Website,0.0,Mobile Money
+O000813,C0618,2024-11-18 00:15:00,Completed,Mobile App,0.1,Card
+O000814,C0067,2024-03-09 19:00:00,Pending,Retail Store,0.0,Cash
+O000815,C0034,2024-05-07 08:05:00,Cancelled,Website,0.1,Bank Transfer
+O000816,C0047,2023-04-09 10:05:00,Completed,Website,0.0,Mobile Money
+O000817,C0408,2025-10-21 06:20:00,Pending,Social Media,0.15,Mobile Money
+O000818,C0133,2023-07-19 10:26:00,Returned,Website,0.1,Cash
+O000819,C0025,2025-02-21 15:37:00,Pending,Website,0.0,Cash
+O000820,C0156,2025-08-06 02:56:00,Returned,Website,0.15,Cash
+O000821,C0221,2023-10-16 22:10:00,Cancelled,Retail Store,0.05,Cash
+O000822,C0348,2024-08-18 11:39:00,Pending,Social Media,0.0,Bank Transfer
+O000823,C0245,2024-03-03 19:38:00,Completed,Mobile App,0.1,Bank Transfer
+O000824,C0100,2023-01-31 04:49:00,Pending,Retail Store,0.1,Card
+O000825,C0511,2023-07-12 14:20:00,Completed,Retail Store,0.0,Card
+O000826,C0287,2025-01-14 11:05:00,Completed,Mobile App,0.15,Bank Transfer
+O000827,C0265,2025-08-27 08:48:00,Completed,Mobile App,0.0,Bank Transfer
+O000828,C0041,2025-01-14 09:25:00,Completed,Mobile App,0.05,Mobile Money
+O000829,C0525,2024-10-04 11:05:00,Returned,Social Media,0.1,Bank Transfer
+O000830,C0270,2023-03-29 19:41:00,Completed,Mobile App,0.15,Card
+O000831,C0159,2023-08-04 09:24:00,Completed,Social Media,0.2,Card
+O000832,C0229,2025-03-06 14:42:00,Completed,Retail Store,0.05,Bank Transfer
+O000833,C0548,2025-08-10 03:05:00,Completed,Website,0.05,Bank Transfer
+O000834,C0205,2025-04-02 10:04:00,Completed,Retail Store,0.1,Bank Transfer
+O000835,C0218,2025-09-02 03:17:00,Completed,Website,0.1,Cash
+O000836,C0482,2023-10-26 20:13:00,Completed,Website,0.1,Bank Transfer
+O000837,C0064,2025-01-10 13:30:00,Completed,Website,0.0,Card
+O000838,C0434,2024-07-06 08:40:00,Completed,Website,0.0,Card
+O000839,C0281,2025-04-09 02:19:00,Pending,Social Media,0.2,Bank Transfer
+O000840,C0538,2024-03-14 21:57:00,Completed,Mobile App,0.2,Card
+O000841,C0095,2025-05-27 10:48:00,Completed,Mobile App,0.0,Mobile Money
+O000842,C0430,2025-09-13 15:34:00,Returned,Mobile App,0.15,Bank Transfer
+O000843,C0364,2025-03-07 00:35:00,Pending,Mobile App,0.0,Cash
+O000844,C0332,2024-10-10 00:09:00,Completed,Mobile App,0.05,Mobile Money
+O000845,C0117,2025-04-12 08:33:00,Returned,Website,0.05,Cash
+O000846,C0650,2025-07-09 20:37:00,Completed,Website,0.0,Cash
+O000847,C0431,2023-12-07 19:24:00,Completed,Retail Store,0.0,Cash
+O000848,C0591,2023-01-30 11:52:00,Completed,Website,0.0,Mobile Money
+O000849,C0515,2023-09-13 22:31:00,Returned,Social Media,0.05,Bank Transfer
+O000850,C0361,2024-12-22 17:27:00,Cancelled,Retail Store,0.0,Cash
+O000851,C0470,2025-05-27 11:11:00,Cancelled,Mobile App,0.1,Bank Transfer
+O000852,C0391,2024-08-06 21:44:00,Returned,Social Media,0.15,Mobile Money
+O000853,C0636,2023-07-23 02:51:00,Pending,Website,0.0,Card
+O000854,C0632,2025-04-22 03:31:00,Returned,Website,0.15,Bank Transfer
+O000855,C0516,2023-03-08 21:18:00,Pending,Social Media,0.0,Cash
+O000856,C0466,2025-02-19 03:12:00,Pending,Social Media,0.0,Mobile Money
+O000857,C0476,2025-04-25 20:45:00,Pending,Social Media,0.0,Mobile Money
+O000858,C0230,2025-11-05 09:17:00,Returned,Retail Store,0.0,Bank Transfer
+O000859,C0248,2023-01-09 13:02:00,Completed,Website,0.0,Mobile Money
+O000860,C0532,2024-10-12 10:10:00,Cancelled,Social Media,0.0,Bank Transfer
+O000861,C0198,2025-03-16 01:51:00,Cancelled,Social Media,0.0,Bank Transfer
+O000862,C0178,2025-04-05 10:33:00,Completed,Social Media,0.0,Card
+O000863,C0130,2025-10-29 03:40:00,Cancelled,Social Media,0.2,Mobile Money
+O000864,C0567,2023-11-22 10:13:00,Completed,Website,0.0,Bank Transfer
+O000865,C0012,2023-11-10 00:39:00,Returned,Website,0.1,Bank Transfer
+O000866,C0026,2023-09-25 14:40:00,Returned,Retail Store,0.0,Cash
+O000867,C0228,2024-08-31 06:34:00,Pending,Mobile App,0.15,Bank Transfer
+O000868,C0267,2023-04-16 08:05:00,Completed,Website,0.15,Card
+O000869,C0114,2025-07-29 19:07:00,Completed,Mobile App,0.0,Mobile Money
+O000870,C0185,2023-07-10 02:31:00,Pending,Retail Store,0.2,Cash
+O000871,C0401,2023-07-26 15:50:00,Completed,Social Media,0.0,Bank Transfer
+O000872,C0641,2023-06-06 06:43:00,Completed,Social Media,0.0,Bank Transfer
+O000873,C0165,2024-01-04 09:00:00,Completed,Website,0.0,Mobile Money
+O000874,C0356,2025-09-18 19:38:00,Cancelled,Website,0.0,Mobile Money
+O000875,C0125,2024-01-30 19:01:00,Cancelled,Website,0.1,Cash
+O000876,C0222,2025-01-17 03:57:00,Completed,Website,0.0,Cash
+O000877,C0226,2023-06-20 23:44:00,Completed,Retail Store,0.0,Bank Transfer
+O000878,C0205,2023-07-08 11:45:00,Cancelled,Retail Store,0.05,Bank Transfer
+O000879,C0447,2025-11-15 12:59:00,Completed,Retail Store,0.0,Cash
+O000880,C0288,2025-03-15 03:37:00,Pending,Retail Store,0.0,Cash
+O000881,C0500,2025-06-06 14:27:00,Cancelled,Retail Store,0.2,Mobile Money
+O000882,C0638,2023-08-09 19:24:00,Completed,Mobile App,0.1,Mobile Money
+O000883,C0383,2023-05-12 14:10:00,Completed,Retail Store,0.1,Bank Transfer
+O000884,C0301,2024-12-22 12:01:00,Completed,Mobile App,0.2,Mobile Money
+O000885,C0440,2024-01-16 11:15:00,Completed,Mobile App,0.15,Mobile Money
+O000886,C0381,2023-10-25 10:07:00,Completed,Retail Store,0.15,Card
+O000887,C0337,not_a_date,Pending,Retail Store,0.0,Card
+O000888,C0395,2024-08-03 19:13:00,Cancelled,Mobile App,0.0,Mobile Money
+O000889,C0623,2023-06-03 18:57:00,Returned,Social Media,0.15,Bank Transfer
+O000890,C0326,2024-10-17 06:12:00,Completed,Social Media,0.05,Card
+O000891,C0282,2025-05-12 03:07:00,Completed,Mobile App,0.1,Mobile Money
+O000892,C0606,2025-02-23 07:36:00,Completed,Retail Store,0.0,Card
+O000893,C0473,2024-08-05 04:53:00,Completed,Website,0.1,Card
+O000894,C0346,2023-02-03 02:30:00,Completed,Social Media,0.15,Mobile Money
+O000895,C0282,2024-10-11 11:25:00,Completed,Retail Store,0.05,Card
+O000896,C0403,2024-09-03 22:29:00,Completed,Website,0.2,Mobile Money
+O000897,C0633,2023-07-30 00:14:00,Completed,Website,0.0,Card
+O000898,C0331,2025-06-11 07:10:00,Completed,Mobile App,0.15,Mobile Money
+O000899,C0551,2023-01-11 22:55:00,Completed,Retail Store,0.2,Card
+O000900,C0114,2023-04-09 09:04:00,Completed,Retail Store,0.15,Bank Transfer
+O000901,C0277,2023-12-15 04:37:00,Completed,Website,0.0,Mobile Money
+O000902,C0152,2025-04-26 20:28:00,unknown,Website,0.1,Cash
+O000903,C0592,2025-09-05 21:31:00,Completed,Retail Store,0.2,Bank Transfer
+O000904,C0232,2023-07-08 08:49:00,Completed,Website,0.0,Cash
+O000905,C0211,2023-06-09 02:31:00,Completed,Mobile App,0.0,Cash
+O000906,C0480,2025-02-27 06:31:00,Completed,Retail Store,0.0,Mobile Money
+O000907,C0320,2025-07-18 20:09:00,Pending,Website,0.0,Cash
+O000908,C0373,2025-02-28 14:55:00,Cancelled,Mobile App,0.2,Bank Transfer
+O000909,C0193,2023-05-21 08:27:00,Completed,Retail Store,0.2,Card
+O000910,C0151,2025-08-02 03:47:00,Completed,Mobile App,0.0,Bank Transfer
+O000911,C0192,2024-06-30 00:30:00,Returned,Social Media,0.0,Mobile Money
+O000912,C0122,2023-06-22 11:27:00,Completed,Mobile App,0.05,Bank Transfer
+O000913,C0521,2024-11-14 01:28:00,Completed,Retail Store,0.0,Card
+O000914,C0392,2025-05-15 06:18:00,Completed,Social Media,0.0,Mobile Money
+O000915,C0543,2025-10-07 16:27:00,Completed,Website,0.15,Cash
+O000916,C0114,2024-03-25 03:03:00,Completed,Retail Store,0.0,Card
+O000917,C0545,2023-07-26 08:14:00,Cancelled,Social Media,0.05,Bank Transfer
+O000918,C0104,2024-03-26 23:52:00,Returned,Retail Store,0.05,Cash
+O000919,C0176,2024-02-21 11:40:00,Completed,Retail Store,0.15,Card
+O000920,C0097,2024-01-15 16:58:00,Returned,Social Media,0.15,Mobile Money
+O000921,C0245,2023-12-15 10:43:00,Completed,Mobile App,0.0,Mobile Money
+O000922,C0467,2023-10-18 00:42:00,Completed,Social Media,0.0,Card
+O000923,C0182,2024-06-24 02:10:00,Returned,Website,0.1,Mobile Money
+O000924,C0486,2023-01-03 15:55:00,Completed,Social Media,0.0,Card
+O000925,C0018,2024-08-18 07:33:00,Cancelled,Mobile App,0.2,Cash
+O000926,C0097,2023-07-24 09:51:00,Returned,Retail Store,0.05,Bank Transfer
+O000927,C0360,2024-06-11 21:31:00,Completed,Retail Store,0.05,Card
+O000928,C0362,2024-09-08 22:21:00,Cancelled,Social Media,0.0,Mobile Money
+O000929,C0532,2023-02-12 04:26:00,Pending,Mobile App,0.15,Cash
+O000930,C0366,2025-10-16 00:15:00,Cancelled,Social Media,0.0,Cash
+O000931,C0092,2024-02-01 12:40:00,Completed,Retail Store,0.15,Bank Transfer
+O000932,C0540,2023-12-25 08:58:00,Returned,Retail Store,0.0,Bank Transfer
+O000933,C0604,2025-05-04 08:19:00,Completed,Website,0.1,Mobile Money
+O000934,C0628,2023-09-09 13:50:00,Completed,Retail Store,0.0,Card
+O000935,C0009,2025-10-18 21:09:00,Completed,Mobile App,0.1,Mobile Money
+O000936,C0639,2023-11-30 09:31:00,Completed,Website,0.2,Mobile Money
+O000937,C0016,2025-07-18 01:13:00,Completed,Website,0.0,Bank Transfer
+O000938,C0314,2023-01-11 13:22:00,Returned,Website,0.0,Mobile Money
+O000939,C0142,2024-12-18 09:50:00,Pending,Mobile App,0.0,Mobile Money
+O000940,C0147,2024-02-07 13:37:00,Completed,Retail Store,0.0,Card
+O000941,C0485,2024-12-27 07:51:00,Returned,Social Media,0.05,Bank Transfer
+O000942,C0101,2024-06-19 09:38:00,Completed,Mobile App,0.1,Bank Transfer
+O000943,C0331,2023-10-13 21:49:00,Completed,Retail Store,0.0,Bank Transfer
+O000944,C0568,2024-02-13 09:19:00,Completed,Retail Store,0.1,Bank Transfer
+O000945,C0559,2024-01-11 12:50:00,Pending,Social Media,0.0,Cash
+O000946,C0540,2025-06-24 22:20:00,Cancelled,Retail Store,0.05,Mobile Money
+O000947,C0438,2025-08-13 13:26:00,Completed,Website,0.1,Card
+O000948,C0432,2023-07-01 04:39:00,Completed,Mobile App,0.1,Mobile Money
+O000949,C0131,2024-08-23 01:48:00,Pending,Social Media,0.0,Bank Transfer
+O000950,C0007,2025-08-05 16:29:00,Pending,Website,0.0,Card
+O000951,C0277,2023-08-08 10:38:00,Completed,Retail Store,0.1,Bank Transfer
+O000952,C0340,2023-05-05 03:47:00,Cancelled,Website,0.15,Cash
+O000953,C0529,2023-10-23 17:47:00,Completed,Mobile App,0.0,Cash
+O000954,C0309,2024-09-28 23:59:00,Completed,Social Media,0.1,Cash
+O000955,C0118,2023-05-18 00:09:00,Cancelled,Website,0.1,Card
+O000956,C0254,2024-02-23 03:30:00,Completed,Social Media,0.05,Card
+O000957,C0125,2024-09-06 12:30:00,Completed,Mobile App,0.2,Mobile Money
+O000958,C0628,2025-06-18 21:39:00,Completed,Social Media,0.0,Card
+O000959,C0190,2023-10-18 23:42:00,Completed,Mobile App,0.1,Cash
+O000960,C0488,2025-09-10 09:18:00,Returned,Website,0.1,Bank Transfer
+O000961,C0377,2024-07-17 12:24:00,Returned,Website,0.05,Bank Transfer
+O000962,C0436,2023-10-31 00:18:00,Completed,Website,0.1,Bank Transfer
+O000963,C0012,2024-09-12 01:41:00,Returned,Social Media,0.0,Mobile Money
+O000964,C0143,2025-08-16 23:29:00,Completed,Website,0.0,Mobile Money
+O000965,C0513,2025-10-27 06:22:00,Returned,Social Media,0.1,Card
+O000966,C0179,2023-11-07 11:41:00,Returned,Retail Store,0.05,Cash
+O000967,C0286,2024-09-12 12:04:00,Pending,Social Media,0.05,Bank Transfer
+O000968,C0621,2024-01-05 18:45:00,Cancelled,Retail Store,0.0,Mobile Money
+O000969,C0603,2024-12-13 18:39:00,Pending,Social Media,0.0,Card
+O000970,C0031,2023-11-22 07:06:00,Returned,Website,0.05,Bank Transfer
+O000971,C0332,2024-04-19 23:50:00,Completed,Website,0.0,Bank Transfer
+O000972,C0431,2023-05-12 01:39:00,Completed,Website,0.0,Card
+O000973,C0453,2025-02-05 19:40:00,Pending,Website,0.0,Mobile Money
+O000974,C0111,2025-07-09 12:08:00,Returned,Mobile App,0.0,Mobile Money
+O000975,C0503,2025-06-15 21:18:00,Completed,Mobile App,0.15,Cash
+O000976,C0445,2024-01-29 02:37:00,Completed,Website,0.0,Card
+O000977,C0144,2023-01-11 11:49:00,Completed,Website,0.0,Cash
+O000978,C0541,2025-10-13 06:53:00,Completed,Social Media,0.1,Mobile Money
+O000979,C0366,2023-10-10 02:28:00,Completed,Social Media,0.2,Card
+O000980,C0583,2023-06-10 04:50:00,Cancelled,Retail Store,0.0,Card
+O000981,C0511,2024-04-17 01:38:00,Cancelled,Retail Store,0.0,Cash
+O000982,C0297,2024-05-29 12:45:00,Completed,Website,0.2,Cash
+O000983,C0295,2023-06-03 17:36:00,Completed,Retail Store,0.05,Card
+O000984,C0560,2023-08-16 18:30:00,Completed,Website,0.0,Mobile Money
+O000985,C0432,2024-06-18 06:21:00,Pending,Website,0.0,Cash
+O000986,C0561,2024-11-06 21:58:00,Completed,Mobile App,0.05,Card
+O000987,C0578,2023-03-14 11:04:00,Completed,Website,0.1,Bank Transfer
+O000988,C0133,2024-07-08 23:02:00,Completed,Website,0.05,Cash
+O000989,C0359,2025-06-02 15:19:00,Pending,Mobile App,0.0,Card
+O000990,C0027,2024-02-06 17:38:00,Pending,Social Media,0.15,Card
+O000991,C0566,2025-09-14 01:24:00,Pending,Social Media,0.15,Cash
+O000992,C0441,2025-05-24 17:08:00,Completed,Social Media,0.0,Mobile Money
+O000993,C0361,2024-02-01 10:27:00,Completed,Mobile App,0.0,Card
+O000994,C0603,2023-01-21 07:26:00,Returned,Website,0.2,Card
+O000995,C0256,2023-04-27 02:03:00,Completed,Social Media,0.0,Mobile Money
+O000996,C0045,2024-10-05 11:38:00,Returned,Mobile App,0.0,Cash
+O000997,C0621,2025-03-25 15:42:00,Completed,Website,0.0,Mobile Money
+O000998,,2024-02-26 15:45:00,Returned,Retail Store,0.2,Cash
+O000999,C0455,2024-09-11 11:49:00,Cancelled,Retail Store,0.2,Cash
+O001000,C0540,2024-07-01 10:44:00,Cancelled,Website,0.0,Mobile Money
+O001001,C0421,2025-09-22 08:05:00,Completed,Mobile App,0.2,Cash
+O001002,C0313,2024-03-07 03:23:00,Returned,Mobile App,0.0,Cash
+O001003,C0451,2025-07-18 03:01:00,Completed,Website,0.0,Mobile Money
+O001004,C0603,2025-02-25 09:52:00,Completed,Website,0.0,Bank Transfer
+O001005,C0508,2023-02-08 12:24:00,Completed,Website,0.0,Cash
+O001006,C0389,2024-01-13 21:27:00,Cancelled,Website,0.15,Mobile Money
+O001007,C0033,2024-12-13 00:58:00,Cancelled,Retail Store,0.2,Mobile Money
+O001008,C0606,2024-03-19 00:21:00,Returned,Social Media,0.2,Bank Transfer
+O001009,C0059,2023-08-12 17:24:00,Returned,Retail Store,0.2,Bank Transfer
+O001010,C0435,2025-11-28 08:10:00,Completed,Social Media,0.15,Cash
+O001011,C0136,2023-02-01 08:51:00,Returned,Retail Store,0.0,Cash
+O001012,C0556,2024-08-28 10:36:00,Completed,Website,0.1,Mobile Money
+O001013,C0371,2024-07-04 21:16:00,Pending,Website,0.0,Mobile Money
+O001014,C0583,2024-10-19 08:54:00,Completed,Social Media,0.05,Card
+O001015,C0451,2023-01-19 14:02:00,Completed,Social Media,0.15,Cash
+O001016,C0419,2023-04-30 18:05:00,Completed,Retail Store,0.0,Bank Transfer
+O001017,C0185,2024-06-12 08:16:00,Pending,Social Media,0.0,Cash
+O001018,C0646,2023-12-24 04:55:00,Cancelled,Website,0.0,Card
+O001019,C0040,2024-01-13 21:32:00,Pending,Social Media,0.1,Mobile Money
+O001020,C0043,2024-04-11 01:45:00,Completed,Retail Store,0.0,Mobile Money
+O001021,C0554,2023-04-02 19:15:00,Completed,Website,0.0,Bank Transfer
+O001022,C0116,2025-11-12 02:15:00,Completed,Retail Store,0.1,Mobile Money
+O001023,C0426,2023-05-27 20:27:00,Completed,Mobile App,0.0,Mobile Money
+O001024,C0622,2025-01-07 10:26:00,Returned,Retail Store,0.05,Mobile Money
+O001025,C0637,2023-03-05 05:23:00,Completed,Retail Store,0.0,Card
+O001026,C0109,2024-03-09 10:32:00,Returned,Retail Store,0.0,Bank Transfer
+O001027,C0597,2023-03-08 21:46:00,Completed,Social Media,0.2,Card
+O001028,C0080,2024-04-04 18:32:00,Cancelled,Social Media,0.1,Card
+O001029,C0541,2023-04-16 19:30:00,Returned,Social Media,0.0,Mobile Money
+O001030,C0200,2024-08-23 07:21:00,Completed,Retail Store,0.0,Bank Transfer
+O001031,C0323,2023-08-25 22:15:00,Completed,Social Media,0.0,Card
+O001032,C0361,2025-11-01 02:58:00,Completed,Social Media,0.1,Cash
+O001033,C0460,2025-05-07 07:36:00,Pending,Mobile App,0.1,Cash
+O001034,C0418,2023-10-10 19:16:00,Pending,Retail Store,0.0,Mobile Money
+O001035,C0121,2023-06-16 13:26:00,Cancelled,Mobile App,0.1,Bank Transfer
+O001036,C0648,2024-02-10 05:56:00,Completed,Website,0.0,Card
+O001037,C0429,2024-06-23 17:45:00,Completed,Website,0.0,Card
+O001038,C0442,2023-02-19 22:10:00,Completed,Mobile App,0.1,Bank Transfer
+O001039,C0433,2024-12-26 04:25:00,Returned,Mobile App,0.15,Mobile Money
+O001040,C0122,2024-11-20 10:37:00,Cancelled,Website,0.15,Card
+O001041,C0076,2024-12-27 14:58:00,Completed,Social Media,0.15,Bank Transfer
+O001042,C0297,2025-09-04 22:08:00,Returned,Mobile App,0.15,Card
+O001043,C0156,2023-01-16 18:37:00,Completed,Social Media,0.05,Mobile Money
+O001044,C0450,2023-12-28 16:46:00,Cancelled,Retail Store,0.2,Card
+O001045,C0238,2024-08-31 15:21:00,Completed,Social Media,0.0,Mobile Money
+O001046,C0394,2024-10-14 05:09:00,Completed,Mobile App,0.05,Mobile Money
+O001047,C0589,2024-10-05 03:22:00,Completed,Mobile App,0.0,Mobile Money
+O001048,C0281,2025-09-23 14:14:00,Completed,Retail Store,0.0,Card
+O001049,C0238,2024-07-24 04:06:00,Completed,Mobile App,0.0,Card
+O001050,C0553,2024-02-04 00:31:00,Pending,Website,0.0,Cash
+O001051,C0289,2025-05-23 23:28:00,Cancelled,Mobile App,0.2,Bank Transfer
+O001052,C0303,2023-08-13 22:45:00,Pending,Website,0.05,Bank Transfer
+O001053,C0506,2024-06-22 02:55:00,Completed,Retail Store,0.15,Card
+O001054,C0363,2023-06-11 23:50:00,Completed,Website,0.0,Cash
+O001055,C0520,2024-11-17 08:29:00,Returned,Website,0.15,Mobile Money
+O001056,C0040,2025-06-06 03:59:00,Returned,Retail Store,0.0,Card
+O001057,C0650,2023-01-17 07:08:00,Cancelled,Social Media,0.2,Cash
+O001058,C0201,2024-06-27 15:09:00,Completed,Mobile App,0.15,Bank Transfer
+O001059,C0290,2023-09-27 06:40:00,Completed,Mobile App,0.0,Bank Transfer
+O001060,C0069,2025-10-01 17:39:00,Completed,Mobile App,0.0,Bank Transfer
+O001061,C0270,2025-02-17 20:37:00,Completed,Retail Store,0.05,Cash
+O001062,C0308,2024-04-19 09:42:00,Completed,Social Media,0.2,Bank Transfer
+O001063,C0613,2025-01-01 17:30:00,Completed,Website,0.0,Card
+O001064,C0295,2025-05-09 14:20:00,Completed,Social Media,0.0,Cash
+O001065,C0476,2024-10-15 21:07:00,Completed,Social Media,0.15,Cash
+O001066,C0496,2025-09-28 19:26:00,Returned,Mobile App,0.0,Mobile Money
+O001067,C0275,2025-11-05 06:56:00,Pending,Social Media,0.0,Mobile Money
+O001068,C0268,2024-10-12 13:25:00,Pending,Social Media,0.05,Bank Transfer
+O001069,C0267,2023-04-22 08:31:00,Returned,Mobile App,0.0,Card
+O001070,C0316,2025-07-05 13:14:00,Cancelled,Mobile App,0.1,Cash
+O001071,C0641,2023-08-14 19:39:00,Completed,Mobile App,0.1,Card
+O001072,C0022,2025-02-15 02:49:00,Returned,Retail Store,0.0,Card
+O001073,C0051,2025-11-28 06:23:00,Cancelled,Mobile App,0.0,Bank Transfer
+O001074,C0235,2024-08-17 05:58:00,Completed,Retail Store,0.05,Cash
+O001075,C0567,2024-05-24 00:02:00,Pending,Website,0.2,Card
+O001076,C0514,2025-03-25 15:02:00,Completed,Retail Store,0.0,Card
+O001077,C0236,2024-05-21 01:17:00,Returned,Website,0.2,Bank Transfer
+O001078,C0411,2023-09-26 23:56:00,Completed,Website,0.0,Card
+O001079,C0517,2025-04-30 00:00:00,Returned,Mobile App,0.0,Bank Transfer
+O001080,C0199,2024-10-01 10:27:00,Cancelled,Website,0.0,Mobile Money
+O001081,C0470,2024-02-20 03:16:00,Returned,Social Media,0.05,Mobile Money
+O001082,C0440,2023-07-10 07:26:00,Cancelled,Retail Store,0.05,Mobile Money
+O001083,C0547,2025-11-03 07:24:00,Completed,Social Media,0.15,Bank Transfer
+O001084,C0382,2023-08-10 14:14:00,Cancelled,Website,0.05,Cash
+O001085,C0458,2025-01-27 15:36:00,Completed,Retail Store,0.0,Cash
+O001086,C0646,2023-06-21 03:35:00,Completed,Mobile App,0.2,Bank Transfer
+O001087,C0608,2024-05-26 02:09:00,Completed,Social Media,0.1,Cash
+O001088,C0061,2025-10-07 08:26:00,Completed,Retail Store,0.2,Cash
+O001089,C0038,2024-10-20 22:36:00,Cancelled,Social Media,0.2,Card
+O001090,C0275,2024-03-04 17:50:00,Completed,Social Media,0.0,Cash
+O001091,C0330,2025-08-02 22:30:00,Cancelled,Website,0.0,Bank Transfer
+O001092,C0080,2025-02-08 04:48:00,Completed,Mobile App,0.1,Card
+O001093,C0171,2024-02-09 14:55:00,Completed,Website,0.05,Bank Transfer
+O001094,C0175,2025-12-10 15:08:00,Returned,Social Media,0.05,Card
+O001095,C0304,2023-08-29 13:18:00,Returned,Retail Store,0.1,Mobile Money
+O001096,C0630,2025-01-31 18:41:00,Completed,Mobile App,0.0,Cash
+O001097,C0629,2025-01-30 16:38:00,Completed,Social Media,0.05,Cash
+O001098,C0339,2023-10-05 05:33:00,Returned,Social Media,0.0,Mobile Money
+O001099,C0427,2024-01-03 04:30:00,Completed,Website,0.0,Cash
+O001100,C0205,2023-07-12 17:29:00,Completed,Website,0.0,Bank Transfer
+O001101,C0609,2023-11-17 02:22:00,Returned,Mobile App,0.0,Card
+O001102,C0198,2024-07-16 09:52:00,Pending,Social Media,0.1,Mobile Money
+O001103,C0377,2025-04-05 08:35:00,Cancelled,Mobile App,0.0,Cash
+O001104,C0106,2024-03-19 08:11:00,Completed,Website,0.0,Bank Transfer
+O001105,C0339,2024-07-21 23:55:00,Cancelled,Social Media,0.0,Cash
+O001106,C0003,2024-04-19 06:05:00,Pending,Mobile App,0.0,Cash
+O001107,C0487,2023-01-01 10:04:00,Completed,Mobile App,0.1,Bank Transfer
+O001108,C0436,2025-08-24 10:19:00,Cancelled,Website,0.0,Bank Transfer
+O001109,C0387,2025-02-28 22:30:00,Completed,Retail Store,0.2,Mobile Money
+O001110,C0544,2023-06-10 19:53:00,Completed,Mobile App,0.15,Mobile Money
+O001111,C0147,2025-06-14 17:28:00,Completed,Retail Store,0.15,Card
+O001112,C0572,2025-06-10 20:22:00,Completed,Website,0.2,Mobile Money
+O001113,C0478,2024-12-09 23:27:00,Completed,Mobile App,0.05,Mobile Money
+O001114,C0184,2023-01-22 06:28:00,Completed,Mobile App,0.0,Mobile Money
+O001115,C0337,2023-07-12 11:58:00,Completed,Website,0.1,Mobile Money
+O001116,C0035,2024-07-17 20:30:00,Completed,Website,0.15,Mobile Money
+O001117,C0281,2023-04-28 18:52:00,Completed,Social Media,0.1,Bank Transfer
+O001118,C0503,2023-12-22 15:47:00,Pending,Website,0.0,Mobile Money
+O001119,C0030,2023-11-10 22:47:00,Completed,Mobile App,0.0,Bank Transfer
+O001120,C0123,2023-04-25 14:40:00,Returned,Website,0.0,Card
+O001121,C0558,2024-07-22 06:41:00,Cancelled,Website,0.0,Mobile Money
+O001122,C0174,2025-01-20 16:00:00,Returned,Social Media,0.05,Card
+O001123,C0067,2024-01-31 16:09:00,Returned,Retail Store,0.0,Cash
+O001124,C0455,2023-04-02 08:38:00,Completed,Social Media,0.0,Card
+O001125,C0319,2024-07-14 17:22:00,Completed,Retail Store,0.05,Card
+O001126,C0580,2025-08-06 02:07:00,Completed,Mobile App,0.15,Card
+O001127,C0191,2024-10-12 18:40:00,Completed,Mobile App,0.2,Card
+O001128,C0223,2025-02-06 14:05:00,Returned,Mobile App,0.0,Cash
+O001129,C0136,2024-09-27 01:24:00,Returned,Retail Store,0.0,Mobile Money
+O001130,C0144,2024-10-08 13:14:00,Pending,Mobile App,0.0,Cash
+O001131,C0182,2024-08-27 08:44:00,Completed,Retail Store,0.0,Bank Transfer
+O001132,C0364,2025-01-14 11:49:00,Returned,Social Media,0.2,Cash
+O001133,C0038,2025-02-28 04:34:00,Cancelled,Mobile App,0.15,Bank Transfer
+O001134,C0356,2024-08-14 06:21:00,Returned,Retail Store,0.0,Cash
+O001135,C0265,2024-03-22 14:16:00,Completed,Website,0.1,Cash
+O001136,C0487,2023-10-14 14:37:00,Completed,Retail Store,0.1,Bank Transfer
+O001137,C0603,2023-03-11 10:44:00,Completed,Retail Store,0.2,Card
+O001138,C0163,2025-05-13 15:21:00,Completed,Website,0.0,Mobile Money
+O001139,C0314,2023-11-30 14:34:00,Completed,Website,0.05,Bank Transfer
+O001140,C0608,2025-06-09 23:25:00,Completed,Mobile App,0.0,Mobile Money
+O001141,C0616,2024-11-22 15:43:00,Completed,Retail Store,0.0,Cash
+O001142,C0520,2023-08-09 13:27:00,Pending,Retail Store,0.1,Bank Transfer
+O001143,C0608,2023-02-28 05:32:00,Completed,Retail Store,0.1,Cash
+O001144,C0582,2023-10-13 04:42:00,Completed,Website,0.0,Mobile Money
+O001145,C0145,2024-12-09 14:25:00,Completed,Social Media,0.0,Cash
+O001146,C0206,2023-12-19 09:19:00,Completed,Mobile App,0.0,Cash
+O001147,C0448,2023-07-04 23:15:00,Completed,Retail Store,0.0,Bank Transfer
+O001148,C0164,2024-12-06 03:30:00,Cancelled,Social Media,0.15,Cash
+O001149,C0484,2025-02-09 14:45:00,Completed,Website,0.05,Cash
+O001150,C0326,2023-10-01 12:49:00,Completed,Retail Store,0.2,Bank Transfer
+O001151,C0612,2025-03-17 17:04:00,Completed,Social Media,0.15,Card
+O001152,C0228,2023-12-31 07:23:00,Completed,Retail Store,0.1,Card
+O001153,C0626,2025-03-26 02:41:00,Completed,Mobile App,0.05,Cash
+O001154,C0046,2024-03-08 09:27:00,Completed,Retail Store,0.05,Cash
+O001155,C0436,2023-11-05 09:19:00,Completed,Social Media,0.0,Mobile Money
+O001156,C0432,2024-01-03 05:25:00,Returned,Website,0.05,Card
+O001157,C0355,2023-07-27 20:55:00,Completed,Website,0.0,Mobile Money
+O001158,C0132,2025-11-04 12:43:00,Completed,Website,0.05,Bank Transfer
+O001159,C0433,2023-04-22 09:27:00,Completed,Website,0.1,Bank Transfer
+O001160,C0515,2025-02-02 15:45:00,Completed,Retail Store,0.0,Cash
+O001161,C0435,2025-02-24 21:05:00,Completed,Website,0.0,Mobile Money
+O001162,C0203,2025-11-20 19:46:00,Pending,Social Media,0.05,Card
+O001163,C0476,2024-07-30 01:07:00,Pending,Social Media,0.05,Mobile Money
+O001164,C0052,2025-01-26 08:27:00,Completed,Retail Store,0.2,Card
+O001165,C0556,2024-07-01 05:18:00,Completed,Social Media,0.0,Bank Transfer
+O001166,C0333,2024-09-01 20:02:00,Cancelled,Website,0.0,Card
+O001167,C0545,2025-03-22 07:11:00,Completed,Website,0.0,Cash
+O001168,C0649,2025-10-07 13:57:00,Completed,Retail Store,0.05,Cash
+O001169,C0537,2025-07-27 01:04:00,Completed,Retail Store,0.0,Cash
+O001170,C0624,2023-07-27 12:32:00,Returned,Website,0.0,Mobile Money
+O001171,C0433,2025-03-31 00:11:00,Returned,Retail Store,0.15,Card
+O001172,C0444,2023-08-27 06:36:00,Completed,Retail Store,0.1,Cash
+O001173,C0051,not_a_date,Completed,Social Media,0.0,Cash
+O001174,C0284,2025-10-24 21:02:00,Cancelled,Social Media,0.0,Mobile Money
+O001175,C0280,2023-01-11 13:13:00,Completed,Social Media,0.15,Cash
+O001176,C0282,2024-06-30 14:38:00,Pending,Retail Store,0.0,Cash
+O001177,C0231,2023-02-07 22:20:00,Completed,Website,0.1,Mobile Money
+O001178,C0624,2025-08-01 18:26:00,Returned,Retail Store,0.1,Bank Transfer
+O001179,C0488,2023-01-26 10:21:00,Completed,Retail Store,0.2,Bank Transfer
+O001180,C0156,2025-08-04 23:31:00,Completed,Mobile App,0.15,Bank Transfer
+O001181,C0262,2025-04-05 01:42:00,Pending,Website,0.15,Bank Transfer
+O001182,C0575,2024-12-08 02:13:00,Returned,Retail Store,0.0,Mobile Money
+O001183,C0323,2025-07-13 21:29:00,Completed,Mobile App,0.1,Cash
+O001184,C0640,2024-12-21 18:27:00,Completed,Website,0.2,Mobile Money
+O001185,C0570,2025-10-02 07:24:00,Cancelled,Mobile App,0.05,Card
+O001186,C0100,2025-03-21 06:13:00,Completed,Retail Store,0.0,Cash
+O001187,C0411,2025-04-16 11:48:00,Completed,Social Media,0.1,Mobile Money
+O001188,C0328,2025-01-13 20:06:00,Returned,Retail Store,0.1,Bank Transfer
+O001189,C0231,2025-04-07 15:48:00,Completed,Retail Store,0.2,Bank Transfer
+O001190,C0161,2023-12-30 12:18:00,Completed,Retail Store,0.2,Bank Transfer
+O001191,C0177,2023-07-21 12:37:00,Returned,Social Media,0.05,Bank Transfer
+O001192,C0194,2023-03-01 19:14:00,Completed,Website,0.1,Bank Transfer
+O001193,C0024,2024-10-27 19:15:00,Completed,Social Media,0.15,Card
+O001194,C0380,2023-02-16 23:38:00,Pending,Social Media,0.1,Cash
+O001195,C0166,2025-07-26 11:46:00,Pending,Mobile App,0.0,Bank Transfer
+O001196,C0205,2024-10-22 04:18:00,Completed,Website,0.0,Bank Transfer
+O001197,C0471,2024-05-16 21:38:00,Completed,Mobile App,0.2,Cash
+O001198,C0473,2025-10-21 20:07:00,Pending,Retail Store,0.2,Cash
+O001199,C0251,2025-08-04 23:04:00,Completed,Website,0.15,Bank Transfer
+O001200,C0533,2025-08-20 12:04:00,Pending,Social Media,0.0,Card
+O001201,C0622,2023-02-18 14:30:00,Pending,Website,0.0,Bank Transfer
+O001202,C0041,2025-01-14 12:45:00,Cancelled,Social Media,0.05,Card
+O001203,C0107,2023-10-26 08:48:00,Pending,Website,0.15,Cash
+O001204,C0376,2025-04-25 21:21:00,Completed,Mobile App,0.2,Bank Transfer
+O001205,C0216,2024-06-25 03:21:00,Returned,Website,0.05,Bank Transfer
+O001206,C0251,2024-06-16 10:18:00,Returned,Social Media,0.0,Bank Transfer
+O001207,C0265,2024-07-17 19:02:00,Pending,Mobile App,0.0,Mobile Money
+O001208,C0027,2024-03-28 11:36:00,Completed,Retail Store,0.0,Cash
+O001209,C0582,2024-09-16 15:45:00,Completed,Retail Store,0.0,Cash
+O001210,C0151,2024-08-21 12:16:00,Returned,Mobile App,0.0,Cash
+O001211,C0598,2024-09-12 04:37:00,Completed,Retail Store,0.0,Bank Transfer
+O001212,C0489,2023-12-15 11:41:00,Completed,Retail Store,0.1,Mobile Money
+O001213,C0388,2025-09-20 20:10:00,Pending,Social Media,0.0,Bank Transfer
+O001214,C0389,2023-01-30 21:04:00,Completed,Mobile App,0.0,Cash
+O001215,C0230,2023-11-04 08:38:00,Pending,Website,0.15,Cash
+O001216,C0366,2025-10-18 14:36:00,Returned,Website,0.2,Cash
+O001217,C0208,2025-01-14 21:02:00,Completed,Website,0.0,Card
+O001218,C0278,2023-06-12 01:28:00,Cancelled,Mobile App,0.0,Mobile Money
+O001219,C0188,2024-05-16 07:44:00,Returned,Social Media,0.0,Card
+O001220,C0624,2024-06-28 17:17:00,Completed,Mobile App,0.15,Card
+O001221,C0136,2025-12-06 09:03:00,Completed,Mobile App,0.0,Bank Transfer
+O001222,C0476,2023-07-21 17:56:00,Pending,Website,0.0,Card
+O001223,C0202,2025-09-06 03:28:00,Completed,Social Media,0.0,Card
+O001224,C0556,2024-03-16 19:31:00,Completed,Website,0.1,Bank Transfer
+O001225,C0115,2025-06-25 20:12:00,Cancelled,Social Media,0.0,Mobile Money
+O001226,C0417,2024-07-08 15:40:00,Completed,Retail Store,0.1,Bank Transfer
+O001227,C0527,2024-08-04 20:19:00,Completed,Mobile App,0.0,Mobile Money
+O001228,C0575,2025-10-27 09:40:00,Completed,Website,0.2,Cash
+O001229,C0500,2023-01-14 10:57:00,Cancelled,Social Media,0.05,Cash
+O001230,C0184,2023-05-15 13:43:00,Completed,Website,0.2,Bank Transfer
+O001231,C0351,2024-01-10 06:49:00,Completed,Mobile App,0.0,Mobile Money
+O001232,C0514,2024-09-17 10:49:00,Cancelled,Social Media,0.0,Mobile Money
+O001233,C0625,2024-03-06 18:43:00,Completed,Retail Store,0.0,Cash
+O001234,C0406,2023-12-18 05:39:00,Returned,Mobile App,0.0,Bank Transfer
+O001235,C0610,2025-05-03 23:17:00,Completed,Retail Store,0.05,Mobile Money
+O001236,C0380,2023-10-24 09:21:00,Returned,Retail Store,0.2,Mobile Money
+O001237,C0461,2024-09-22 13:36:00,Completed,Social Media,0.0,Bank Transfer
+O001238,C0057,2025-04-17 11:41:00,Pending,Mobile App,0.05,Mobile Money
+O001239,C0020,2024-02-19 06:42:00,Returned,Retail Store,0.0,Mobile Money
+O001240,C0025,2024-10-21 13:50:00,Completed,Retail Store,0.1,Cash
+O001241,C0221,2025-10-27 14:54:00,Completed,Website,0.0,Cash
+O001242,C0165,2024-10-28 23:30:00,Returned,Social Media,0.0,Bank Transfer
+O001243,C0499,2024-05-26 08:38:00,Cancelled,Social Media,0.0,Card
+O001244,C0058,2024-12-02 08:34:00,Completed,Social Media,0.0,Card
+O001245,C0484,2023-10-03 23:04:00,Completed,Social Media,0.2,Cash
+O001246,C0155,2024-09-04 18:12:00,Cancelled,Website,0.05,Cash
+O001247,C0336,2024-06-17 17:33:00,Pending,Retail Store,0.15,Card
+O001248,C0144,2023-05-20 22:45:00,Returned,Retail Store,0.2,Mobile Money
+O001249,C0457,2024-03-15 05:20:00,Completed,Mobile App,0.05,Mobile Money
+O001250,C0342,2024-02-12 21:45:00,Completed,Retail Store,0.1,Card
+O001251,C0144,2023-09-02 20:26:00,Completed,Social Media,0.2,Bank Transfer
+O001252,C0050,2023-05-04 16:23:00,Completed,Social Media,0.0,Mobile Money
+O001253,C0552,2025-10-04 09:36:00,Completed,Website,0.15,Card
+O001254,C0579,2023-07-08 17:49:00,Completed,Mobile App,0.2,Card
+O001255,C0588,2025-08-17 19:41:00,Completed,Website,0.2,Bank Transfer
+O001256,C0284,2025-08-11 14:56:00,Returned,Mobile App,0.15,Mobile Money
+O001257,C0075,2024-01-08 20:36:00,Completed,Social Media,0.1,Bank Transfer
+O001258,C0022,2025-04-02 18:18:00,Completed,Social Media,0.0,Card
+O001259,C0231,2024-10-22 13:09:00,Completed,Mobile App,0.1,Mobile Money
+O001260,C0546,2025-07-26 20:42:00,Completed,Retail Store,0.15,Cash
+O001261,C0194,2023-10-31 06:19:00,Completed,Website,0.0,Card
+O001262,C0131,2024-12-14 02:20:00,Pending,Retail Store,0.0,Cash
+O001263,C0207,2024-09-12 05:27:00,Completed,Mobile App,0.0,Mobile Money
+O001264,C0028,2023-10-09 14:07:00,Pending,Social Media,0.0,Bank Transfer
+O001265,C0214,2025-02-18 01:28:00,Completed,Social Media,0.0,Cash
+O001266,C0390,2023-09-13 02:11:00,Cancelled,Website,0.0,Cash
+O001267,C0124,2025-09-28 23:38:00,Completed,Retail Store,0.05,Cash
+O001268,C0216,2023-07-05 16:23:00,Completed,Retail Store,0.1,Card
+O001269,C0468,2023-02-03 00:24:00,Pending,Social Media,0.05,Card
+O001270,C0364,2025-01-08 09:53:00,Completed,Social Media,0.2,Mobile Money
+O001271,C0235,2023-06-22 20:41:00,Pending,Social Media,0.05,Card
+O001272,C0282,2024-10-24 01:09:00,Pending,Mobile App,0.0,Card
+O001273,C0132,2025-11-28 04:08:00,Returned,Social Media,0.2,Card
+O001274,C0063,2024-03-05 23:42:00,Completed,Retail Store,0.1,Bank Transfer
+O001275,C0162,2025-05-08 05:11:00,Cancelled,Mobile App,0.15,Cash
+O001276,C0374,2023-08-13 05:01:00,Completed,Mobile App,0.0,Bank Transfer
+O001277,C0641,2025-02-03 08:39:00,Completed,Website,0.2,Card
+O001278,C0340,2023-02-28 15:02:00,Returned,Mobile App,0.05,Card
+O001279,C0553,2025-02-11 19:46:00,Cancelled,Mobile App,0.0,Card
+O001280,C0016,2024-12-15 07:05:00,Completed,Website,0.0,Bank Transfer
+O001281,C0476,2025-04-30 17:28:00,Completed,Website,0.0,Bank Transfer
+O001282,C0481,2024-06-10 04:20:00,Returned,Retail Store,0.1,Card
+O001283,C0490,2025-10-06 23:53:00,Pending,Mobile App,0.0,Cash
+O001284,C0528,2023-09-23 04:14:00,Returned,Website,0.15,Card
+O001285,C0414,2024-08-01 19:06:00,Completed,Mobile App,0.0,Cash
+O001286,C0309,2024-11-04 22:29:00,Returned,Retail Store,0.2,Cash
+O001287,C0336,2025-05-14 11:42:00,Completed,Website,0.15,Bank Transfer
+O001288,C0648,2023-04-09 06:11:00,Completed,Mobile App,0.15,Card
+O001289,C0244,2023-11-28 12:20:00,Completed,Social Media,0.05,Mobile Money
+O001290,C0193,2025-04-10 14:13:00,Completed,Retail Store,0.1,Bank Transfer
+O001291,C0121,2024-07-26 20:49:00,Cancelled,Retail Store,0.0,Cash
+O001292,C0262,2024-11-29 15:49:00,Cancelled,Social Media,0.15,Card
+O001293,C0351,2025-11-29 08:04:00,Pending,Retail Store,0.05,Card
+O001294,C0557,2023-09-16 03:14:00,Completed,Website,0.0,Mobile Money
+O001295,C0130,2024-12-12 09:28:00,Completed,Website,0.2,Cash
+O001296,C0408,2025-11-12 06:09:00,Pending,Mobile App,0.2,Card
+O001297,C0204,2024-12-25 16:38:00,Pending,Mobile App,0.1,Card
+O001298,C0546,2025-01-12 17:14:00,Returned,Mobile App,0.0,Cash
+O001299,C0103,2023-12-06 20:40:00,Pending,Mobile App,0.2,Cash
+O001300,C0554,2025-05-18 06:17:00,Completed,Social Media,0.0,Bank Transfer
+O001301,C0535,2025-05-12 15:29:00,Completed,Mobile App,0.15,Mobile Money
+O001302,C0001,2023-06-03 08:45:00,Cancelled,Retail Store,0.0,Card
+O001303,C0061,2025-04-20 04:09:00,Completed,Mobile App,0.2,Cash
+O001304,C0401,2023-11-23 20:26:00,Completed,Mobile App,0.0,Mobile Money
+O001305,C0073,2024-04-08 08:08:00,Completed,Website,0.15,Cash
+O001306,C0211,2025-06-27 04:43:00,Completed,Retail Store,0.0,Card
+O001307,C0534,2024-09-29 16:06:00,Pending,Social Media,0.0,Bank Transfer
+O001308,C0306,2023-09-13 17:47:00,Cancelled,Social Media,0.0,Card
+O001309,C0350,2024-07-11 01:24:00,Pending,Retail Store,0.0,Bank Transfer
+O001310,C0437,2023-12-11 22:44:00,Pending,Social Media,0.2,Mobile Money
+O001311,C0231,2025-12-06 03:05:00,Returned,Retail Store,0.0,Bank Transfer
+O001312,C0443,2025-05-13 01:40:00,Completed,Retail Store,0.2,Mobile Money
+O001313,C0258,2025-11-06 10:26:00,Returned,Retail Store,0.0,Card
+O001314,C0014,2023-07-27 22:51:00,Completed,Mobile App,0.1,Bank Transfer
+O001315,C0227,2025-06-07 21:17:00,Completed,Social Media,0.1,Bank Transfer
+O001316,C0622,2025-11-28 21:24:00,Completed,Website,0.1,Card
+O001317,C0590,2023-07-14 03:48:00,Completed,Retail Store,0.1,Bank Transfer
+O001318,C0404,2023-03-23 11:41:00,Pending,Social Media,0.2,Bank Transfer
+O001319,C0588,2025-12-06 01:25:00,Pending,Social Media,0.15,Card
+O001320,C0222,2024-01-06 00:40:00,Completed,Website,0.0,Bank Transfer
+O001321,C0030,2025-07-24 08:22:00,Pending,Retail Store,0.0,Cash
+O001322,C0284,2025-07-02 01:20:00,Completed,Retail Store,0.2,Cash
+O001323,C0215,2024-10-21 23:25:00,Pending,Retail Store,0.2,Cash
+O001324,C0512,2023-07-02 10:22:00,Cancelled,Mobile App,0.0,Mobile Money
+O001325,C0104,2023-07-05 20:25:00,Completed,Social Media,0.15,Cash
+O001326,C0392,2024-02-19 08:54:00,Returned,Social Media,0.0,Mobile Money
+O001327,C0449,2025-01-10 05:10:00,Completed,Website,0.0,Cash
+O001328,C0596,2024-09-27 16:44:00,Returned,Retail Store,0.2,Cash
+O001329,C0408,2023-06-05 06:05:00,Completed,Social Media,0.2,Mobile Money
+O001330,C0150,2024-11-27 17:22:00,Completed,Mobile App,0.05,Card
+O001331,C0301,2023-06-18 10:14:00,Completed,Website,0.0,Cash
+O001332,C0281,2023-02-23 15:14:00,Pending,Mobile App,0.0,Cash
+O001333,C0451,2024-03-18 04:00:00,Completed,Mobile App,0.0,Bank Transfer
+O001334,C0450,2025-04-28 17:35:00,Cancelled,Mobile App,0.05,Cash
+O001335,C0532,2025-03-29 20:36:00,Completed,Retail Store,0.15,Mobile Money
+O001336,C0270,2025-06-02 11:23:00,Completed,Retail Store,0.1,Mobile Money
+O001337,C0079,2023-10-03 10:55:00,Pending,Mobile App,0.2,Cash
+O001338,C0099,2025-11-05 22:30:00,Cancelled,Retail Store,0.0,Cash
+O001339,C0357,2024-04-03 14:17:00,Cancelled,Website,0.05,Bank Transfer
+O001340,C0510,2025-06-12 02:10:00,Completed,Social Media,0.1,Card
+O001341,C0356,2025-09-03 22:09:00,Completed,Retail Store,0.0,Mobile Money
+O001342,C0584,2024-05-31 23:01:00,Returned,Social Media,0.05,Cash
+O001343,C0406,2024-03-16 21:28:00,Completed,Retail Store,0.0,Cash
+O001344,C0584,2025-11-06 13:09:00,Pending,Retail Store,0.2,Card
+O001345,C0625,2023-04-19 22:48:00,Completed,Website,0.2,Card
+O001346,C0629,2023-05-11 16:26:00,Returned,Mobile App,0.15,Cash
+O001347,C0255,2024-01-03 05:01:00,Returned,Social Media,0.15,Card
+O001348,C0340,2023-07-02 03:25:00,Cancelled,Social Media,0.2,Bank Transfer
+O001349,C0391,2025-08-29 04:54:00,Completed,Mobile App,0.0,Mobile Money
+O001350,C0364,2023-12-30 22:27:00,Completed,Social Media,0.0,Cash
+O001351,C0267,2025-04-02 06:14:00,Completed,Website,0.0,Bank Transfer
+O001352,C0097,2025-12-08 08:01:00,Cancelled,Website,0.1,Card
+O001353,C0383,2023-07-15 05:00:00,Cancelled,Website,0.0,Mobile Money
+O001354,C0394,2024-09-19 00:51:00,Cancelled,Retail Store,0.2,Card
+O001355,C0177,2024-01-22 20:39:00,Completed,Mobile App,0.1,Cash
+O001356,C0354,2023-07-18 21:58:00,Completed,Retail Store,0.1,Cash
+O001357,C0452,2023-12-30 16:09:00,Pending,Social Media,0.0,Card
+O001358,C0551,2023-09-04 09:59:00,Completed,Website,0.0,Cash
+O001359,C0605,2025-11-27 05:57:00,Completed,Social Media,0.0,Cash
+O001360,C0628,2024-11-21 14:59:00,Returned,Social Media,0.2,Bank Transfer
+O001361,C0120,2023-05-15 10:15:00,Completed,Mobile App,0.0,Bank Transfer
+O001362,C0193,2025-04-07 01:22:00,Completed,Social Media,0.2,Card
+O001363,C0533,2023-07-06 21:41:00,Completed,Social Media,0.2,Cash
+O001364,C0290,2024-10-18 04:28:00,Pending,Mobile App,0.0,Bank Transfer
+O001365,C0414,2025-06-10 12:05:00,Completed,Website,0.05,Card
+O001366,C0330,2025-09-18 19:24:00,Completed,Social Media,0.2,Mobile Money
+O001367,C0057,2025-12-16 01:12:00,Completed,Retail Store,0.1,Cash
+O001368,C0322,2023-04-09 17:01:00,Completed,Retail Store,0.05,Cash
+O001369,C0361,2023-04-18 21:55:00,Completed,Mobile App,0.1,Mobile Money
+O001370,C0046,2024-03-15 03:29:00,Completed,Mobile App,0.15,Mobile Money
+O001371,C0075,2024-02-21 15:13:00,Cancelled,Website,0.0,Bank Transfer
+O001372,C0211,2023-08-27 09:00:00,Completed,Retail Store,0.0,Bank Transfer
+O001373,C0234,2025-01-31 12:02:00,Completed,Mobile App,0.1,Cash
+O001374,C0637,2024-06-12 13:43:00,Cancelled,Retail Store,0.0,Mobile Money
+O001375,C0420,2023-01-21 13:52:00,Completed,Social Media,0.0,Cash
+O001376,C0500,2024-06-03 19:00:00,Returned,Social Media,0.0,Bank Transfer
+O001377,C0132,2024-04-01 02:40:00,Completed,Website,0.0,Bank Transfer
+O001378,C0069,2024-01-11 17:20:00,Completed,Retail Store,0.15,Bank Transfer
+O001379,C0292,2024-08-09 09:54:00,Cancelled,Retail Store,0.0,Card
+O001380,C0405,2024-02-18 02:35:00,Pending,Social Media,0.0,Cash
+O001381,C0531,2023-03-15 15:30:00,Completed,Website,0.0,Card
+O001382,C0398,not_a_date,Returned,Website,0.0,Bank Transfer
+O001383,C0631,2025-01-29 14:47:00,Completed,Social Media,0.1,Card
+O001384,C0516,2024-01-23 06:46:00,Completed,Website,0.1,Card
+O001385,C0157,2024-11-30 08:58:00,Completed,Retail Store,0.05,Cash
+O001386,C0058,2025-03-12 12:09:00,Completed,Website,0.0,Cash
+O001387,C0643,2024-02-03 10:42:00,Returned,Social Media,0.0,Bank Transfer
+O001388,C0072,2024-05-18 19:33:00,Completed,Mobile App,0.0,Mobile Money
+O001389,C0059,2023-08-17 21:04:00,Completed,Website,0.1,Cash
+O001390,C0330,2025-01-28 01:09:00,Completed,Mobile App,0.0,Bank Transfer
+O001391,C0004,2023-04-30 12:49:00,Cancelled,Website,0.2,Cash
+O001392,C0644,2023-03-14 18:34:00,Completed,Website,0.15,Bank Transfer
+O001393,C0586,2025-03-01 09:43:00,Cancelled,Social Media,0.05,Cash
+O001394,C0503,2024-05-27 11:40:00,Completed,Social Media,0.0,Bank Transfer
+O001395,C0550,2025-01-07 07:09:00,Completed,Mobile App,0.05,Mobile Money
+O001396,C0165,2025-01-23 23:01:00,Completed,Retail Store,0.0,Card
+O001397,C0471,2025-04-20 22:56:00,Cancelled,Mobile App,0.05,Cash
+O001398,C0642,2024-12-23 06:25:00,Completed,Social Media,0.05,Bank Transfer
+O001399,C0455,2025-03-06 14:23:00,Completed,Retail Store,0.15,Bank Transfer
+O001400,C0137,2024-02-26 07:13:00,Returned,Mobile App,0.1,Cash
+O001401,C0634,2025-01-14 14:35:00,Pending,Social Media,0.0,Mobile Money
+O001402,C0219,2025-03-15 04:30:00,Completed,Social Media,0.0,Bank Transfer
+O001403,C0053,2024-02-13 06:21:00,Cancelled,Mobile App,0.15,Bank Transfer
+O001404,C0530,2025-06-03 05:28:00,Completed,Mobile App,0.05,Cash
+O001405,C0280,2023-11-16 20:25:00,Cancelled,Mobile App,0.0,Bank Transfer
+O001406,C0325,2025-08-17 07:55:00,Returned,Mobile App,0.2,Bank Transfer
+O001407,C0324,2023-03-14 21:06:00,Pending,Website,0.0,Card
+O001408,C0009,2023-04-19 10:54:00,Completed,Retail Store,0.0,Cash
+O001409,C0155,2024-03-12 09:53:00,Completed,Retail Store,0.1,Mobile Money
+O001410,C0598,2025-07-03 15:21:00,Returned,Mobile App,0.0,Mobile Money
+O001411,C0104,2023-11-24 04:10:00,Completed,Website,0.1,Bank Transfer
+O001412,C0163,2025-08-19 22:17:00,Returned,Mobile App,0.0,Cash
+O001413,C0456,2023-07-18 01:08:00,Completed,Social Media,0.05,Bank Transfer
+O001414,C0175,2023-02-10 18:44:00,Pending,Retail Store,0.05,Cash
+O001415,C0459,2023-02-10 15:42:00,Cancelled,Retail Store,0.0,Card
+O001416,C0379,2023-05-22 05:08:00,Cancelled,Retail Store,0.15,Bank Transfer
+O001417,C0154,2023-08-16 21:12:00,Returned,Retail Store,0.0,Card
+O001418,C0364,2025-10-10 00:39:00,Cancelled,Social Media,0.0,Mobile Money
+O001419,C0259,2024-01-29 16:17:00,Cancelled,Website,0.05,Mobile Money
+O001420,C0171,2023-04-17 20:15:00,Returned,Retail Store,0.0,Bank Transfer
+O001421,C0444,2024-11-22 01:17:00,Returned,Social Media,0.15,Card
+O001422,C0341,2023-03-06 04:55:00,Cancelled,Website,0.15,Card
+O001423,C0310,2025-02-18 06:57:00,Completed,Social Media,0.05,Card
+O001424,C0277,2025-02-07 10:23:00,Pending,Social Media,0.05,Mobile Money
+O001425,C0136,2024-12-10 23:16:00,Cancelled,Mobile App,0.05,Mobile Money
+O001426,C0274,2023-06-20 14:58:00,Returned,Website,0.2,Mobile Money
+O001427,C0522,2023-08-21 00:51:00,Completed,Website,0.0,Card
+O001428,C0182,2025-02-03 02:09:00,Cancelled,Mobile App,0.2,Card
+O001429,C0078,2023-01-20 23:00:00,Returned,Retail Store,0.2,Card
+O001430,C0160,2025-08-01 20:55:00,Completed,Website,0.1,Card
+O001431,C0058,2023-10-12 06:58:00,Returned,Website,0.0,Card
+O001432,C0094,2023-01-08 13:50:00,Returned,Mobile App,0.0,Card
+O001433,C0082,2025-03-03 10:40:00,Cancelled,Mobile App,0.05,Cash
+O001434,C0508,2024-01-17 15:18:00,Returned,Website,0.05,Cash
+O001435,C0520,2023-01-13 02:11:00,Completed,Retail Store,0.0,Cash
+O001436,C0127,2023-06-05 06:11:00,Pending,Retail Store,0.2,Cash
+O001437,C0167,2025-03-19 20:53:00,Cancelled,Retail Store,0.1,Bank Transfer
+O001438,C0519,2024-08-07 06:27:00,Completed,Retail Store,0.15,Cash
+O001439,C0544,2023-01-15 20:56:00,Returned,Retail Store,0.0,Cash
+O001440,C0067,2023-05-07 02:31:00,Completed,Website,0.1,Bank Transfer
+O001441,C0082,2025-07-02 00:47:00,Returned,Website,0.0,Mobile Money
+O001442,C0621,2023-05-15 18:16:00,Returned,Retail Store,0.05,Mobile Money
+O001443,C0492,2025-01-28 15:19:00,Pending,Social Media,0.0,Cash
+O001444,C0234,2023-12-16 01:44:00,Completed,Social Media,0.05,Bank Transfer
+O001445,C0333,2025-04-05 14:55:00,Completed,Social Media,0.0,Cash
+O001446,C0395,2025-05-09 00:55:00,Completed,Retail Store,0.05,Cash
+O001447,C0410,2025-01-18 00:27:00,Pending,Mobile App,0.0,Cash
+O001448,C0223,2023-07-14 00:25:00,Completed,Mobile App,0.0,Mobile Money
+O001449,C0203,2023-02-14 15:25:00,Completed,Retail Store,0.2,Mobile Money
+O001450,C0234,2024-01-25 15:38:00,Returned,Social Media,0.05,Bank Transfer
+O001451,C0164,2025-09-25 21:03:00,Completed,Website,0.0,Mobile Money
+O001452,C0489,2024-08-15 04:15:00,Cancelled,Social Media,0.2,Cash
+O001453,C0427,2025-10-01 00:19:00,Returned,Mobile App,0.0,Mobile Money
+O001454,C0634,2025-05-28 19:07:00,Cancelled,Mobile App,0.1,Mobile Money
+O001455,C0350,2025-02-03 22:55:00,Completed,Retail Store,0.1,Bank Transfer
+O001456,C0065,2023-02-06 14:23:00,Completed,Mobile App,0.0,Mobile Money
+O001457,C0240,2024-10-02 20:58:00,Completed,Retail Store,0.1,Mobile Money
+O001458,C0592,2024-11-09 22:12:00,Completed,Retail Store,0.2,Cash
+O001459,C0608,2024-04-30 07:31:00,Cancelled,Social Media,0.0,Mobile Money
+O001460,C0524,2023-07-15 12:48:00,Completed,Retail Store,0.0,Bank Transfer
+O001461,C0474,2024-06-28 02:28:00,Completed,Mobile App,0.2,Mobile Money
+O001462,C0147,2025-01-15 01:30:00,Completed,Mobile App,0.15,Card
+O001463,C0336,2024-12-30 19:30:00,Cancelled,Mobile App,0.2,Mobile Money
+O001464,C0328,2025-09-19 10:38:00,Cancelled,Mobile App,0.2,Cash
+O001465,C0612,2023-09-04 09:46:00,Completed,Mobile App,0.1,Mobile Money
+O001466,C0255,2025-02-09 13:44:00,Pending,Website,0.0,Mobile Money
+O001467,C0210,2023-10-23 09:01:00,Completed,Social Media,0.0,Mobile Money
+O001468,C0477,2023-10-30 14:40:00,Completed,Mobile App,0.1,Bank Transfer
+O001469,C0322,2023-08-09 08:29:00,Completed,Mobile App,0.15,Bank Transfer
+O001470,C0292,2023-11-30 18:08:00,Completed,Website,0.0,Card
+O001471,C0335,2025-09-04 11:09:00,Completed,Social Media,0.1,Card
+O001472,,2025-06-08 20:20:00,Completed,Mobile App,0.0,Card
+O001473,C0290,2024-10-25 18:48:00,Cancelled,Website,0.1,Card
+O001474,C0136,2025-10-14 02:59:00,Completed,Mobile App,0.0,Card
+O001475,C0536,2023-12-01 22:15:00,Completed,Retail Store,0.0,Mobile Money
+O001476,C0084,2025-04-25 10:48:00,Completed,Social Media,0.05,Card
+O001477,C0538,2025-05-02 20:50:00,Completed,Mobile App,0.1,Card
+O001478,C0213,2025-07-07 05:07:00,Pending,Retail Store,0.0,Cash
+O001479,C0058,2023-02-19 01:41:00,Pending,Mobile App,0.05,Card
+O001480,C0044,2024-03-24 07:09:00,Pending,Mobile App,0.1,Mobile Money
+O001481,C0331,2025-03-04 20:42:00,Completed,Website,0.1,Mobile Money
+O001482,C0505,2023-02-18 21:45:00,Returned,Social Media,0.1,Card
+O001483,C0042,2024-02-14 18:02:00,Completed,Mobile App,0.1,Bank Transfer
+O001484,C0008,2024-12-16 22:05:00,Cancelled,Retail Store,0.1,Cash
+O001485,C0407,2024-03-11 04:34:00,Completed,Retail Store,0.0,Mobile Money
+O001486,C0524,2025-03-06 05:53:00,Completed,Retail Store,0.0,Cash
+O001487,C0335,2024-06-17 12:07:00,Returned,Retail Store,0.05,Card
+O001488,,2025-11-14 12:13:00,Completed,Website,0.0,Bank Transfer
+O001489,C0110,2024-02-26 06:48:00,Cancelled,Retail Store,0.2,Cash
+O001490,C0608,2024-09-13 11:29:00,Completed,Mobile App,0.1,Mobile Money
+O001491,C0223,2025-11-12 00:19:00,Completed,Mobile App,0.2,Cash
+O001492,C0342,2024-02-27 15:46:00,Completed,Retail Store,0.05,Bank Transfer
+O001493,C0617,2023-12-05 15:30:00,Cancelled,Retail Store,0.2,Cash
+O001494,C0080,2023-08-08 00:54:00,Completed,Website,0.2,Card
+O001495,C0281,2023-01-01 09:28:00,Completed,Mobile App,0.0,Card
+O001496,C0377,2024-03-16 20:12:00,Completed,Retail Store,0.0,Mobile Money
+O001497,C0428,2023-02-15 09:49:00,Completed,Website,0.0,Cash
+O001498,C0270,2025-07-24 06:07:00,Returned,Website,0.05,Cash
+O001499,C0015,2023-08-19 02:46:00,Completed,Social Media,0.2,Mobile Money
+O001500,C0277,2023-02-16 22:36:00,Completed,Website,0.15,Cash
+O001501,C0221,2023-05-14 12:43:00,Completed,Website,0.0,Bank Transfer
+O001502,C0443,2025-08-11 13:11:00,Completed,Website,0.15,Card
+O001503,C0288,2024-07-30 23:30:00,Completed,Retail Store,0.0,Mobile Money
+O001504,C0193,2024-04-25 22:28:00,Pending,Website,0.15,Card
+O001505,C0577,2025-06-10 17:44:00,Completed,Mobile App,0.15,Card
+O001506,C0294,2025-01-15 02:38:00,Completed,Social Media,0.2,Bank Transfer
+O001507,C0558,2023-12-02 11:42:00,Completed,Mobile App,0.0,Mobile Money
+O001508,C0417,2023-12-23 18:25:00,Completed,Social Media,0.0,Mobile Money
+O001509,C0152,2025-10-09 21:34:00,Completed,Retail Store,0.05,Card
+O001510,C0617,2024-06-02 04:21:00,Completed,Social Media,0.05,Cash
+O001511,C0044,2024-12-04 16:58:00,Pending,Mobile App,0.1,Mobile Money
+O001512,C0554,2023-11-23 18:08:00,Pending,Mobile App,0.2,Bank Transfer
+O001513,C0084,2025-05-08 03:32:00,Cancelled,Website,0.1,Card
+O001514,C0590,2023-01-09 08:59:00,Cancelled,Mobile App,0.15,Cash
+O001515,C0343,2025-09-28 03:20:00,Returned,Retail Store,0.1,Bank Transfer
+O001516,C0536,2025-03-15 07:36:00,Completed,Social Media,0.15,Card
+O001517,C0232,2025-07-18 04:53:00,Returned,Mobile App,0.15,Card
+O001518,C0517,2023-08-09 15:09:00,Completed,Retail Store,0.0,Bank Transfer
+O001519,C0311,2024-03-04 17:40:00,Completed,Mobile App,0.0,Card
+O001520,C0032,2024-08-28 03:13:00,Completed,Website,0.0,Mobile Money
+O001521,C0464,2023-09-01 13:22:00,Returned,Social Media,0.0,Mobile Money
+O001522,C0352,2025-03-05 11:13:00,Completed,Social Media,0.1,Bank Transfer
+O001523,C0630,2023-03-27 21:31:00,Completed,Social Media,0.0,Mobile Money
+O001524,C0032,2024-06-07 22:30:00,Pending,Social Media,0.2,Card
+O001525,C0433,2024-12-19 21:31:00,Completed,Social Media,0.0,Bank Transfer
+O001526,C0089,2025-08-30 08:34:00,Completed,Website,0.0,Card
+O001527,C0466,2025-02-16 23:21:00,Completed,Social Media,0.0,Mobile Money
+O001528,C0318,2025-07-13 06:39:00,Completed,Website,0.0,Cash
+O001529,C0608,2023-02-27 16:28:00,Completed,Mobile App,0.05,Mobile Money
+O001530,C0579,2025-03-05 17:41:00,Returned,Website,0.0,Card
+O001531,C0530,2025-10-02 05:57:00,Completed,Retail Store,0.2,Cash
+O001532,C0041,2024-08-17 19:21:00,Completed,Website,0.15,Cash
+O001533,C0079,2024-02-12 15:31:00,Completed,Website,0.05,Cash
+O001534,C0386,2023-03-31 09:11:00,Completed,Retail Store,0.2,Bank Transfer
+O001535,C0235,2025-06-29 22:58:00,Completed,Website,0.0,Cash
+O001536,C0136,2023-02-18 14:31:00,Completed,Social Media,0.0,Mobile Money
+O001537,C0557,2023-08-06 13:30:00,Completed,Retail Store,0.05,Bank Transfer
+O001538,C0069,2023-05-14 02:16:00,Returned,Retail Store,0.05,Bank Transfer
+O001539,C0520,2024-05-13 04:07:00,Completed,Mobile App,0.0,Cash
+O001540,C0202,2025-07-02 21:34:00,Completed,Retail Store,0.05,Card
+O001541,C0190,2025-04-26 03:35:00,unknown,Mobile App,0.0,Cash
+O001542,C0308,2023-09-30 23:44:00,Completed,Website,0.0,Card
+O001543,C0523,2023-01-25 03:33:00,Returned,Retail Store,0.1,Card
+O001544,C0311,2023-10-08 10:58:00,Completed,Social Media,0.2,Cash
+O001545,C0194,2025-08-30 15:30:00,Completed,Website,0.0,Bank Transfer
+O001546,C0567,2023-05-26 04:42:00,Completed,Mobile App,0.2,Card
+O001547,C0490,2025-11-17 02:36:00,Completed,Mobile App,0.15,Bank Transfer
+O001548,C0641,2025-01-10 07:52:00,Completed,Social Media,0.0,Bank Transfer
+O001549,C0044,2024-10-18 12:01:00,Completed,Retail Store,0.05,Bank Transfer
+O001550,C0621,2024-04-05 23:58:00,Completed,Social Media,0.1,Bank Transfer
+O001551,C0162,2024-05-09 19:33:00,Completed,Social Media,0.2,Card
+O001552,C0444,2023-03-05 13:04:00,Cancelled,Website,0.15,Cash
+O001553,C0041,2025-01-26 08:25:00,Completed,Social Media,0.15,Mobile Money
+O001554,C0311,2024-10-31 09:54:00,Completed,Social Media,0.05,Cash
+O001555,C0481,2024-11-21 02:44:00,Completed,Retail Store,0.1,Card
+O001556,C0258,2024-07-03 08:55:00,Completed,Mobile App,0.0,Mobile Money
+O001557,C0246,2024-01-27 11:19:00,Completed,Retail Store,0.1,Bank Transfer
+O001558,C0286,2024-06-24 19:27:00,Returned,Mobile App,0.2,Cash
+O001559,C0303,2024-01-25 21:43:00,Completed,Retail Store,0.0,Bank Transfer
+O001560,C0596,2025-12-01 05:07:00,Returned,Retail Store,0.15,Cash
+O001561,C0211,2024-11-21 05:56:00,Returned,Social Media,0.0,Cash
+O001562,C0402,2025-09-18 22:17:00,Cancelled,Social Media,0.1,Mobile Money
+O001563,C0150,2024-06-05 19:04:00,Completed,Website,0.05,Bank Transfer
+O001564,C0004,2023-05-17 06:51:00,Completed,Social Media,0.05,Mobile Money
+O001565,C0524,2025-05-11 06:17:00,Completed,Social Media,0.15,Bank Transfer
+O001566,C0610,2023-08-10 15:27:00,Completed,Retail Store,0.0,Cash
+O001567,C0186,2023-09-09 11:48:00,Pending,Website,0.0,Card
+O001568,C0285,2023-08-09 17:34:00,Completed,Mobile App,0.2,Card
+O001569,C0434,2024-02-24 01:57:00,Returned,Website,0.0,Card
+O001570,C0346,2024-07-21 09:27:00,Completed,Mobile App,0.0,Mobile Money
+O001571,C0566,2024-12-25 07:09:00,Completed,Retail Store,0.2,Cash
+O001572,C0176,2025-02-23 06:34:00,Cancelled,Website,0.0,Card
+O001573,C0585,2024-07-06 15:07:00,Completed,Mobile App,0.2,Bank Transfer
+O001574,C0227,2024-05-10 14:39:00,Completed,Mobile App,0.0,Mobile Money
+O001575,C0110,2023-01-07 07:42:00,Completed,Social Media,0.1,Bank Transfer
+O001576,C0457,2024-03-13 07:06:00,Pending,Website,0.05,Bank Transfer
+O001577,C0454,2023-11-04 23:56:00,Completed,Social Media,0.0,Mobile Money
+O001578,C0211,2025-10-03 13:50:00,Cancelled,Retail Store,0.0,Card
+O001579,C0512,2025-11-05 19:24:00,Pending,Social Media,0.1,Cash
+O001580,C0382,2023-10-23 22:04:00,Cancelled,Social Media,0.0,Bank Transfer
+O001581,C0213,2024-03-22 10:22:00,Completed,Retail Store,0.0,Mobile Money
+O001582,C0237,2025-02-16 19:56:00,Completed,Website,0.15,Cash
+O001583,C0067,2025-07-15 22:51:00,Completed,Social Media,0.1,Mobile Money
+O001584,C0369,2025-02-19 00:31:00,Completed,Social Media,0.05,Card
+O001585,C0448,2024-06-06 11:14:00,Completed,Retail Store,0.0,Bank Transfer
+O001586,C0162,2023-12-12 07:54:00,Cancelled,Mobile App,0.2,Card
+O001587,C0391,2025-01-16 01:48:00,Completed,Website,0.15,Cash
+O001588,C0095,2023-04-13 08:05:00,Cancelled,Retail Store,0.05,Cash
+O001589,C0301,2023-10-18 13:17:00,Pending,Mobile App,0.0,Bank Transfer
+O001590,C0320,2023-12-08 16:04:00,Completed,Website,0.1,Card
+O001591,C0587,2023-12-27 09:35:00,Completed,Social Media,0.0,Cash
+O001592,C0018,2024-02-05 19:45:00,Completed,Website,0.2,Card
+O001593,C0276,2024-01-02 17:07:00,Pending,Social Media,0.1,Mobile Money
+O001594,,2023-11-09 17:59:00,Completed,Mobile App,0.2,Card
+O001595,C0334,2023-12-18 08:32:00,Pending,Website,0.1,Card
+O001596,C0404,2023-10-04 05:03:00,Completed,Mobile App,0.2,Cash
+O001597,C0248,2025-01-22 18:50:00,Completed,Social Media,0.0,Bank Transfer
+O001598,C0180,2023-08-14 22:15:00,Completed,Website,0.0,Bank Transfer
+O001599,C0140,2023-01-02 09:29:00,Cancelled,Social Media,0.15,Bank Transfer
+O001600,C0564,2025-04-07 16:29:00,Returned,Retail Store,0.2,Bank Transfer
+O001601,C0258,2025-12-08 13:10:00,Cancelled,Social Media,0.0,Card
+O001602,C0212,2023-05-31 19:23:00,Pending,Retail Store,0.0,Bank Transfer
+O001603,C0392,2025-02-08 09:23:00,Completed,Retail Store,0.05,Cash
+O001604,C0017,2024-03-17 13:49:00,Returned,Mobile App,0.05,Cash
+O001605,C0310,2025-03-22 07:09:00,Completed,Mobile App,0.05,Mobile Money
+O001606,C0499,2025-03-28 14:45:00,Completed,Retail Store,0.0,Bank Transfer
+O001607,C0134,2025-05-01 01:15:00,Completed,Website,0.0,Mobile Money
+O001608,C0055,2024-12-18 14:58:00,Completed,Social Media,0.0,Mobile Money
+O001609,C0364,2025-11-15 17:30:00,Completed,Social Media,0.0,Mobile Money
+O001610,C0340,2024-02-01 09:59:00,Cancelled,Mobile App,0.0,Card
+O001611,C0150,2024-07-06 01:01:00,Cancelled,Mobile App,0.15,Mobile Money
+O001612,C0025,2025-07-07 12:21:00,Pending,Social Media,0.0,Mobile Money
+O001613,C0292,2025-01-23 01:51:00,Cancelled,Website,0.05,Bank Transfer
+O001614,C0444,2025-11-18 01:42:00,Pending,Website,0.0,Bank Transfer
+O001615,C0339,2025-06-19 23:46:00,Returned,Retail Store,0.0,Cash
+O001616,C0202,2023-07-10 19:24:00,Completed,Social Media,0.0,Card
+O001617,C0046,2024-09-12 00:08:00,Completed,Social Media,0.1,Cash
+O001618,C0428,2023-11-07 13:35:00,Cancelled,Retail Store,0.0,Card
+O001619,C0068,2023-12-01 01:16:00,Returned,Social Media,0.2,Card
+O001620,C0225,2025-08-17 05:59:00,Returned,Social Media,0.0,Card
+O001621,C0471,2024-12-02 19:46:00,Completed,Social Media,0.0,Mobile Money
+O001622,C0647,2024-10-30 16:09:00,Returned,Retail Store,0.2,Cash
+O001623,C0232,2023-02-15 13:30:00,Completed,Retail Store,0.1,Mobile Money
+O001624,C0511,2025-04-08 01:37:00,Completed,Retail Store,0.0,Cash
+O001625,C0569,2024-04-02 07:56:00,Completed,Social Media,0.0,Card
+O001626,C0556,2025-11-01 11:26:00,Returned,Social Media,0.05,Mobile Money
+O001627,C0307,2023-06-16 07:10:00,Cancelled,Social Media,0.15,Card
+O001628,C0322,2023-04-27 13:25:00,Pending,Social Media,0.0,Bank Transfer
+O001629,C0485,2023-03-04 10:23:00,Completed,Retail Store,0.0,Bank Transfer
+O001630,C0504,2025-03-22 18:13:00,Completed,Social Media,0.2,Cash
+O001631,C0294,2024-05-13 19:51:00,Completed,Retail Store,0.0,Mobile Money
+O001632,C0608,2025-02-10 02:06:00,Completed,Website,0.2,Card
+O001633,C0154,2025-05-27 15:57:00,Completed,Mobile App,0.0,Card
+O001634,C0483,2023-12-30 01:08:00,Completed,Retail Store,0.15,Mobile Money
+O001635,C0586,2023-06-29 01:10:00,Completed,Retail Store,0.0,Card
+O001636,C0597,2023-06-18 01:39:00,Completed,Mobile App,0.2,Cash
+O001637,C0401,2025-10-01 03:17:00,Cancelled,Retail Store,0.1,Card
+O001638,C0628,2024-08-05 04:04:00,Completed,Retail Store,0.0,Card
+O001639,C0509,2024-04-03 22:18:00,Completed,Social Media,0.2,Mobile Money
+O001640,C0167,2025-08-26 14:22:00,Cancelled,Retail Store,0.0,Bank Transfer
+O001641,C0429,2024-04-26 09:42:00,Completed,Mobile App,0.0,Bank Transfer
+O001642,C0153,2023-11-14 01:05:00,Completed,Website,0.0,Card
+O001643,C0460,2023-09-16 04:46:00,Completed,Retail Store,0.2,Mobile Money
+O001644,C0328,2024-05-04 22:30:00,Completed,Social Media,0.0,Mobile Money
+O001645,C0215,2025-08-27 20:02:00,Completed,Mobile App,0.05,Cash
+O001646,C0354,2023-05-16 01:02:00,Pending,Retail Store,0.05,Cash
+O001647,C0510,2025-08-07 21:25:00,Pending,Retail Store,0.05,Cash
+O001648,C0335,2025-05-14 21:20:00,Pending,Mobile App,0.0,Cash
+O001649,C0257,2025-05-01 02:31:00,Completed,Mobile App,0.0,Cash
+O001650,C0246,2025-11-16 19:31:00,Completed,Mobile App,0.15,Cash
+O001651,C0428,2023-03-20 00:40:00,Completed,Retail Store,0.2,Mobile Money
+O001652,C0346,2023-01-06 03:30:00,Pending,Mobile App,0.0,Cash
+O001653,C0341,2025-10-31 08:33:00,Completed,Mobile App,0.05,Card
+O001654,C0466,2024-08-17 17:48:00,Completed,Website,0.0,Mobile Money
+O001655,C0019,2025-04-14 18:40:00,Pending,Website,0.05,Bank Transfer
+O001656,C0475,2024-04-17 10:53:00,Cancelled,Mobile App,0.05,Mobile Money
+O001657,C0308,2023-03-21 07:42:00,Cancelled,Retail Store,0.05,Mobile Money
+O001658,C0005,2024-04-14 01:14:00,Pending,Social Media,0.0,Bank Transfer
+O001659,C0003,2025-05-30 01:04:00,Pending,Retail Store,0.1,Bank Transfer
+O001660,C0017,2025-10-24 23:50:00,Pending,Retail Store,0.2,Card
+O001661,C0509,2024-03-13 17:42:00,Cancelled,Retail Store,0.2,Card
+O001662,C0241,2025-03-07 17:46:00,Completed,Mobile App,0.1,Cash
+O001663,C0015,2025-05-29 02:21:00,Returned,Mobile App,0.05,Card
+O001664,C0102,2023-09-23 23:46:00,Completed,Mobile App,0.15,Mobile Money
+O001665,C0264,2025-05-01 05:57:00,Completed,Mobile App,0.15,Cash
+O001666,C0371,2023-07-19 09:19:00,Cancelled,Website,0.0,Cash
+O001667,C0125,2023-01-07 07:04:00,Pending,Retail Store,0.0,Card
+O001668,C0463,2024-11-22 03:32:00,Pending,Social Media,0.1,Card
+O001669,C0493,2024-07-23 02:22:00,Pending,Website,0.0,Cash
+O001670,,2024-01-23 17:16:00,Returned,Website,0.1,Card
+O001671,C0065,2023-11-29 04:21:00,Completed,Mobile App,0.05,Mobile Money
+O001672,C0031,2024-11-27 12:50:00,Pending,Social Media,0.0,Bank Transfer
+O001673,C0218,2023-12-10 06:39:00,Returned,Social Media,0.2,Card
+O001674,C0233,2025-10-09 17:49:00,Completed,Social Media,0.0,Mobile Money
+O001675,C0204,2023-03-27 01:28:00,Completed,Website,0.1,Mobile Money
+O001676,C0018,2025-02-01 20:21:00,Completed,Website,0.0,Bank Transfer
+O001677,C0088,2023-10-02 03:38:00,Cancelled,Website,0.1,Cash
+O001678,C0485,2025-10-09 17:35:00,Returned,Retail Store,0.0,Card
+O001679,C0325,2024-05-18 09:34:00,Pending,Social Media,0.0,Card
+O001680,C0110,2023-04-23 09:42:00,Completed,Retail Store,0.2,Bank Transfer
+O001681,C0157,2024-07-28 10:54:00,Completed,Website,0.1,Mobile Money
+O001682,C0077,2025-10-17 09:47:00,Completed,Social Media,0.0,Card
+O001683,C0292,2024-11-02 05:45:00,Completed,Mobile App,0.1,Card
+O001684,C0372,2023-08-21 03:16:00,Pending,Retail Store,0.0,Card
+O001685,C0188,2024-03-10 18:51:00,Completed,Mobile App,0.0,Mobile Money
+O001686,C0319,2023-06-13 22:35:00,Cancelled,Retail Store,0.1,Mobile Money
+O001687,C0103,2025-04-06 01:19:00,Completed,Website,0.15,Mobile Money
+O001688,C0276,2023-04-17 04:04:00,Completed,Website,0.0,Bank Transfer
+O001689,C0044,2025-08-18 11:25:00,Cancelled,Website,0.0,Cash
+O001690,C0606,2024-05-22 02:21:00,Completed,Mobile App,0.15,Card
+O001691,C0646,2023-02-04 15:13:00,Returned,Mobile App,0.0,Cash
+O001692,C0418,2023-01-11 21:33:00,Completed,Mobile App,0.05,Cash
+O001693,C0061,2025-05-30 06:39:00,Returned,Social Media,0.0,Mobile Money
+O001694,C0353,2023-10-06 12:37:00,Completed,Retail Store,0.0,Cash
+O001695,C0632,2023-09-13 22:26:00,Completed,Social Media,0.0,Card
+O001696,C0416,2024-01-27 23:16:00,Returned,Mobile App,0.1,Cash
+O001697,C0595,2023-09-03 21:15:00,Completed,Website,0.0,Cash
+O001698,C0048,2023-05-28 21:25:00,Completed,Mobile App,0.0,Card
+O001699,C0589,2023-01-06 20:13:00,Returned,Website,0.2,Card
+O001700,C0424,2023-08-08 10:13:00,Completed,Mobile App,0.0,Card
+O001701,C0378,2024-10-27 13:24:00,Returned,Retail Store,0.05,Cash
+O001702,C0150,2024-02-28 12:22:00,Completed,Mobile App,0.05,Bank Transfer
+O001703,C0281,2025-06-14 01:16:00,Completed,Social Media,0.05,Cash
+O001704,C0063,2023-05-03 23:29:00,Cancelled,Retail Store,0.0,Bank Transfer
+O001705,C0114,2024-08-11 04:18:00,Completed,Mobile App,0.05,Card
+O001706,C0485,2023-05-14 18:29:00,Completed,Retail Store,0.15,Cash
+O001707,C0461,2024-02-16 22:55:00,Completed,Social Media,0.05,Mobile Money
+O001708,C0165,2025-09-10 07:28:00,Completed,Website,0.2,Cash
+O001709,C0498,2025-02-26 07:35:00,Cancelled,Mobile App,0.0,Mobile Money
+O001710,C0380,2025-12-05 08:44:00,Completed,Retail Store,0.2,Mobile Money
+O001711,C0414,2023-02-11 02:36:00,Completed,Mobile App,0.0,Mobile Money
+O001712,C0251,2024-01-10 20:31:00,Cancelled,Website,0.0,Card
+O001713,C0336,2025-05-09 18:21:00,Completed,Social Media,0.0,Cash
+O001714,C0112,2024-09-19 23:48:00,Completed,Retail Store,0.15,Mobile Money
+O001715,C0601,2024-02-13 20:25:00,Returned,Retail Store,0.0,Bank Transfer
+O001716,C0484,2024-02-06 07:20:00,Completed,Retail Store,0.0,Bank Transfer
+O001717,C0247,2024-11-13 15:14:00,Completed,Website,0.15,Card
+O001718,C0106,2023-10-08 07:26:00,Pending,Website,0.0,Bank Transfer
+O001719,C0423,2023-05-29 03:43:00,Cancelled,Social Media,0.15,Cash
+O001720,C0227,2024-03-15 06:23:00,Completed,Website,0.0,Card
+O001721,C0602,2025-04-17 03:17:00,Returned,Social Media,0.0,Card
+O001722,C0349,2024-04-29 19:07:00,Completed,Retail Store,0.2,Cash
+O001723,C0046,2025-09-01 22:17:00,Cancelled,Mobile App,0.15,Card
+O001724,C0502,2024-03-19 13:56:00,Completed,Website,0.0,Cash
+O001725,C0590,2024-07-22 00:27:00,Returned,Retail Store,0.0,Bank Transfer
+O001726,C0570,2023-12-03 00:47:00,Completed,Website,0.15,Mobile Money
+O001727,C0198,2023-12-19 05:14:00,Returned,Website,0.15,Cash
+O001728,C0201,2024-03-04 06:08:00,Completed,Social Media,0.0,Bank Transfer
+O001729,C0232,2023-10-03 01:07:00,Returned,Mobile App,0.0,Mobile Money
+O001730,C0443,2023-11-12 22:04:00,Pending,Mobile App,0.05,Bank Transfer
+O001731,C0008,2023-12-17 11:02:00,Cancelled,Mobile App,0.15,Bank Transfer
+O001732,C0112,2023-06-23 05:13:00,Completed,Mobile App,0.05,Card
+O001733,C0446,2024-04-14 22:52:00,Completed,Retail Store,0.15,Mobile Money
+O001734,C0464,2023-11-19 19:34:00,Returned,Mobile App,0.05,Bank Transfer
+O001735,C0177,2025-06-30 08:20:00,Completed,Mobile App,0.15,Card
+O001736,C0201,2025-04-11 09:24:00,Pending,Social Media,0.0,Card
+O001737,C0130,2023-04-21 07:47:00,Returned,Website,0.1,Bank Transfer
+O001738,C0405,2023-10-04 01:33:00,Completed,Mobile App,0.2,Cash
+O001739,C0247,2023-04-14 16:54:00,Cancelled,Website,0.0,Card
+O001740,C0348,2025-12-11 17:05:00,Completed,Retail Store,0.0,Cash
+O001741,C0183,2023-04-01 13:31:00,Pending,Mobile App,0.0,Cash
+O001742,C0092,2025-11-26 04:39:00,Completed,Website,0.05,Card
+O001743,C0330,2025-08-01 05:43:00,Completed,Retail Store,0.0,Card
+O001744,C0012,2023-02-25 21:44:00,Completed,Website,0.0,Mobile Money
+O001745,C0169,2023-06-16 02:44:00,Completed,Social Media,0.2,Card
+O001746,C0450,2025-01-30 01:50:00,Returned,Website,0.15,Cash
+O001747,C0362,2024-10-02 12:43:00,Completed,Retail Store,0.2,Mobile Money
+O001748,C0268,2023-11-23 02:34:00,Pending,Mobile App,0.1,Bank Transfer
+O001749,C0295,2025-10-02 16:58:00,Pending,Website,0.0,Cash
+O001750,C0296,2025-10-23 19:50:00,Completed,Retail Store,0.05,Bank Transfer
+O001751,C0042,2025-11-04 13:29:00,Completed,Website,0.1,Card
+O001752,C0003,2024-06-19 07:24:00,Completed,Retail Store,0.0,Mobile Money
+O001753,C0529,2024-07-17 16:09:00,Completed,Social Media,0.1,Card
+O001754,C0242,2025-04-25 04:51:00,Completed,Mobile App,0.0,Mobile Money
+O001755,C0051,2025-01-19 09:52:00,Completed,Social Media,0.15,Card
+O001756,C0566,2023-03-22 20:30:00,Completed,Social Media,0.0,Cash
+O001757,C0421,2025-07-31 19:22:00,Pending,Website,0.2,Cash
+O001758,C0129,2023-05-13 01:17:00,Pending,Website,0.0,Bank Transfer
+O001759,C0259,2023-09-12 17:58:00,Cancelled,Website,0.0,Mobile Money
+O001760,C0182,2025-08-28 15:56:00,Completed,Mobile App,0.05,Cash
+O001761,C0542,2023-05-12 12:17:00,Completed,Mobile App,0.15,Card
+O001762,C0145,2025-03-30 19:43:00,Completed,Mobile App,0.1,Mobile Money
+O001763,C0418,2024-09-01 05:01:00,Completed,Social Media,0.2,Cash
+O001764,C0378,2025-06-01 06:06:00,Completed,Retail Store,0.0,Bank Transfer
+O001765,C0042,2025-03-10 09:40:00,Completed,Mobile App,0.0,Mobile Money
+O001766,C0298,2023-03-28 05:25:00,Pending,Mobile App,0.15,Mobile Money
+O001767,C0349,2024-01-18 09:12:00,Pending,Website,0.15,Card
+O001768,C0482,2025-02-11 09:26:00,Pending,Retail Store,0.2,Mobile Money
+O001769,C0526,2025-10-31 00:49:00,Completed,Website,0.0,Cash
+O001770,C0570,2025-10-22 16:11:00,Pending,Retail Store,0.0,Cash
+O001771,C0477,2023-05-07 21:44:00,Completed,Website,0.0,Card
+O001772,C0299,2024-05-04 06:58:00,Completed,Mobile App,0.2,Mobile Money
+O001773,C0199,2025-12-13 08:37:00,Completed,Website,0.05,Cash
+O001774,C0145,2023-07-29 02:06:00,Returned,Social Media,0.1,Bank Transfer
+O001775,C0127,2023-04-09 19:12:00,Completed,Website,0.15,Cash
+O001776,C0505,2024-03-19 04:25:00,Returned,Retail Store,0.0,Card
+O001777,C0417,2023-03-13 23:04:00,Completed,Social Media,0.2,Mobile Money
+O001778,C0399,2023-07-15 14:32:00,Pending,Social Media,0.2,Card
+O001779,C0011,2024-01-14 06:52:00,Completed,Website,0.1,Card
+O001780,C0343,2025-04-29 03:35:00,Completed,Website,0.0,Bank Transfer
+O001781,C0342,2025-08-25 20:44:00,Completed,Retail Store,0.15,Mobile Money
+O001782,C0611,2023-09-03 23:58:00,Completed,Website,0.1,Cash
+O001783,C0402,2025-01-23 19:50:00,Completed,Mobile App,0.0,Card
+O001784,C0319,2023-05-26 03:55:00,Cancelled,Retail Store,0.0,Mobile Money
+O001785,C0232,2024-04-18 12:33:00,Completed,Retail Store,0.2,Card
+O001786,C0601,2023-10-13 13:12:00,Completed,Mobile App,0.0,Cash
+O001787,C0076,2024-05-06 14:17:00,Completed,Retail Store,0.05,Card
+O001788,C0095,2024-06-06 01:44:00,Returned,Retail Store,0.0,Bank Transfer
+O001789,C0044,2025-01-21 20:01:00,Pending,Retail Store,0.0,Bank Transfer
+O001790,C0405,2025-05-27 13:50:00,Returned,Website,0.1,Card
+O001791,C0120,2023-09-21 13:49:00,Pending,Website,0.0,Cash
+O001792,C0057,2025-12-01 06:23:00,Completed,Social Media,0.1,Card
+O001793,C0028,2025-03-02 04:43:00,Completed,Website,0.0,Cash
+O001794,C0103,2023-12-26 06:16:00,Completed,Retail Store,0.0,Bank Transfer
+O001795,C0522,2024-01-11 13:36:00,Completed,Social Media,0.15,Bank Transfer
+O001796,C0435,2023-10-20 19:13:00,Cancelled,Retail Store,0.0,Card
+O001797,C0119,2024-05-10 09:57:00,Cancelled,Website,0.2,Bank Transfer
+O001798,C0199,2024-12-02 09:15:00,Completed,Mobile App,0.05,Card
+O001799,C0218,2024-04-23 20:23:00,Cancelled,Website,0.0,Card
+O001800,C0380,2025-07-13 22:44:00,Completed,Website,0.1,Mobile Money
+O001801,C0579,2023-05-13 09:18:00,Cancelled,Mobile App,0.0,Bank Transfer
+O001802,C0262,2023-12-06 12:48:00,Cancelled,Social Media,0.2,Bank Transfer
+O001803,C0304,2025-07-23 02:56:00,Cancelled,Retail Store,0.0,Mobile Money
+O001804,C0594,2025-02-25 20:36:00,Completed,Mobile App,0.0,Card
+O001805,C0302,2023-02-13 16:56:00,Completed,Mobile App,0.0,Cash
+O001806,C0111,2024-01-14 07:18:00,Pending,Mobile App,0.2,Bank Transfer
+O001807,C0414,2023-04-23 13:39:00,Returned,Website,0.1,Bank Transfer
+O001808,C0159,2025-03-26 20:07:00,Completed,Social Media,0.0,Bank Transfer
+O001809,C0179,2024-03-18 09:35:00,Returned,Mobile App,0.1,Cash
+O001810,C0334,2025-01-10 20:15:00,Cancelled,Mobile App,0.15,Card
+O001811,C0292,2023-01-07 11:26:00,Returned,Website,0.0,Bank Transfer
+O001812,C0350,2023-03-03 17:51:00,Pending,Mobile App,0.05,Mobile Money
+O001813,C0558,2023-10-28 13:42:00,Completed,Website,0.2,Bank Transfer
+O001814,C0587,2025-02-13 11:26:00,Returned,Website,0.2,Cash
+O001815,C0016,2025-09-13 13:06:00,Returned,Mobile App,0.2,Cash
+O001816,C0542,2024-10-04 18:21:00,Pending,Website,0.0,Cash
+O001817,C0274,2025-03-27 17:09:00,Completed,Retail Store,0.2,Mobile Money
+O001818,C0642,2023-03-25 00:53:00,Completed,Social Media,0.2,Cash
+O001819,C0002,2023-01-14 21:54:00,Cancelled,Social Media,0.1,Bank Transfer
+O001820,C0399,2023-05-09 01:07:00,Pending,Social Media,0.1,Cash
+O001821,C0077,2023-06-16 21:12:00,Pending,Retail Store,0.2,Card
+O001822,C0050,2023-05-16 12:33:00,Completed,Retail Store,0.0,Mobile Money
+O001823,C0645,2023-05-30 23:20:00,Completed,Social Media,0.05,Cash
+O001824,C0645,2025-12-04 06:55:00,Cancelled,Social Media,0.15,Bank Transfer
+O001825,C0643,2023-10-22 01:46:00,Completed,Mobile App,0.15,Mobile Money
+O001826,C0277,2023-02-04 15:28:00,Completed,Retail Store,0.05,Cash
+O001827,C0060,2025-07-08 04:46:00,Completed,Social Media,0.15,Cash
+O001828,C0611,2023-10-08 11:01:00,Cancelled,Website,0.15,Bank Transfer
+O001829,C0641,2025-08-29 12:59:00,Completed,Mobile App,0.1,Card
+O001830,C0270,2023-02-16 12:59:00,Cancelled,Retail Store,0.0,Cash
+O001831,C0204,not_a_date,Completed,Mobile App,0.0,Mobile Money
+O001832,C0176,2024-02-19 11:58:00,Completed,Website,0.05,Card
+O001833,C0476,2023-01-22 06:54:00,Completed,Website,0.0,Cash
+O001834,C0001,2025-02-16 03:14:00,Pending,Social Media,0.0,Mobile Money
+O001835,C0136,2025-08-15 15:34:00,Cancelled,Retail Store,0.05,Card
+O001836,,2024-03-22 14:04:00,Returned,Retail Store,0.0,Mobile Money
+O001837,C0607,2023-04-11 23:10:00,Pending,Retail Store,0.0,Cash
+O001838,C0406,2024-08-25 16:02:00,Pending,Website,0.05,Mobile Money
+O001839,C0292,2023-04-19 07:28:00,Completed,Retail Store,0.2,Card
+O001840,,2025-08-21 17:06:00,Completed,Social Media,0.15,Bank Transfer
+O001841,C0526,2023-12-15 05:04:00,Completed,Mobile App,0.15,Card
+O001842,C0504,2024-01-09 03:40:00,Completed,Retail Store,0.1,Bank Transfer
+O001843,C0176,2024-11-27 23:53:00,Completed,Social Media,0.0,Bank Transfer
+O001844,C0238,2024-05-12 03:54:00,Cancelled,Mobile App,0.1,Mobile Money
+O001845,C0419,2023-03-01 10:14:00,Cancelled,Social Media,0.15,Card
+O001846,C0505,2025-05-27 12:43:00,Completed,Social Media,0.05,Card
+O001847,C0413,2025-10-13 07:57:00,Completed,Mobile App,0.2,Card
+O001848,C0374,2023-01-05 12:34:00,Completed,Website,0.15,Cash
+O001849,C0185,2024-04-03 20:22:00,Completed,Mobile App,0.0,Bank Transfer
+O001850,C0375,2023-01-31 10:34:00,Completed,Website,0.15,Mobile Money
+O001851,C0415,2023-11-04 23:04:00,Cancelled,Mobile App,0.0,Cash
+O001852,C0336,2025-03-25 14:48:00,Cancelled,Website,0.1,Mobile Money
+O001853,C0241,2025-05-30 19:38:00,Cancelled,Retail Store,0.2,Card
+O001854,C0163,2023-09-17 01:54:00,Completed,Website,0.1,Cash
+O001855,C0556,2025-06-06 23:38:00,Returned,Retail Store,0.1,Mobile Money
+O001856,C0134,2024-09-02 19:21:00,Pending,Website,0.15,Card
+O001857,C0291,2024-12-11 14:40:00,Cancelled,Social Media,0.2,Card
+O001858,C0452,2023-07-07 11:59:00,Completed,Mobile App,0.1,Bank Transfer
+O001859,C0459,2025-03-10 15:12:00,Cancelled,Mobile App,0.0,Bank Transfer
+O001860,C0282,2025-02-18 02:39:00,Completed,Social Media,0.05,Bank Transfer
+O001861,C0394,2023-11-04 19:36:00,Completed,Social Media,0.15,Cash
+O001862,C0133,2024-10-17 16:36:00,Completed,Social Media,0.15,Card
+O001863,C0545,2024-10-13 21:33:00,Completed,Social Media,0.15,Cash
+O001864,C0641,2024-05-01 11:03:00,Returned,Retail Store,0.0,Mobile Money
+O001865,C0400,2025-02-19 23:39:00,Completed,Social Media,0.1,Card
+O001866,C0032,2023-09-13 05:17:00,Cancelled,Mobile App,0.2,Mobile Money
+O001867,C0384,2024-07-03 08:11:00,Cancelled,Social Media,0.05,Bank Transfer
+O001868,C0201,2023-10-15 11:52:00,Pending,Retail Store,0.0,Cash
+O001869,C0650,2023-09-30 21:34:00,Returned,Retail Store,0.2,Bank Transfer
+O001870,C0228,2024-02-03 17:57:00,Cancelled,Website,0.0,Bank Transfer
+O001871,C0169,2024-06-17 02:43:00,Returned,Retail Store,0.0,Mobile Money
+O001872,C0495,2023-12-31 10:24:00,Completed,Mobile App,0.05,Cash
+O001873,C0228,2024-12-04 16:38:00,Pending,Retail Store,0.0,Cash
+O001874,C0517,2023-08-06 17:45:00,Completed,Retail Store,0.0,Card
+O001875,C0502,2025-11-28 08:24:00,Pending,Retail Store,0.0,Mobile Money
+O001876,C0500,2024-08-11 08:14:00,Completed,Mobile App,0.0,Card
+O001877,C0525,2023-06-02 03:58:00,Completed,Social Media,0.0,Card
+O001878,C0204,2025-12-04 22:21:00,Cancelled,Mobile App,0.0,Card
+O001879,C0089,2025-01-15 06:25:00,Completed,Website,0.0,Mobile Money
+O001880,C0465,2023-08-09 10:52:00,Completed,Mobile App,0.0,Cash
+O001881,C0178,2025-01-19 19:56:00,Completed,Social Media,0.05,Card
+O001882,C0244,2025-05-22 14:54:00,Completed,Website,0.0,Mobile Money
+O001883,C0154,2023-08-12 09:49:00,Pending,Website,0.0,Mobile Money
+O001884,C0182,2025-07-24 12:39:00,Cancelled,Website,0.15,Bank Transfer
+O001885,C0575,2023-05-04 19:46:00,Pending,Mobile App,0.2,Bank Transfer
+O001886,C0007,2024-07-10 11:08:00,Completed,Retail Store,0.05,Cash
+O001887,C0141,2024-11-08 17:51:00,Pending,Social Media,0.05,Card
+O001888,C0333,2025-11-03 13:50:00,Pending,Social Media,0.1,Bank Transfer
+O001889,C0287,2024-09-03 05:08:00,Completed,Retail Store,0.1,Mobile Money
+O001890,C0287,2024-11-26 23:37:00,Completed,Retail Store,0.2,Mobile Money
+O001891,C0629,2024-08-12 05:32:00,Completed,Retail Store,0.1,Card
+O001892,C0085,2025-05-26 10:01:00,Completed,Website,0.0,Card
+O001893,C0160,2024-09-20 11:40:00,Completed,Mobile App,0.0,Cash
+O001894,C0135,2023-08-26 10:55:00,Completed,Website,0.0,Card
+O001895,C0332,2024-11-27 15:02:00,Cancelled,Mobile App,0.15,Bank Transfer
+O001896,C0569,2024-01-09 21:06:00,Completed,Retail Store,0.0,Bank Transfer
+O001897,C0396,2025-10-01 04:31:00,Pending,Mobile App,0.05,Bank Transfer
+O001898,C0452,2024-08-22 20:26:00,Completed,Website,0.0,Mobile Money
+O001899,C0528,2023-12-10 11:18:00,Completed,Website,0.1,Cash
+O001900,C0178,2023-08-05 23:08:00,Completed,Website,0.0,Cash
+O001901,C0622,2023-10-21 20:00:00,Returned,Retail Store,0.1,Card
+O001902,C0061,2025-02-11 23:00:00,Completed,Mobile App,0.05,Mobile Money
+O001903,C0502,2023-11-24 06:45:00,Cancelled,Social Media,0.0,Card
+O001904,C0546,2023-12-05 15:25:00,Cancelled,Website,0.15,Bank Transfer
+O001905,C0182,2024-01-06 11:30:00,Completed,Retail Store,0.0,Mobile Money
+O001906,C0576,2024-06-28 15:08:00,Completed,Mobile App,0.2,Card
+O001907,C0334,2023-10-19 19:05:00,Cancelled,Social Media,0.05,Cash
+O001908,C0105,2025-03-14 01:35:00,Pending,Mobile App,0.15,Bank Transfer
+O001909,C0124,2025-08-18 05:04:00,Completed,Mobile App,0.0,Bank Transfer
+O001910,C0223,2024-01-17 00:20:00,Completed,Mobile App,0.0,Cash
+O001911,C0422,2023-12-17 03:46:00,Completed,Retail Store,0.15,Card
+O001912,C0311,2024-04-28 17:35:00,Completed,Mobile App,0.0,Mobile Money
+O001913,C0373,2024-05-15 18:54:00,Cancelled,Mobile App,0.0,Mobile Money
+O001914,C0274,2025-05-05 03:31:00,Returned,Social Media,0.15,Bank Transfer
+O001915,C0225,2023-11-27 12:18:00,Completed,Website,0.1,Mobile Money
+O001916,C0268,2024-06-03 18:51:00,Pending,Social Media,0.1,Card
+O001917,C0185,2025-07-04 19:52:00,Pending,Social Media,0.0,Cash
+O001918,C0585,2023-12-24 14:04:00,Completed,Website,0.0,Cash
+O001919,C0611,2025-08-17 16:58:00,Completed,Website,0.0,Bank Transfer
+O001920,C0335,2023-10-11 18:35:00,Cancelled,Mobile App,0.0,Cash
+O001921,C0029,2023-07-21 04:50:00,Completed,Social Media,0.15,Card
+O001922,C0562,2024-01-21 05:02:00,Completed,Retail Store,0.2,Bank Transfer
+O001923,C0622,2025-08-11 16:32:00,Cancelled,Social Media,0.0,Cash
+O001924,C0382,2025-11-19 11:11:00,Completed,Social Media,0.0,Card
+O001925,C0207,2023-02-05 08:19:00,Completed,Social Media,0.15,Card
+O001926,C0587,2024-10-18 03:29:00,Completed,Retail Store,0.2,Cash
+O001927,C0216,2023-07-11 00:49:00,Completed,Mobile App,0.2,Mobile Money
+O001928,C0025,2023-07-09 09:12:00,Completed,Retail Store,0.15,Cash
+O001929,C0059,2024-02-07 00:36:00,Completed,Social Media,0.0,Cash
+O001930,C0608,2025-10-20 02:38:00,Completed,Mobile App,0.05,Card
+O001931,C0649,2023-11-06 23:09:00,Completed,Mobile App,0.0,Card
+O001932,C0472,2025-04-19 14:48:00,Returned,Mobile App,0.0,Card
+O001933,C0621,2023-07-02 03:07:00,Completed,Social Media,0.0,Cash
+O001934,C0186,2023-03-27 03:39:00,Returned,Website,0.05,Cash
+O001935,C0352,2025-06-15 07:12:00,Cancelled,Mobile App,0.0,Mobile Money
+O001936,C0586,2024-01-30 13:24:00,Completed,Mobile App,0.1,Card
+O001937,C0184,2025-07-21 20:56:00,Returned,Retail Store,0.2,Card
+O001938,C0154,2024-07-31 05:06:00,Completed,Retail Store,0.0,Bank Transfer
+O001939,C0641,2025-12-10 04:59:00,Completed,Website,0.1,Mobile Money
+O001940,C0138,2023-11-04 19:18:00,Completed,Mobile App,0.0,Cash
+O001941,C0376,2024-12-17 23:24:00,Pending,Website,0.2,Card
+O001942,C0220,2024-12-08 04:49:00,Returned,Social Media,0.2,Card
+O001943,C0100,2024-04-13 14:07:00,Completed,Retail Store,0.0,Bank Transfer
+O001944,C0368,2024-10-30 17:23:00,Completed,Retail Store,0.2,Cash
+O001945,C0218,2023-02-25 08:04:00,Returned,Mobile App,0.0,Cash
+O001946,C0494,2023-04-21 13:07:00,Completed,Mobile App,0.05,Cash
+O001947,C0571,2025-10-10 08:03:00,Completed,Website,0.05,Card
+O001948,C0442,2025-05-22 18:01:00,Completed,Mobile App,0.0,Cash
+O001949,C0289,2023-08-08 10:20:00,Completed,Mobile App,0.2,Card
+O001950,C0228,2024-08-07 01:15:00,Completed,Website,0.0,Mobile Money
+O001951,C0416,2025-10-13 18:58:00,Pending,Social Media,0.0,Bank Transfer
+O001952,C0316,2023-05-13 11:28:00,Cancelled,Retail Store,0.0,Mobile Money
+O001953,C0436,2023-12-20 07:16:00,Completed,Website,0.0,Mobile Money
+O001954,C0473,2025-06-08 00:07:00,Completed,Website,0.2,Card
+O001955,C0527,2023-09-09 01:13:00,Completed,Social Media,0.1,Cash
+O001956,C0103,2025-07-09 12:17:00,Pending,Website,0.05,Cash
+O001957,C0434,2025-11-23 01:34:00,Completed,Website,0.2,Mobile Money
+O001958,C0459,2023-08-08 04:37:00,Completed,Website,0.0,Card
+O001959,C0475,2023-06-22 06:32:00,Completed,Social Media,0.05,Card
+O001960,C0253,2023-04-21 14:45:00,Completed,Retail Store,0.0,Card
+O001961,C0295,2025-01-09 16:17:00,Completed,Retail Store,0.0,Bank Transfer
+O001962,C0180,2023-08-22 22:12:00,Completed,Website,0.1,Bank Transfer
+O001963,C0187,2024-12-15 17:55:00,Cancelled,Retail Store,0.05,Bank Transfer
+O001964,C0440,2024-06-03 15:01:00,Completed,Website,0.1,Card
+O001965,C0342,2024-02-12 21:51:00,Pending,Mobile App,0.1,Bank Transfer
+O001966,C0161,2025-06-19 08:53:00,Completed,Social Media,0.05,Cash
+O001967,C0081,2024-12-24 18:04:00,Cancelled,Mobile App,0.2,Cash
+O001968,C0487,2023-02-08 01:03:00,Completed,Social Media,0.05,Bank Transfer
+O001969,C0103,2024-09-28 10:40:00,unknown,Website,0.2,Card
+O001970,C0120,2023-04-14 14:37:00,Completed,Social Media,0.0,Mobile Money
+O001971,C0039,2023-02-10 23:41:00,Completed,Mobile App,0.1,Card
+O001972,C0577,2024-07-06 18:00:00,Completed,Mobile App,0.15,Card
+O001973,C0325,2023-12-19 01:16:00,Cancelled,Website,0.2,Mobile Money
+O001974,C0613,2025-10-14 12:50:00,Cancelled,Social Media,0.15,Cash
+O001975,C0067,2024-02-11 14:37:00,Completed,Website,0.2,Bank Transfer
+O001976,C0392,2024-08-22 03:26:00,Completed,Website,0.0,Cash
+O001977,C0497,2024-08-10 01:31:00,Completed,Retail Store,0.0,Cash
+O001978,C0179,2024-10-22 13:11:00,Completed,Retail Store,0.1,Card
+O001979,C0626,2025-07-02 00:04:00,Returned,Retail Store,0.0,Bank Transfer
+O001980,C0143,2023-02-23 06:29:00,Completed,Social Media,0.2,Cash
+O001981,C0109,2023-07-02 13:03:00,Pending,Mobile App,0.15,Card
+O001982,C0646,2024-06-15 03:54:00,Cancelled,Website,0.0,Mobile Money
+O001983,C0630,2025-11-16 19:32:00,Pending,Social Media,0.0,Card
+O001984,C0086,2025-06-29 00:46:00,Pending,Retail Store,0.15,Card
+O001985,C0073,2025-03-28 08:19:00,Cancelled,Mobile App,0.0,Card
+O001986,C0463,2024-12-30 16:32:00,Returned,Mobile App,0.1,Bank Transfer
+O001987,C0520,2025-02-04 14:59:00,Completed,Mobile App,0.0,Card
+O001988,C0266,2023-04-06 13:30:00,Completed,Social Media,0.15,Card
+O001989,C0185,2024-01-22 12:36:00,Completed,Retail Store,0.1,Bank Transfer
+O001990,C0094,2023-06-22 05:32:00,Completed,Retail Store,0.2,Cash
+O001991,C0615,2025-05-17 17:57:00,Cancelled,Mobile App,0.05,Bank Transfer
+O001992,C0593,2025-09-04 21:40:00,Completed,Retail Store,0.0,Mobile Money
+O001993,C0235,2023-08-30 08:57:00,Pending,Website,0.2,Bank Transfer
+O001994,C0116,2024-12-27 13:02:00,Completed,Mobile App,0.0,Bank Transfer
+O001995,C0291,2024-04-04 10:46:00,Completed,Retail Store,0.0,Bank Transfer
+O001996,C0595,2025-03-26 05:18:00,Returned,Website,0.1,Bank Transfer
+O001997,C0290,2025-02-09 12:34:00,Completed,Retail Store,0.1,Bank Transfer
+O001998,C0027,2024-06-28 14:32:00,Completed,Mobile App,0.0,Bank Transfer
+O001999,C0012,2023-11-10 17:21:00,Completed,Social Media,0.0,Cash
+O002000,C0365,2024-05-12 20:26:00,Completed,Mobile App,0.0,Cash
+O002001,C0273,2025-03-30 17:44:00,Cancelled,Mobile App,0.1,Card
+O002002,C0447,2023-10-09 08:25:00,Completed,Mobile App,0.2,Bank Transfer
+O002003,C0617,2023-05-20 13:01:00,Cancelled,Website,0.0,Mobile Money
+O002004,C0076,2024-03-15 03:37:00,Pending,Mobile App,0.0,Cash
+O002005,C0210,2025-04-14 03:14:00,Completed,Social Media,0.15,Bank Transfer
+O002006,C0001,2024-11-30 05:15:00,Completed,Retail Store,0.0,Card
+O002007,C0411,2024-11-11 22:01:00,Completed,Retail Store,0.0,Mobile Money
+O002008,C0508,2023-10-24 08:07:00,Cancelled,Website,0.05,Mobile Money
+O002009,C0033,2024-01-31 22:18:00,Completed,Website,0.2,Bank Transfer
+O002010,C0412,2023-05-10 15:48:00,Returned,Social Media,0.15,Card
+O002011,C0529,2023-09-17 22:16:00,Cancelled,Website,0.1,Card
+O002012,C0411,2025-08-03 17:09:00,Completed,Retail Store,0.0,Bank Transfer
+O002013,C0278,2025-04-27 16:54:00,Completed,Mobile App,0.2,Mobile Money
+O002014,C0638,2024-01-14 12:40:00,Completed,Retail Store,0.1,Bank Transfer
+O002015,C0632,2024-05-24 22:37:00,Completed,Social Media,0.0,Bank Transfer
+O002016,C0581,2024-10-01 22:57:00,Pending,Website,0.0,Mobile Money
+O002017,C0603,2024-06-18 10:51:00,Returned,Website,0.0,Card
+O002018,C0629,2023-10-04 23:38:00,Returned,Mobile App,0.0,Bank Transfer
+O002019,C0370,2024-05-19 22:59:00,Completed,Website,0.0,Card
+O002020,C0073,2025-08-29 02:27:00,Returned,Website,0.0,Bank Transfer
+O002021,C0213,2025-05-12 10:15:00,Completed,Mobile App,0.0,Mobile Money
+O002022,C0336,2025-02-01 19:03:00,Completed,Social Media,0.0,Card
+O002023,C0026,2024-09-08 04:19:00,Cancelled,Retail Store,0.0,Card
+O002024,C0301,2025-02-09 12:43:00,Pending,Retail Store,0.2,Bank Transfer
+O002025,C0442,2025-10-15 13:03:00,Completed,Social Media,0.0,Cash
+O002026,C0015,2024-09-28 10:27:00,Pending,Retail Store,0.05,Bank Transfer
+O002027,C0349,2023-03-01 18:28:00,Pending,Retail Store,0.2,Mobile Money
+O002028,C0227,2024-01-29 16:51:00,Cancelled,Website,0.05,Cash
+O002029,C0249,2025-01-26 08:51:00,Completed,Social Media,0.2,Cash
+O002030,C0649,2024-01-13 13:21:00,Returned,Retail Store,0.0,Card
+O002031,C0407,2024-11-15 19:38:00,Completed,Mobile App,0.0,Card
+O002032,C0436,2023-11-25 05:07:00,Completed,Mobile App,0.0,Cash
+O002033,C0463,2025-05-26 15:44:00,Returned,Social Media,0.0,Bank Transfer
+O002034,C0138,2024-10-09 19:04:00,Completed,Website,0.0,Card
+O002035,C0182,2024-07-29 22:06:00,Completed,Retail Store,0.2,Mobile Money
+O002036,C0547,2025-11-24 20:24:00,Completed,Website,0.2,Card
+O002037,C0111,2025-08-29 18:33:00,Completed,Social Media,0.15,Bank Transfer
+O002038,C0573,2023-09-19 06:55:00,Completed,Mobile App,0.1,Mobile Money
+O002039,C0455,2023-01-28 08:28:00,Completed,Social Media,0.2,Mobile Money
+O002040,C0169,2025-05-20 02:09:00,Returned,Website,0.0,Card
+O002041,C0209,2024-05-29 07:47:00,Pending,Social Media,0.0,Cash
+O002042,C0441,2024-12-09 22:37:00,Returned,Social Media,0.2,Card
+O002043,C0473,2024-12-18 20:10:00,Completed,Retail Store,0.1,Cash
+O002044,C0318,2023-09-19 03:42:00,Cancelled,Mobile App,0.1,Mobile Money
+O002045,C0260,2025-01-11 08:03:00,Completed,Social Media,0.0,Mobile Money
+O002046,C0377,2024-08-07 20:29:00,Completed,Mobile App,0.2,Cash
+O002047,C0079,2023-08-17 04:12:00,Completed,Social Media,0.0,Bank Transfer
+O002048,C0636,2023-06-23 14:28:00,Pending,Social Media,0.2,Cash
+O002049,C0249,2024-08-24 20:41:00,Returned,Mobile App,0.05,Cash
+O002050,C0032,2024-01-28 17:34:00,Completed,Mobile App,0.2,Card
+O002051,C0487,2024-12-25 22:00:00,Returned,Website,0.2,Card
+O002052,C0622,2025-03-03 07:52:00,Completed,Retail Store,0.0,Cash
+O002053,C0034,2025-03-02 19:50:00,Completed,Retail Store,0.15,Cash
+O002054,C0274,2024-04-14 10:54:00,Completed,Retail Store,0.0,Card
+O002055,C0650,2023-08-01 16:04:00,Returned,Social Media,0.05,Bank Transfer
+O002056,C0518,2024-08-09 16:57:00,Completed,Social Media,0.0,Cash
+O002057,C0286,2024-06-04 08:58:00,Returned,Retail Store,0.0,Mobile Money
+O002058,C0438,2023-04-20 17:13:00,Pending,Retail Store,0.15,Card
+O002059,C0487,2024-03-21 14:45:00,Pending,Website,0.0,Mobile Money
+O002060,C0247,2023-09-10 04:34:00,Completed,Retail Store,0.2,Bank Transfer
+O002061,C0638,2025-05-21 18:33:00,Cancelled,Mobile App,0.2,Card
+O002062,C0314,2024-10-06 15:37:00,Returned,Mobile App,0.2,Bank Transfer
+O002063,C0108,2024-07-15 14:43:00,Completed,Retail Store,0.05,Cash
+O002064,C0038,2023-07-03 23:38:00,Cancelled,Social Media,0.15,Mobile Money
+O002065,C0180,2024-07-02 04:57:00,Completed,Mobile App,0.1,Bank Transfer
+O002066,C0167,2025-12-03 07:15:00,Cancelled,Website,0.0,Card
+O002067,C0563,2025-10-20 00:25:00,Pending,Mobile App,0.1,Cash
+O002068,C0177,2025-11-24 16:59:00,Completed,Mobile App,0.0,Cash
+O002069,C0125,2023-04-02 03:00:00,Completed,Mobile App,0.0,Card
+O002070,C0017,2023-05-10 22:33:00,Completed,Social Media,0.05,Bank Transfer
+O002071,C0118,2023-04-03 00:32:00,Pending,Social Media,0.15,Bank Transfer
+O002072,C0125,2023-01-23 17:05:00,Pending,Retail Store,0.0,Mobile Money
+O002073,C0393,2023-07-10 09:03:00,Returned,Mobile App,0.1,Mobile Money
+O002074,C0327,2024-05-14 20:05:00,Cancelled,Website,0.2,Bank Transfer
+O002075,C0283,2025-05-12 17:41:00,Completed,Mobile App,0.0,Mobile Money
+O002076,C0419,not_a_date,Completed,Website,0.0,Cash
+O002077,C0018,2025-07-25 12:58:00,Completed,Website,0.0,Mobile Money
+O002078,C0338,2025-02-15 14:53:00,Completed,Retail Store,0.0,Card
+O002079,C0447,2025-06-05 21:24:00,Completed,Retail Store,0.0,Card
+O002080,C0014,2025-03-15 11:19:00,Pending,Website,0.15,Card
+O002081,C0231,2024-07-31 00:51:00,Completed,Retail Store,0.0,Bank Transfer
+O002082,C0629,2024-07-04 19:30:00,Completed,Website,0.0,Cash
+O002083,C0441,2025-05-09 17:12:00,Completed,Mobile App,0.05,Bank Transfer
+O002084,C0164,2025-03-06 19:29:00,Pending,Website,0.1,Cash
+O002085,C0553,2025-06-06 17:35:00,Cancelled,Website,0.05,Bank Transfer
+O002086,C0630,2023-05-29 11:01:00,Completed,Social Media,0.0,Mobile Money
+O002087,C0465,2023-06-08 18:29:00,Completed,Website,0.15,Cash
+O002088,C0130,2023-02-15 02:08:00,Completed,Retail Store,0.05,Cash
+O002089,C0390,2023-01-31 09:05:00,Cancelled,Website,0.2,Mobile Money
+O002090,C0143,2023-05-30 14:23:00,Completed,Retail Store,0.0,Bank Transfer
+O002091,C0499,2025-07-24 09:45:00,Completed,Mobile App,0.05,Mobile Money
+O002092,C0395,2024-01-14 02:06:00,Cancelled,Mobile App,0.0,Card
+O002093,C0624,2025-04-04 04:27:00,Completed,Mobile App,0.0,Cash
+O002094,C0618,2025-09-04 10:32:00,Cancelled,Website,0.05,Card
+O002095,C0271,2025-01-20 08:58:00,Completed,Website,0.2,Mobile Money
+O002096,C0301,2025-02-02 15:53:00,Pending,Website,0.0,Bank Transfer
+O002097,C0518,2023-09-16 00:54:00,Cancelled,Mobile App,0.0,Mobile Money
+O002098,C0509,2023-01-01 22:36:00,Completed,Website,0.0,Bank Transfer
+O002099,C0225,2024-12-01 13:17:00,Completed,Social Media,0.0,Cash
+O002100,C0140,2024-07-24 15:11:00,Cancelled,Mobile App,0.1,Mobile Money
+O002101,C0287,2023-01-11 01:05:00,Completed,Mobile App,0.0,Mobile Money
+O002102,C0464,2024-05-07 02:08:00,Completed,Website,0.05,Mobile Money
+O002103,C0007,2025-09-13 02:03:00,Pending,Retail Store,0.1,Card
+O002104,C0094,2023-08-26 18:23:00,Completed,Mobile App,0.2,Bank Transfer
+O002105,C0112,2023-06-26 10:11:00,Completed,Website,0.15,Card
+O002106,C0372,2024-04-10 14:03:00,Pending,Mobile App,0.0,Card
+O002107,C0034,2025-08-04 02:51:00,Completed,Retail Store,0.15,Card
+O002108,C0005,2025-09-17 08:57:00,Returned,Website,0.1,Mobile Money
+O002109,C0576,2024-11-01 22:18:00,Completed,Mobile App,0.2,Bank Transfer
+O002110,C0424,2024-03-12 13:22:00,Completed,Retail Store,0.0,Bank Transfer
+O002111,C0119,2025-04-26 23:05:00,Cancelled,Mobile App,0.05,Cash
+O002112,C0319,2023-06-19 06:57:00,Pending,Website,0.0,Mobile Money
+O002113,C0341,2023-04-03 04:22:00,Pending,Social Media,0.0,Cash
+O002114,C0071,2025-08-17 09:13:00,Pending,Retail Store,0.05,Mobile Money
+O002115,C0537,2024-05-10 10:55:00,Completed,Social Media,0.1,Card
+O002116,C0416,2024-07-13 17:27:00,Completed,Social Media,0.05,Cash
+O002117,C0603,2024-03-24 22:16:00,Completed,Mobile App,0.1,Mobile Money
+O002118,C0182,2024-10-13 07:24:00,Pending,Retail Store,0.05,Cash
+O002119,C0554,2023-04-08 10:21:00,Completed,Social Media,0.2,Bank Transfer
+O002120,C0284,2023-04-13 12:23:00,Completed,Retail Store,0.0,Card
+O002121,C0373,2025-03-24 05:13:00,Cancelled,Mobile App,0.15,Card
+O002122,C0609,2023-03-11 17:59:00,Completed,Retail Store,0.0,Card
+O002123,C0506,2024-09-25 23:01:00,Returned,Website,0.0,Card
+O002124,C0086,2023-07-25 14:49:00,Cancelled,Social Media,0.0,Card
+O002125,C0146,2024-11-03 09:45:00,Completed,Social Media,0.0,Cash
+O002126,C0173,2023-02-18 12:45:00,Cancelled,Retail Store,0.0,Mobile Money
+O002127,C0275,2023-06-20 21:11:00,Completed,Website,0.15,Cash
+O002128,C0187,2025-06-15 10:50:00,Pending,Retail Store,0.2,Card
+O002129,C0011,2023-11-20 13:48:00,Pending,Website,0.0,Mobile Money
+O002130,C0114,2024-11-21 06:55:00,Returned,Mobile App,0.0,Mobile Money
+O002131,C0451,2024-11-26 01:28:00,Completed,Website,0.2,Bank Transfer
+O002132,C0103,2025-06-26 22:12:00,Pending,Mobile App,0.05,Card
+O002133,C0363,2025-01-19 20:01:00,Completed,Website,0.0,Card
+O002134,C0403,2024-08-12 21:39:00,Completed,Retail Store,0.2,Card
+O002135,C0209,2023-08-31 00:17:00,Completed,Mobile App,0.0,Cash
+O002136,C0439,2023-04-04 16:39:00,Returned,Retail Store,0.0,Card
+O002137,C0556,2024-09-06 20:39:00,Completed,Mobile App,0.15,Mobile Money
+O002138,C0631,2023-12-23 17:22:00,Completed,Mobile App,0.0,Mobile Money
+O002139,C0151,2023-04-04 11:24:00,Completed,Website,0.0,Bank Transfer
+O002140,C0499,2023-01-27 20:01:00,Completed,Social Media,0.2,Card
+O002141,C0076,2025-03-03 22:28:00,Completed,Retail Store,0.0,Cash
+O002142,C0491,2025-10-22 08:44:00,Returned,Mobile App,0.15,Cash
+O002143,C0199,2024-08-14 09:37:00,Returned,Retail Store,0.2,Cash
+O002144,C0022,2023-01-06 12:31:00,Completed,Social Media,0.2,Cash
+O002145,C0343,2024-11-02 00:13:00,Completed,Retail Store,0.2,Card
+O002146,C0075,2025-10-07 06:24:00,Completed,Retail Store,0.0,Bank Transfer
+O002147,C0189,2024-08-08 03:29:00,Cancelled,Retail Store,0.0,Card
+O002148,C0643,2024-01-18 21:36:00,Returned,Mobile App,0.0,Cash
+O002149,C0316,2024-11-08 03:04:00,Completed,Website,0.1,Card
+O002150,C0432,2023-04-06 11:15:00,Completed,Social Media,0.1,Mobile Money
+O002151,C0249,2023-01-29 04:56:00,Completed,Website,0.05,Bank Transfer
+O002152,C0455,2024-03-26 04:39:00,Completed,Retail Store,0.15,Mobile Money
+O002153,C0468,2024-11-15 18:35:00,Pending,Social Media,0.0,Cash
+O002154,C0090,2023-12-17 18:47:00,Cancelled,Social Media,0.0,Cash
+O002155,C0405,2023-04-06 07:53:00,Completed,Social Media,0.15,Cash
+O002156,C0009,2023-10-17 14:23:00,Completed,Mobile App,0.0,Mobile Money
+O002157,C0474,2025-08-06 00:44:00,Cancelled,Mobile App,0.0,Bank Transfer
+O002158,C0118,2023-07-06 11:53:00,Completed,Mobile App,0.15,Card
+O002159,C0186,2024-01-23 13:44:00,Completed,Website,0.15,Cash
+O002160,C0070,2024-12-23 16:50:00,Completed,Social Media,0.15,Card
+O002161,C0375,2023-07-13 13:06:00,Pending,Website,0.1,Bank Transfer
+O002162,C0217,2025-01-30 10:35:00,Cancelled,Website,0.15,Mobile Money
+O002163,C0583,2025-08-07 22:30:00,Completed,Website,0.05,Card
+O002164,C0052,2024-11-26 07:30:00,Cancelled,Mobile App,0.0,Bank Transfer
+O002165,C0624,2023-11-13 16:58:00,Cancelled,Social Media,0.0,Mobile Money
+O002166,C0340,2024-09-28 01:42:00,Completed,Mobile App,0.0,Bank Transfer
+O002167,C0167,2023-01-03 01:11:00,Cancelled,Mobile App,0.1,Mobile Money
+O002168,C0550,2023-09-19 20:59:00,Pending,Mobile App,0.0,Cash
+O002169,C0061,2024-05-31 02:17:00,Completed,Social Media,0.0,Cash
+O002170,C0135,2025-12-10 23:07:00,unknown,Social Media,0.0,Cash
+O002171,C0011,2023-09-17 23:40:00,Returned,Website,0.0,Card
+O002172,C0650,2024-03-01 01:17:00,Returned,Mobile App,0.0,Cash
+O002173,C0134,2025-06-17 15:22:00,Pending,Mobile App,0.15,Card
+O002174,C0250,2025-02-02 22:12:00,Completed,Mobile App,0.1,Card
+O002175,C0428,2024-11-18 01:26:00,Completed,Social Media,0.0,Card
+O002176,C0059,2024-12-06 22:50:00,Cancelled,Mobile App,0.2,Bank Transfer
+O002177,C0468,2025-07-30 11:25:00,Cancelled,Website,0.1,Cash
+O002178,,2023-05-26 21:01:00,Returned,Mobile App,0.1,Card
+O002179,C0426,2023-06-01 15:19:00,Completed,Website,0.2,Cash
+O002180,C0597,2024-03-22 03:50:00,Completed,Retail Store,0.0,Mobile Money
+O002181,C0069,2025-03-03 12:10:00,Completed,Website,0.2,Cash
+O002182,C0122,2025-05-09 15:00:00,Cancelled,Website,0.0,Bank Transfer
+O002183,C0571,2025-01-24 13:53:00,Completed,Social Media,0.2,Card
+O002184,C0393,2024-04-23 22:25:00,Completed,Website,0.1,Bank Transfer
+O002185,C0371,2025-01-10 01:19:00,Cancelled,Retail Store,0.2,Mobile Money
+O002186,C0308,2023-03-16 14:27:00,Completed,Mobile App,0.15,Mobile Money
+O002187,C0620,2024-01-22 22:14:00,Cancelled,Social Media,0.0,Card
+O002188,C0310,2025-02-10 05:29:00,Completed,Mobile App,0.2,Cash
+O002189,C0395,2023-10-03 13:56:00,Pending,Website,0.0,Mobile Money
+O002190,C0151,2024-06-07 06:50:00,Completed,Mobile App,0.2,Mobile Money
+O002191,C0569,2024-10-18 08:43:00,Completed,Website,0.15,Card
+O002192,C0547,2025-10-06 19:43:00,Cancelled,Website,0.15,Bank Transfer
+O002193,C0152,2024-05-06 23:19:00,Pending,Website,0.15,Bank Transfer
+O002194,C0270,2024-03-27 06:35:00,Completed,Mobile App,0.0,Mobile Money
+O002195,C0472,2024-01-18 11:42:00,Completed,Retail Store,0.1,Cash
+O002196,C0231,2024-05-17 08:12:00,Pending,Website,0.2,Cash
+O002197,C0080,2023-06-11 22:53:00,Completed,Social Media,0.05,Card
+O002198,C0383,2024-06-30 11:55:00,Completed,Social Media,0.15,Mobile Money
+O002199,C0512,2024-11-08 14:25:00,Cancelled,Retail Store,0.15,Mobile Money
+O002200,C0205,2025-01-08 07:27:00,Completed,Social Media,0.2,Mobile Money
+O002201,C0403,2025-03-02 23:38:00,Pending,Social Media,0.2,Card
+O002202,C0442,2024-03-03 08:08:00,Completed,Mobile App,0.0,Mobile Money
+O002203,C0379,2023-02-15 17:44:00,Completed,Retail Store,0.2,Mobile Money
+O002204,C0521,2023-06-29 10:11:00,Pending,Social Media,0.1,Cash
+O002205,C0331,2025-01-30 18:24:00,Completed,Retail Store,0.2,Bank Transfer
+O002206,C0187,2023-08-20 07:00:00,Completed,Retail Store,0.0,Cash
+O002207,C0377,2023-09-01 08:11:00,Completed,Website,0.2,Mobile Money
+O002208,C0054,2024-06-26 20:34:00,unknown,Mobile App,0.0,Cash
+O002209,C0426,2023-08-27 09:49:00,Completed,Retail Store,0.0,Card
+O002210,C0464,2025-04-25 07:42:00,Pending,Social Media,0.0,Card
+O002211,C0019,2023-03-03 17:41:00,Returned,Website,0.05,Mobile Money
+O002212,C0172,2023-10-18 03:05:00,Completed,Social Media,0.0,Mobile Money
+O002213,C0326,2023-11-17 06:23:00,Pending,Retail Store,0.15,Cash
+O002214,C0444,2025-11-01 14:16:00,Completed,Social Media,0.0,Card
+O002215,C0510,2024-02-02 20:10:00,Pending,Website,0.15,Bank Transfer
+O002216,C0350,2023-10-30 07:57:00,Completed,Social Media,0.05,Cash
+O002217,C0592,2025-05-30 12:43:00,Completed,Social Media,0.0,Cash
+O002218,C0480,2023-01-07 03:17:00,Completed,Website,0.2,Mobile Money
+O002219,C0157,2025-06-18 17:04:00,Completed,Retail Store,0.0,Card
+O002220,C0038,2023-02-21 04:30:00,Pending,Mobile App,0.15,Cash
+O002221,C0068,2024-09-25 05:20:00,Completed,Mobile App,0.0,Bank Transfer
+O002222,C0028,2024-09-08 07:36:00,Returned,Website,0.2,Cash
+O002223,C0408,2023-06-27 15:10:00,Completed,Mobile App,0.0,Cash
+O002224,C0388,2024-12-09 11:45:00,Completed,Social Media,0.0,Card
+O002225,C0616,2024-01-17 18:46:00,Returned,Social Media,0.2,Cash
+O002226,C0353,2023-09-19 23:23:00,Cancelled,Retail Store,0.2,Cash
+O002227,C0241,2023-10-31 05:09:00,Returned,Social Media,0.0,Cash
+O002228,C0535,2023-12-23 00:18:00,Completed,Social Media,0.15,Cash
+O002229,C0363,2024-04-06 04:14:00,Completed,Social Media,0.0,Mobile Money
+O002230,C0036,2025-08-19 12:05:00,Completed,Social Media,0.0,Cash
+O002231,C0399,2025-10-16 03:48:00,Cancelled,Mobile App,0.2,Cash
+O002232,C0391,2023-03-21 03:00:00,Completed,Website,0.0,Bank Transfer
+O002233,C0103,2024-12-26 20:54:00,Pending,Mobile App,0.1,Cash
+O002234,C0092,2025-10-06 21:50:00,Pending,Social Media,0.15,Mobile Money
+O002235,C0547,2024-06-12 12:30:00,Completed,Retail Store,0.05,Mobile Money
+O002236,C0135,2023-10-25 06:13:00,Returned,Mobile App,0.0,Cash
+O002237,C0521,2023-02-04 20:06:00,Pending,Retail Store,0.0,Cash
+O002238,C0355,2023-11-12 22:52:00,Returned,Mobile App,0.0,Mobile Money
+O002239,C0415,2023-04-28 12:11:00,Pending,Retail Store,0.0,Mobile Money
+O002240,C0051,2025-03-08 07:53:00,Returned,Social Media,0.2,Cash
+O002241,C0069,2023-08-23 17:03:00,Completed,Social Media,0.15,Bank Transfer
+O002242,C0283,2023-08-03 07:00:00,Completed,Retail Store,0.0,Mobile Money
+O002243,C0125,2024-10-25 04:00:00,Returned,Website,0.0,Bank Transfer
+O002244,C0179,2025-04-01 21:03:00,Cancelled,Retail Store,0.15,Bank Transfer
+O002245,C0235,2025-08-27 21:23:00,Completed,Website,0.0,Mobile Money
+O002246,C0488,2023-04-03 11:20:00,Completed,Website,0.2,Cash
+O002247,C0642,2023-05-18 11:05:00,Completed,Retail Store,0.0,Card
+O002248,C0580,2024-12-01 10:27:00,Completed,Website,0.1,Card
+O002249,C0591,2025-02-08 18:13:00,Cancelled,Retail Store,0.05,Bank Transfer
+O002250,C0367,2024-01-14 01:30:00,Pending,Website,0.2,Cash
+O002251,C0019,2024-06-03 05:27:00,Completed,Website,0.0,Bank Transfer
+O002252,C0099,2023-10-06 23:42:00,Completed,Mobile App,0.0,Card
+O002253,C0207,2024-05-13 22:27:00,Cancelled,Social Media,0.05,Bank Transfer
+O002254,C0416,2023-03-16 18:33:00,Completed,Mobile App,0.0,Cash
+O002255,C0437,2025-10-01 15:14:00,Completed,Mobile App,0.0,Bank Transfer
+O002256,C0399,2023-02-27 14:21:00,Returned,Social Media,0.15,Bank Transfer
+O002257,C0361,2024-04-30 20:59:00,Completed,Retail Store,0.0,Card
+O002258,C0618,2023-07-07 20:49:00,Completed,Retail Store,0.0,Cash
+O002259,C0032,2025-11-15 21:46:00,Pending,Retail Store,0.0,Cash
+O002260,C0128,2023-10-24 01:10:00,Completed,Website,0.0,Card
+O002261,C0358,2025-09-22 12:17:00,Completed,Social Media,0.2,Mobile Money
+O002262,C0492,2023-01-15 22:03:00,Completed,Mobile App,0.05,Bank Transfer
+O002263,C0406,2024-09-19 09:34:00,Returned,Social Media,0.05,Bank Transfer
+O002264,C0305,2025-07-06 18:28:00,Completed,Website,0.05,Cash
+O002265,C0395,2024-12-12 13:44:00,Completed,Retail Store,0.2,Mobile Money
+O002266,C0034,2023-02-17 13:15:00,Completed,Retail Store,0.15,Cash
+O002267,C0482,2024-02-12 01:37:00,Returned,Social Media,0.0,Bank Transfer
+O002268,C0632,2024-01-17 14:28:00,Completed,Website,0.15,Mobile Money
+O002269,C0141,2025-02-17 07:20:00,Completed,Website,0.15,Mobile Money
+O002270,C0608,2025-08-12 23:00:00,Completed,Retail Store,0.0,Card
+O002271,C0166,2023-11-26 14:26:00,Returned,Mobile App,0.05,Mobile Money
+O002272,C0241,2023-06-10 10:39:00,Completed,Retail Store,0.1,Bank Transfer
+O002273,C0358,2024-07-30 13:42:00,Completed,Mobile App,0.0,Mobile Money
+O002274,C0269,2024-08-21 23:14:00,Completed,Retail Store,0.2,Card
+O002275,C0313,2023-09-06 12:36:00,Cancelled,Mobile App,0.2,Cash
+O002276,C0265,2024-07-18 18:28:00,Completed,Mobile App,0.1,Mobile Money
+O002277,C0420,2024-06-24 00:33:00,Pending,Mobile App,0.0,Cash
+O002278,C0049,2024-11-03 16:26:00,Completed,Social Media,0.15,Cash
+O002279,C0590,2025-12-05 18:54:00,Completed,Website,0.0,Cash
+O002280,C0107,2023-01-17 18:28:00,Completed,Website,0.15,Cash
+O002281,C0118,2025-09-07 01:30:00,Completed,Retail Store,0.2,Mobile Money
+O002282,C0198,2024-08-10 20:45:00,Pending,Social Media,0.0,Mobile Money
+O002283,C0484,2023-09-28 04:02:00,Completed,Website,0.0,Mobile Money
+O002284,C0285,2025-06-05 09:24:00,Completed,Mobile App,0.15,Cash
+O002285,C0581,2023-04-22 00:09:00,Returned,Retail Store,0.0,Cash
+O002286,C0118,2024-02-22 23:55:00,Completed,Retail Store,0.2,Bank Transfer
+O002287,C0365,2025-03-13 06:21:00,Cancelled,Retail Store,0.15,Bank Transfer
+O002288,C0003,2025-05-31 02:59:00,Cancelled,Mobile App,0.0,Mobile Money
+O002289,C0370,2024-09-03 06:16:00,Returned,Retail Store,0.05,Bank Transfer
+O002290,C0227,2023-06-23 02:14:00,Cancelled,Retail Store,0.0,Cash
+O002291,C0304,2024-01-11 06:53:00,Completed,Mobile App,0.15,Cash
+O002292,C0035,2024-05-24 06:19:00,Completed,Retail Store,0.0,Mobile Money
+O002293,C0417,2024-03-01 20:06:00,Completed,Retail Store,0.0,Bank Transfer
+O002294,C0594,2025-05-01 16:47:00,Returned,Social Media,0.2,Card
+O002295,C0034,2024-10-04 22:45:00,Completed,Retail Store,0.05,Card
+O002296,C0157,2023-07-03 20:42:00,Completed,Social Media,0.0,Card
+O002297,C0477,2024-06-23 06:02:00,Completed,Mobile App,0.2,Mobile Money
+O002298,C0060,2023-11-14 07:34:00,Pending,Retail Store,0.0,Cash
+O002299,C0166,2024-07-28 13:25:00,Completed,Mobile App,0.05,Mobile Money
+O002300,C0164,2024-02-12 06:08:00,Cancelled,Mobile App,0.1,Cash
+O002301,C0010,2023-10-07 00:08:00,Completed,Social Media,0.1,Card
+O002302,C0221,2024-02-23 00:14:00,Completed,Mobile App,0.0,Mobile Money
+O002303,C0419,2025-08-17 14:04:00,Returned,Website,0.15,Bank Transfer
+O002304,C0468,2025-01-17 00:28:00,Pending,Social Media,0.0,Bank Transfer
+O002305,C0625,2024-12-12 10:15:00,Returned,Website,0.0,Mobile Money
+O002306,C0380,2024-03-07 01:05:00,Completed,Mobile App,0.15,Mobile Money
+O002307,C0500,2023-12-16 07:01:00,Completed,Retail Store,0.15,Cash
+O002308,C0048,2023-09-18 17:18:00,Completed,Website,0.2,Card
+O002309,C0094,2025-07-19 22:10:00,Completed,Mobile App,0.0,Card
+O002310,C0383,2023-04-30 14:52:00,Returned,Social Media,0.2,Mobile Money
+O002311,C0560,2025-08-05 23:49:00,Completed,Social Media,0.15,Bank Transfer
+O002312,C0329,2024-06-17 13:06:00,Cancelled,Mobile App,0.0,Card
+O002313,C0396,2025-01-06 20:34:00,Completed,Social Media,0.0,Bank Transfer
+O002314,C0645,2023-10-31 10:32:00,Pending,Website,0.0,Cash
+O002315,C0325,2023-03-24 18:50:00,Returned,Retail Store,0.05,Bank Transfer
+O002316,C0547,2024-07-31 22:16:00,Cancelled,Mobile App,0.0,Bank Transfer
+O002317,C0256,2024-01-20 14:36:00,Pending,Website,0.2,Cash
+O002318,C0103,2023-09-24 02:05:00,Completed,Website,0.1,Bank Transfer
+O002319,C0526,2023-03-27 07:44:00,Completed,Social Media,0.2,Card
+O002320,C0076,2025-07-19 01:55:00,Pending,Social Media,0.0,Card
+O002321,C0645,2024-04-06 19:09:00,Completed,Website,0.1,Mobile Money
+O002322,C0364,2023-12-31 19:20:00,Returned,Website,0.05,Card
+O002323,C0177,2023-12-26 04:57:00,Completed,Social Media,0.15,Mobile Money
+O002324,C0256,2024-03-27 17:29:00,Completed,Mobile App,0.0,Mobile Money
+O002325,C0297,2023-11-03 04:07:00,Completed,Mobile App,0.05,Mobile Money
+O002326,C0267,2025-02-22 06:58:00,Completed,Website,0.15,Cash
+O002327,C0208,2024-08-16 09:19:00,Completed,Website,0.0,Bank Transfer
+O002328,C0521,not_a_date,Completed,Website,0.2,Cash
+O002329,C0011,2025-02-05 19:43:00,Completed,Retail Store,0.0,Mobile Money
+O002330,C0195,2025-07-06 15:16:00,Cancelled,Mobile App,0.05,Bank Transfer
+O002331,C0650,2024-03-04 05:56:00,Cancelled,Retail Store,0.05,Cash
+O002332,C0275,2024-01-14 14:58:00,Completed,Social Media,0.0,Cash
+O002333,C0164,2025-01-04 18:09:00,Completed,Social Media,0.0,Bank Transfer
+O002334,C0358,2023-06-21 04:51:00,Cancelled,Mobile App,0.0,Mobile Money
+O002335,C0587,2023-11-19 04:37:00,Completed,Website,0.0,Mobile Money
+O002336,C0421,2024-03-23 01:09:00,Cancelled,Retail Store,0.0,Bank Transfer
+O002337,C0239,2025-06-11 07:29:00,Returned,Mobile App,0.15,Bank Transfer
+O002338,C0177,2024-08-30 21:48:00,Completed,Website,0.05,Bank Transfer
+O002339,C0078,2024-11-17 21:16:00,Cancelled,Website,0.15,Mobile Money
+O002340,C0100,2024-02-03 06:46:00,Completed,Mobile App,0.15,Card
+O002341,C0045,2024-07-12 18:34:00,Pending,Mobile App,0.15,Cash
+O002342,C0066,2023-06-21 05:54:00,Completed,Website,0.2,Cash
+O002343,C0079,2025-02-01 23:18:00,Cancelled,Website,0.15,Mobile Money
+O002344,C0552,2023-11-11 13:34:00,Completed,Social Media,0.05,Mobile Money
+O002345,C0009,2023-08-01 18:07:00,Cancelled,Retail Store,0.0,Card
+O002346,C0399,2024-09-25 09:48:00,Completed,Website,0.0,Bank Transfer
+O002347,C0182,2025-10-26 15:28:00,Returned,Social Media,0.0,Mobile Money
+O002348,C0534,2024-11-01 23:24:00,Returned,Social Media,0.0,Bank Transfer
+O002349,C0319,2023-09-01 19:27:00,Returned,Mobile App,0.0,Mobile Money
+O002350,C0185,2023-08-17 19:09:00,Returned,Social Media,0.2,Cash
+O002351,C0184,2023-06-03 06:11:00,Completed,Retail Store,0.15,Card
+O002352,C0047,2024-08-05 05:39:00,Completed,Mobile App,0.2,Card
+O002353,C0289,2025-09-21 16:58:00,Cancelled,Website,0.0,Bank Transfer
+O002354,C0630,2025-07-03 04:52:00,Pending,Social Media,0.1,Mobile Money
+O002355,C0590,2025-12-14 03:41:00,Completed,Mobile App,0.0,Card
+O002356,C0059,2024-03-25 13:27:00,Completed,Website,0.15,Cash
+O002357,C0003,2023-05-08 00:22:00,Completed,Mobile App,0.1,Mobile Money
+O002358,C0199,2025-03-22 06:55:00,Completed,Website,0.0,Card
+O002359,C0335,2024-01-03 08:15:00,Cancelled,Mobile App,0.1,Card
+O002360,C0364,2023-11-28 13:53:00,Pending,Mobile App,0.15,Card
+O002361,C0062,2025-07-12 12:34:00,Returned,Social Media,0.0,Bank Transfer
+O002362,C0447,2024-05-14 07:11:00,Pending,Mobile App,0.2,Bank Transfer
+O002363,C0209,2024-03-15 15:26:00,Returned,Website,0.1,Mobile Money
+O002364,C0117,2025-04-04 05:25:00,Completed,Website,0.0,Bank Transfer
+O002365,C0566,2024-09-16 03:00:00,Completed,Mobile App,0.0,Cash
+O002366,C0206,2024-04-07 22:38:00,Completed,Website,0.15,Cash
+O002367,C0358,2024-01-18 14:47:00,Cancelled,Website,0.1,Bank Transfer
+O002368,C0334,2023-02-10 12:57:00,Completed,Social Media,0.05,Card
+O002369,C0045,2025-05-15 20:46:00,Completed,Mobile App,0.0,Card
+O002370,C0273,2024-05-21 02:39:00,Completed,Social Media,0.1,Bank Transfer
+O002371,C0420,2023-08-28 14:58:00,Cancelled,Website,0.0,Bank Transfer
+O002372,C0594,2024-05-20 17:44:00,Completed,Retail Store,0.15,Bank Transfer
+O002373,C0183,2023-02-04 22:52:00,Returned,Mobile App,0.15,Bank Transfer
+O002374,C0386,2025-01-24 22:52:00,Completed,Social Media,0.2,Cash
+O002375,C0627,2024-12-25 18:53:00,Completed,Mobile App,0.0,Bank Transfer
+O002376,C0210,2024-09-22 19:32:00,Cancelled,Mobile App,0.0,Mobile Money
+O002377,C0229,2024-07-12 21:27:00,Returned,Website,0.2,Bank Transfer
+O002378,C0306,2023-10-07 18:55:00,Cancelled,Website,0.05,Mobile Money
+O002379,C0643,2025-08-31 04:48:00,Cancelled,Social Media,0.05,Mobile Money
+O002380,C0065,2025-06-15 18:39:00,Completed,Social Media,0.0,Card
+O002381,C0567,2025-07-25 09:43:00,Returned,Social Media,0.0,Mobile Money
+O002382,C0633,2024-08-05 12:17:00,Completed,Mobile App,0.2,Mobile Money
+O002383,C0116,2025-04-21 14:15:00,Completed,Social Media,0.1,Mobile Money
+O002384,C0212,2025-03-27 23:37:00,Cancelled,Website,0.05,Mobile Money
+O002385,C0599,2023-02-27 08:18:00,Completed,Website,0.2,Cash
+O002386,C0528,2025-03-18 00:20:00,Completed,Website,0.2,Card
+O002387,C0168,2025-03-27 04:29:00,Completed,Social Media,0.05,Mobile Money
+O002388,C0567,2023-05-06 00:53:00,Cancelled,Mobile App,0.0,Mobile Money
+O002389,C0368,2025-12-01 03:49:00,Completed,Website,0.1,Cash
+O002390,C0043,2024-11-06 15:19:00,Returned,Mobile App,0.1,Bank Transfer
+O002391,C0269,2023-08-06 17:22:00,Completed,Mobile App,0.0,Cash
+O002392,C0458,2025-01-28 00:03:00,Completed,Mobile App,0.0,Mobile Money
+O002393,C0400,2025-04-05 03:37:00,Pending,Retail Store,0.15,Cash
+O002394,C0018,2025-01-02 12:18:00,Completed,Retail Store,0.2,Cash
+O002395,C0449,2024-08-25 13:28:00,Cancelled,Website,0.1,Bank Transfer
+O002396,C0020,2023-08-31 16:30:00,Completed,Social Media,0.15,Card
+O002397,C0032,2023-08-20 20:48:00,Completed,Social Media,0.0,Card
+O002398,C0049,2024-04-17 08:58:00,Completed,Retail Store,0.0,Cash
+O002399,C0616,2023-03-30 12:30:00,Completed,Retail Store,0.05,Bank Transfer
+O002400,C0384,2023-12-04 09:02:00,Completed,Mobile App,0.2,Cash
+O000204,C0400,2025-07-04 06:13:00,Returned,Retail Store,0.0,Mobile Money
+O000202,C0336,2025-10-09 20:42:00,Completed,Website,0.0,Cash
+O001087,C0608,2024-05-26 02:09:00,Completed,Social Media,0.1,Cash
+O000172,C0534,2024-09-05 18:46:00,Returned,Retail Store,0.1,Card
+O001040,C0122,2024-11-20 10:37:00,Cancelled,Website,0.15,Card
+O000074,C0649,2025-06-08 10:00:00,Completed,Retail Store,0.1,Card
+O001139,C0314,2023-11-30 14:34:00,Completed,Website,0.05,Bank Transfer
+O000613,C0497,2025-08-02 02:05:00,Cancelled,Mobile App,0.15,Bank Transfer
+O000714,C0389,2023-02-23 19:15:00,Completed,Retail Store,0.0,Card
+O000771,C0419,2024-08-26 10:03:00,Returned,Website,0.2,Mobile Money
+O001893,C0160,2024-09-20 11:40:00,Completed,Mobile App,0.0,Cash
+O000190,C0320,2024-11-11 06:45:00,Pending,Website,0.2,Bank Transfer
+O001456,C0065,2023-02-06 14:23:00,Completed,Mobile App,0.0,Mobile Money
+O001102,C0198,2024-07-16 09:52:00,Pending,Social Media,0.1,Mobile Money
+O002196,C0231,2024-05-17 08:12:00,Pending,Website,0.2,Cash
+O001002,C0313,2024-03-07 03:23:00,Returned,Mobile App,0.0,Cash
+O001036,C0648,2024-02-10 05:56:00,Completed,Website,0.0,Card
+O001845,C0419,2023-03-01 10:14:00,Cancelled,Social Media,0.15,Card

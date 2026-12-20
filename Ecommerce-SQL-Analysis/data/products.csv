@@ -1,0 +1,17 @@
+product_id,product_name,category,list_price
+P001,Wireless Earbuds,Electronics,39.99
+P002,Smart Watch,Electronics,89.5
+P003,USB-C Charger,Electronics,14.99
+P004,Bluetooth Speaker,Electronics,54.0
+P005,Cotton T-Shirt,Fashion,18.0
+P006,Running Shoes,Fashion,64.99
+P007,Backpack,Fashion,42.5
+P008,Water Bottle,Sports,16.5
+P009,Yoga Mat,Sports,25.0
+P010,Coffee Maker,Home & Kitchen,79.0
+P011,Storage Set,Home & Kitchen,22.0
+P012,Face Moisturizer,Beauty,19.99
+P013,Sunscreen SPF50,Beauty,15.5
+P014,Data Analytics Book,Books,32.0
+P015,Desk Lamp,Home & Kitchen,28.75
+P016,Fitness Band,Electronics,49.0
